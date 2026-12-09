@@ -1,0 +1,49 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2822
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fnil\fcharset0 Menlo-Regular;\f1\fswiss\fcharset0 Helvetica;\f2\fnil\fcharset0 .AppleSystemUIFontMonospaced-Regular;
+}
+{\colortbl;\red255\green255\blue255;\red0\green0\blue0;\red47\green180\blue29;}
+{\*\expandedcolortbl;;\csgray\c0;\cssrgb\c20241\c73898\c14950;}
+\margl1440\margr1440\vieww11480\viewh8400\viewkind0
+\pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural\partightenfactor0
+
+\f0\fs22 \cf2 \CocoaLigature0 conda activate qiime2-amplicon-2025.4
+\f1\fs24 \cf0 \CocoaLigature1 \
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+\cf0 \
+\
+qiime feature-table filter-samples \\\
+  --i-table table-filtered-decontam-gut-water.qza \\\
+  --m-metadata-file metadata.tsv \\\
+  --p-where "Gut_Water='Gut'" \\\
+  --o-filtered-table table-filtered-decontam-gut.qza\
+\pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural\partightenfactor0
+
+\f0\fs22 \cf3 \CocoaLigature0 Saved FeatureTable[Frequency] to: table-filtered-decontam-gut.qza
+\f1\fs24 \cf0 \CocoaLigature1 \
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+\cf0  \
+\pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural\partightenfactor0
+
+\f0\fs22 \cf2 \CocoaLigature0 qiime feature-table filter-seqs  --i-data sequences-no-mitochondria-no-chloroplast-filtered-decontam.qza --i-table table-filtered-decontam-gut.qza --o-filtered-data sequences-no-mitochondria-no-chloroplast-filtered-decontam-gut.qza\
+\pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural\partightenfactor0
+\cf3 Saved FeatureData[Sequence] to: sequences-no-mitochondria-no-chloroplast-filtered-decontam-gut.qza\
+\
+\
+\
+\
+#change qza file to fna \
+\pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural\partightenfactor0
+\cf2 (qiime2-amplicon-2025.4) sihanbu@Sihans-MacBook-Pro picrust2 % qiime tools export \\\
+  --input-path sequences-no-mitochondria-no-chloroplast-filtered-decontam-gut.qza \\\
+  --output-path sequences-no-mitochondria-no-chloroplast-filtered-decontam-gut\
+\pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural\partightenfactor0
+\cf3 Exported sequences-no-mitochondria-no-chloroplast-filtered-decontam-gut.qza as DNASequencesDirectoryFormat to directory sequences-no-mitochondria-no-chloroplast-filtered-decontam-gut\
+\
+dna-sequences.fasta is in the output folder \
+\
+\
+\pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural\partightenfactor0
+
+\f2\fs26 \cf2 \CocoaLigature1 mv 
+\f0\fs22 \cf3 \CocoaLigature0 sequences-no-mitochondria-no-chloroplast-filtered-decontam-gut
+\f2\fs26 \cf2 \CocoaLigature1 /dna-sequences.fasta rep-seqs.fna}
