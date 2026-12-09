@@ -1,0 +1,1659 @@
+2026-11-27 15:54:30.935559 INFO::Writing function arguments to log file
+2026-11-27 15:54:30.937375 DEBUG::Function arguments
+2026-11-27 15:54:30.937844 DEBUG::Output folder: PFOA*Temp_Lab_picrust_Maaslin3_output
+2026-11-27 15:54:30.938098 DEBUG::Formula: ~ Sex+Mass + Temperature * LogPFOA  + (1 | Aquarium.ID)
+2026-11-27 15:54:30.938397 DEBUG::Fixed effects:
+2026-11-27 15:54:30.938658 DEBUG::Reference:
+2026-11-27 15:54:30.938972 DEBUG::Random effects:
+2026-11-27 15:54:30.939227 DEBUG::Group effects:
+2026-11-27 15:54:30.939476 DEBUG::Ordered effects:
+2026-11-27 15:54:30.939778 DEBUG::Strata effects:
+2026-11-27 15:54:30.940019 DEBUG::Min Abundance: 0.000000
+2026-11-27 15:54:30.940263 DEBUG::Min Prevalence: 0.000000
+2026-11-27 15:54:30.940726 DEBUG::Max Prevalence: 1.010000
+2026-11-27 15:54:30.941032 DEBUG::Zero Threshold: 0.000000
+2026-11-27 15:54:30.941538 DEBUG::Min variance: 0.000000
+2026-11-27 15:54:30.942096 DEBUG::Max significance: 0.100000
+2026-11-27 15:54:30.94258 DEBUG::Normalization: TSS
+2026-11-27 15:54:30.942984 DEBUG::Transform: LOG
+2026-11-27 15:54:30.943393 DEBUG::Correction method: BH
+2026-11-27 15:54:30.943723 DEBUG::Standardize: TRUE
+2026-11-27 15:54:30.94401 DEBUG::Abundance median comparison: TRUE
+2026-11-27 15:54:30.944315 DEBUG::Prevalence median comparison: FALSE
+2026-11-27 15:54:30.944637 DEBUG::Abundance median comparison threshold: 0
+2026-11-27 15:54:30.945221 DEBUG::Prevalence median comparison threshold: 0
+2026-11-27 15:54:30.946101 DEBUG::Subtract median: FALSE
+2026-11-27 15:54:30.946352 DEBUG::Warn prevalence: TRUE
+2026-11-27 15:54:30.946875 DEBUG::Small random effects: TRUE
+2026-11-27 15:54:30.947195 DEBUG::Augment: TRUE
+2026-11-27 15:54:30.947385 DEBUG::Evaluate only:
+2026-11-27 15:54:30.947589 DEBUG::Cores: 1
+2026-11-27 15:54:30.94779 DEBUG::Balanced Summary plot: FALSE
+2026-11-27 15:54:30.947974 INFO::Verifying options selected are valid
+2026-11-27 15:54:30.948696 INFO::Determining format of input files
+2026-11-27 15:54:30.94921 INFO::Input format is data samples as rows and metadata samples as rows
+2026-11-27 15:54:30.949691 DEBUG::A total of 57 samples were found in both the data and metadata
+2026-11-27 15:54:30.949903 DEBUG::Reordering data/metadata to use same sample ordering
+2026-11-27 15:54:31.150799 INFO::Running selected normalization method: TSS
+2026-11-27 15:54:31.164847 INFO::Creating output feature tables folder
+2026-11-27 15:54:31.165753 INFO::Writing normalized data to file PFOA*Temp_Lab_picrust_Maaslin3_output/features/data_norm.tsv
+2026-11-27 15:54:31.180258 INFO::Filter data based on min abundance, min prevalence, and max prevalence
+2026-11-27 15:54:31.181158 INFO::Total samples in data: 57
+2026-11-27 15:54:31.181768 INFO::Min samples required with min abundance for a feature not to be filtered: 0.000000
+2026-11-27 15:54:31.182259 INFO::Max samples allowed with min abundance for a feature not to be filtered: 57.570000
+2026-11-27 15:54:31.217044 INFO::Total filtered features: 16
+2026-11-27 15:54:31.21811 INFO::Filtered feature names from abundance, min prevalence, and max prevalence filtering: lipid A-core biosynthesis (E. coli K-12), superpathway of lipopolysaccharide biosynthesis, superpathway of L-phenylalanine and L-tyrosine biosynthesis, sucrose degradation II (sucrose synthase), toluene degradation V (aerobic) (via toluene-cis-diol), superpathway of sulfur oxidation (Acidianus ambivalens), 3-hydroxypropanoate cycle, glyoxylate assimilation, retinol biosynthesis, superpathway of the 3-hydroxypropanoate cycle, protein N-glycosylation (bacterial), 10-cis-heptadecenoyl-CoA degradation (yeast), 10-trans-heptadecenoyl-CoA degradation (reductase-dependent, yeast), 9-cis, 11-trans-octadecadienoyl-CoA degradation (isomerase-dependent, yeast), dTDP-6-deoxy-&alpha;-D-allose biosynthesis, superpathway of cholesterol degradation III (oxidase)
+2026-11-27 15:54:31.222704 INFO::Total features filtered by non-zero variance filtering: 20
+2026-11-27 15:54:31.223236 INFO::Filtered feature names from variance filtering: methanogenesis from H2 and CO2, coenzyme B biosynthesis, vitamin E biosynthesis (tocopherols), &beta;-alanine biosynthesis II, nicotinate degradation III, propanoate fermentation to 2-methylbutanoate, mannosylglycerate biosynthesis I, succinate fermentation to butanoate, itaconate degradation, CDP-archaeol biosynthesis, archaetidylinositol biosynthesis, superpathway of pyrimidine ribonucleosides degradation, monoacylglycerol metabolism (yeast), vitamin E biosynthesis (tocotrienols), propanoyl-CoA degradation II, phycourobilin biosynthesis, heparin degradation, L-threitol degradation, nicotine degradation IV, diacylglycerol and triacylglycerol biosynthesis
+2026-11-27 15:54:31.223665 INFO::Writing filtered data to file PFOA*Temp_Lab_picrust_Maaslin3_output/features/filtered_data.tsv
+2026-11-27 15:54:31.236792 INFO::Running selected transform method: LOG
+2026-11-27 15:54:31.240583 INFO::Writing normalized, filtered, transformed data to file PFOA*Temp_Lab_picrust_Maaslin3_output/features/data_transformed.tsv
+2026-11-27 15:54:31.252047 INFO::Factor detected for categorial metadata 'Sex'. Using as-is.
+2026-11-27 15:54:31.252562 INFO::Factor detected for categorial metadata 'Temperature'. Using as-is.
+2026-11-27 15:54:31.252959 INFO::Applying z-score to standardize continuous metadata
+2026-11-27 15:54:31.259779 INFO::Running the linear model component
+2026-11-27 15:54:31.26224 DEBUG::Object: augment, Size: 56
+2026-11-27 15:54:31.262543 DEBUG::Object: cluster, Size: 0
+2026-11-27 15:54:31.262761 DEBUG::Object: cores, Size: 56
+2026-11-27 15:54:31.26298 DEBUG::Object: correction, Size: 112
+2026-11-27 15:54:31.263171 DEBUG::Object: extract_out, Size: 2704
+2026-11-27 15:54:31.263381 DEBUG::Object: feature_specific_covariate, Size: 0
+2026-11-27 15:54:31.263601 DEBUG::Object: feature_specific_covariate_name, Size: 0
+2026-11-27 15:54:31.263755 DEBUG::Object: feature_specific_covariate_record, Size: 0
+2026-11-27 15:54:31.263942 DEBUG::Object: features, Size: 303456
+2026-11-27 15:54:31.26409 DEBUG::Object: formula, Size: 2296
+2026-11-27 15:54:31.264288 DEBUG::Object: fun_list, Size: 124640
+2026-11-27 15:54:31.264509 DEBUG::Object: func_to_run, Size: 435336
+2026-11-27 15:54:31.264661 DEBUG::Object: groups, Size: 48
+2026-11-27 15:54:31.264796 DEBUG::Object: median_comparison, Size: 56
+2026-11-27 15:54:31.264953 DEBUG::Object: median_comparison_threshold, Size: 56
+2026-11-27 15:54:31.265115 DEBUG::Object: metadata, Size: 17416
+2026-11-27 15:54:31.265247 DEBUG::Object: model, Size: 112
+2026-11-27 15:54:31.265416 DEBUG::Object: model_function, Size: 71464
+2026-11-27 15:54:31.26556 DEBUG::Object: ordereds, Size: 48
+2026-11-27 15:54:31.265705 DEBUG::Object: random_effects_formula, Size: 2296
+2026-11-27 15:54:31.265885 DEBUG::Object: ranef_function, Size: 1240
+2026-11-27 15:54:31.266052 DEBUG::Object: save_models, Size: 56
+2026-11-27 15:54:31.266238 DEBUG::Object: small_random_effects, Size: 56
+2026-11-27 15:54:31.266419 DEBUG::Object: strata, Size: 48
+2026-11-27 15:54:31.266572 DEBUG::Object: subtract_median, Size: 56
+2026-11-27 15:54:31.266726 DEBUG::Object: summary_function, Size: 51456
+2026-11-27 15:54:31.266918 DEBUG::Object: func_to_run, Size: 435336
+2026-11-27 15:54:31.267282 INFO::Fitting model to feature number 1, 1,2-dichloroethane degradation
+2026-11-27 15:54:31.311761 INFO::Fitting model to feature number 2, 1,4-dichlorobenzene degradation
+2026-11-27 15:54:31.345022 INFO::Fitting model to feature number 3, folate transformations III (E. coli)
+2026-11-27 15:54:31.513188 INFO::Fitting model to feature number 4, 4-hydroxyphenylacetate degradation
+2026-11-27 15:54:31.547751 INFO::Fitting model to feature number 5, aerobactin biosynthesis
+2026-11-27 15:54:31.618156 INFO::Fitting model to feature number 6, superpathway of allantoin degradation in yeast
+2026-11-27 15:54:31.665872 INFO::Fitting model to feature number 7, homolactic fermentation
+2026-11-27 15:54:31.701725 INFO::Fitting model to feature number 8, glycolysis III (from glucose)
+2026-11-27 15:54:31.731964 INFO::Fitting model to feature number 9, superpathway of arginine and polyamine biosynthesis
+2026-11-27 15:54:31.762478 INFO::Fitting model to feature number 10, L-arginine degradation VIII (arginine oxidase pathway)
+2026-11-27 15:54:31.789064 INFO::Fitting model to feature number 11, superpathway of L-arginine, putrescine, and 4-aminobutanoate degradation
+2026-11-27 15:54:31.817997 INFO::Fitting model to feature number 12, L-ornithine biosynthesis II
+2026-11-27 15:54:31.844611 INFO::Fitting model to feature number 13, L-arginine biosynthesis I (via L-ornithine)
+2026-11-27 15:54:31.877718 INFO::Fitting model to feature number 14, L-arginine biosynthesis II (acetyl cycle)
+2026-11-27 15:54:31.904432 INFO::Fitting model to feature number 15, chorismate biosynthesis I
+2026-11-27 15:54:31.930216 INFO::Fitting model to feature number 16, superpathway of L-aspartate and L-asparagine biosynthesis
+2026-11-27 15:54:31.958791 INFO::Fitting model to feature number 17, L-arginine degradation II (AST pathway)
+2026-11-27 15:54:31.980136 INFO::Fitting model to feature number 18, superpathway of branched chain amino acid biosynthesis
+2026-11-27 15:54:32.001048 INFO::Fitting model to feature number 19, Calvin-Benson-Bassham cycle
+2026-11-27 15:54:32.022036 INFO::Fitting model to feature number 20, L-carnitine degradation I
+2026-11-27 15:54:32.042252 INFO::Fitting model to feature number 21, catechol degradation to &beta;-ketoadipate
+2026-11-27 15:54:32.065558 INFO::Fitting model to feature number 22, 3,8-divinyl-chlorophyllide a biosynthesis I (aerobic, light-dependent)
+2026-11-27 15:54:32.094124 INFO::Fitting model to feature number 23, L-citrulline biosynthesis
+2026-11-27 15:54:32.150681 INFO::Fitting model to feature number 24, coenzyme A biosynthesis I (prokaryotic)
+2026-11-27 15:54:32.173945 INFO::Fitting model to feature number 25, superpathway of coenzyme A biosynthesis III (mammals)
+2026-11-27 15:54:32.209921 INFO::Fitting model to feature number 26, superpathway of adenosylcobalamin salvage from cobinamide I
+2026-11-27 15:54:32.257965 INFO::Fitting model to feature number 27, reductive acetyl coenzyme A pathway I (homoacetogenic bacteria)
+2026-11-27 15:54:32.277831 INFO::Fitting model to feature number 28, colanic acid building blocks biosynthesis
+2026-11-27 15:54:32.296184 INFO::Fitting model to feature number 29, superpathway of aromatic amino acid biosynthesis
+2026-11-27 15:54:32.314927 INFO::Fitting model to feature number 30, creatinine degradation I
+2026-11-27 15:54:32.33504 INFO::Fitting model to feature number 31, L-lysine biosynthesis I
+2026-11-27 15:54:32.355662 INFO::Fitting model to feature number 32, D-arabinose degradation I
+2026-11-27 15:54:32.376075 INFO::Fitting model to feature number 33, nitrate reduction I (denitrification)
+2026-11-27 15:54:32.399021 INFO::Fitting model to feature number 34, superpathway of purine nucleotides de novo biosynthesis II
+2026-11-27 15:54:32.416273 INFO::Fitting model to feature number 35, glucose degradation (oxidative)
+2026-11-27 15:54:32.434555 INFO::Fitting model to feature number 36, dTDP-&beta;-L-rhamnose biosynthesis
+2026-11-27 15:54:32.454011 INFO::Fitting model to feature number 37, enterobacterial common antigen biosynthesis
+2026-11-27 15:54:32.473856 INFO::Fitting model to feature number 38, fatty acid &beta;-oxidation I (generic)
+2026-11-27 15:54:32.491233 INFO::Fitting model to feature number 39, mixed acid fermentation
+2026-11-27 15:54:32.509039 INFO::Fitting model to feature number 40, superpathway of tetrahydrofolate biosynthesis and salvage
+2026-11-27 15:54:32.52759 INFO::Fitting model to feature number 41, superpathway of fucose and rhamnose degradation
+2026-11-27 15:54:32.546185 INFO::Fitting model to feature number 42, fucose degradation
+2026-11-27 15:54:32.565367 INFO::Fitting model to feature number 43, D-galactarate degradation I
+2026-11-27 15:54:32.584665 INFO::Fitting model to feature number 44, galactitol degradation
+2026-11-27 15:54:32.604094 INFO::Fitting model to feature number 45, gallate degradation II
+2026-11-27 15:54:32.623869 INFO::Fitting model to feature number 46, gallate degradation I
+2026-11-27 15:54:32.642391 INFO::Fitting model to feature number 47, superpathway of N-acetylglucosamine, N-acetylmannosamine and N-acetylneuraminate degradation
+2026-11-27 15:54:32.659958 INFO::Fitting model to feature number 48, D-glucarate degradation I
+2026-11-27 15:54:32.680329 INFO::Fitting model to feature number 49, superpathway of D-glucarate and D-galactarate degradation
+2026-11-27 15:54:32.726853 INFO::Fitting model to feature number 50, gluconeogenesis I
+2026-11-27 15:54:32.744875 INFO::Fitting model to feature number 51, glucose and glucose-1-phosphate degradation
+2026-11-27 15:54:32.763066 INFO::Fitting model to feature number 52, GABA shunt
+2026-11-27 15:54:32.781234 INFO::Fitting model to feature number 53, L-ornithine biosynthesis I
+2026-11-27 15:54:32.798085 INFO::Fitting model to feature number 54, glycogen degradation I
+2026-11-27 15:54:32.814994 INFO::Fitting model to feature number 55, glycogen biosynthesis I (from ADP-D-Glucose)
+2026-11-27 15:54:32.86172 INFO::Fitting model to feature number 56, superpathway of glycol metabolism and degradation
+2026-11-27 15:54:32.899165 INFO::Fitting model to feature number 57, glycolysis I (from glucose 6-phosphate)
+2026-11-27 15:54:32.918135 INFO::Fitting model to feature number 58, superpathway of glycolysis and the Entner-Doudoroff pathway
+2026-11-27 15:54:32.938617 INFO::Fitting model to feature number 59, glyoxylate cycle
+2026-11-27 15:54:32.95844 INFO::Fitting model to feature number 60, superpathway of glycerol degradation to 1,3-propanediol
+2026-11-27 15:54:32.979099 INFO::Fitting model to feature number 61, 3-phenylpropanoate and 3-(3-hydroxyphenyl)propanoate degradation to 2-hydroxypentadienoate
+2026-11-27 15:54:32.996975 INFO::Fitting model to feature number 62, heme b biosynthesis I (aerobic)
+2026-11-27 15:54:33.016767 INFO::Fitting model to feature number 63, heme b biosynthesis V (aerobic)
+2026-11-27 15:54:33.033658 INFO::Fitting model to feature number 64, heme b biosynthesis II (oxygen-independent)
+2026-11-27 15:54:33.050493 INFO::Fitting model to feature number 65, superpathway of hexitol degradation (bacteria)
+2026-11-27 15:54:33.068597 INFO::Fitting model to feature number 66, L-histidine degradation I
+2026-11-27 15:54:33.086867 INFO::Fitting model to feature number 67, L-histidine biosynthesis
+2026-11-27 15:54:33.1055 INFO::Fitting model to feature number 68, L-methionine biosynthesis I
+2026-11-27 15:54:33.123282 INFO::Fitting model to feature number 69, L-methionine biosynthesis III
+2026-11-27 15:54:33.140324 INFO::Fitting model to feature number 70, L-isoleucine biosynthesis I (from threonine)
+2026-11-27 15:54:33.158599 INFO::Fitting model to feature number 71, superpathway of (Kdo)2-lipid A biosynthesis
+2026-11-27 15:54:33.177899 INFO::Fitting model to feature number 72, ketogluconate metabolism
+2026-11-27 15:54:33.196442 INFO::Fitting model to feature number 73, lactose and galactose degradation I
+2026-11-27 15:54:33.215065 INFO::Fitting model to feature number 74, phospholipases
+2026-11-27 15:54:33.235217 INFO::Fitting model to feature number 75, m-cresol degradation
+2026-11-27 15:54:33.274314 WARNING::Fitting problem for feature 75 returning NA
+2026-11-27 15:54:33.275607 INFO::Fitting model to feature number 76, superpathway of S-adenosyl-L-methionine biosynthesis
+2026-11-27 15:54:33.292474 INFO::Fitting model to feature number 77, methanogenesis from acetate
+2026-11-27 15:54:33.310367 INFO::Fitting model to feature number 78, superpathway of methylglyoxal degradation
+2026-11-27 15:54:33.32833 INFO::Fitting model to feature number 79, methylgallate degradation
+2026-11-27 15:54:33.345932 INFO::Fitting model to feature number 80, superpathway of L-homoserine and L-methionine biosynthesis
+2026-11-27 15:54:33.362615 INFO::Fitting model to feature number 81, NAD salvage pathway III (to nicotinamide riboside)
+2026-11-27 15:54:33.381041 INFO::Fitting model to feature number 82, NAD de novo biosynthesis II (from tryptophan)
+2026-11-27 15:54:33.401895 INFO::Fitting model to feature number 83, lipid IVA biosynthesis (E. coli)
+2026-11-27 15:54:33.443171 INFO::Fitting model to feature number 84, methylerythritol phosphate pathway I
+2026-11-27 15:54:33.487703 INFO::Fitting model to feature number 85, pentose phosphate pathway (non-oxidative branch) I
+2026-11-27 15:54:33.507357 INFO::Fitting model to feature number 86, O-antigen building blocks biosynthesis (E. coli)
+2026-11-27 15:54:33.527021 INFO::Fitting model to feature number 87, superpathway of L-arginine and L-ornithine degradation
+2026-11-27 15:54:33.546639 INFO::Fitting model to feature number 88, superpathway of ornithine degradation
+2026-11-27 15:54:33.567143 INFO::Fitting model to feature number 89, ectoine biosynthesis
+2026-11-27 15:54:33.586486 INFO::Fitting model to feature number 90, TCA cycle IV (2-oxoglutarate decarboxylase)
+2026-11-27 15:54:33.604283 INFO::Fitting model to feature number 91, pyruvate fermentation to propanoate I
+2026-11-27 15:54:33.621373 INFO::Fitting model to feature number 92, superpathway of (R,R)-butanediol biosynthesis
+2026-11-27 15:54:33.638619 INFO::Fitting model to feature number 93, L-lysine fermentation to acetate and butanoate
+2026-11-27 15:54:33.655973 INFO::Fitting model to feature number 94, purine nucleobases degradation I (anaerobic)
+2026-11-27 15:54:33.673801 INFO::Fitting model to feature number 95, protocatechuate degradation I (meta-cleavage pathway)
+2026-11-27 15:54:33.692224 INFO::Fitting model to feature number 96, formaldehyde assimilation III (dihydroxyacetone cycle)
+2026-11-27 15:54:33.710347 INFO::Fitting model to feature number 97, octane oxidation
+2026-11-27 15:54:33.727902 INFO::Fitting model to feature number 98, reductive TCA cycle I
+2026-11-27 15:54:33.745223 INFO::Fitting model to feature number 99, coenzyme M biosynthesis I
+2026-11-27 15:54:33.763639 INFO::Fitting model to feature number 100, glycolysis V (Pyrococcus)
+2026-11-27 15:54:33.781647 INFO::Fitting model to feature number 101, adenosylcobalamin biosynthesis II (aerobic)
+2026-11-27 15:54:33.828559 INFO::Fitting model to feature number 102, superpathway of L-lysine, L-threonine and L-methionine biosynthesis I
+2026-11-27 15:54:33.845593 INFO::Fitting model to feature number 103, incomplete reductive TCA cycle
+2026-11-27 15:54:33.862294 INFO::Fitting model to feature number 104, superpathway of N-acetylneuraminate degradation
+2026-11-27 15:54:33.88006 INFO::Fitting model to feature number 105, hexitol fermentation to lactate, formate, ethanol and acetate
+2026-11-27 15:54:33.897784 INFO::Fitting model to feature number 106, myo-inositol degradation I
+2026-11-27 15:54:33.91481 INFO::Fitting model to feature number 107, phosphopantothenate biosynthesis I
+2026-11-27 15:54:33.931708 INFO::Fitting model to feature number 108, superpathway of coenzyme A biosynthesis I (bacteria)
+2026-11-27 15:54:33.95117 INFO::Fitting model to feature number 109, pentachlorophenol degradation
+2026-11-27 15:54:33.96898 INFO::Fitting model to feature number 110, pentose phosphate pathway
+2026-11-27 15:54:34.024619 INFO::Fitting model to feature number 111, peptidoglycan biosynthesis I (meso-diaminopimelate containing)
+2026-11-27 15:54:34.05957 INFO::Fitting model to feature number 112, superpathway of phospholipid biosynthesis I (bacteria)
+2026-11-27 15:54:34.078021 INFO::Fitting model to feature number 113, superpathway of polyamine biosynthesis II
+2026-11-27 15:54:34.095379 INFO::Fitting model to feature number 114, superpathway of polyamine biosynthesis I
+2026-11-27 15:54:34.113177 INFO::Fitting model to feature number 115, polyisoprenoid biosynthesis (E. coli)
+2026-11-27 15:54:34.134177 INFO::Fitting model to feature number 116, ppGpp metabolism
+2026-11-27 15:54:34.153335 INFO::Fitting model to feature number 117, protocatechuate degradation II (ortho-cleavage pathway)
+2026-11-27 15:54:34.170589 INFO::Fitting model to feature number 118, glycolysis IV
+2026-11-27 15:54:34.188538 INFO::Fitting model to feature number 119, CMP-3-deoxy-D-manno-octulosonate biosynthesis
+2026-11-27 15:54:34.206541 INFO::Fitting model to feature number 120, benzoyl-CoA degradation I (aerobic)
+2026-11-27 15:54:34.224592 INFO::Fitting model to feature number 121, mandelate degradation I
+2026-11-27 15:54:34.243104 INFO::Fitting model to feature number 122, superpathway of taurine degradation
+2026-11-27 15:54:34.259737 INFO::Fitting model to feature number 123, formaldehyde assimilation I (serine pathway)
+2026-11-27 15:54:34.277307 INFO::Fitting model to feature number 124, photorespiration
+2026-11-27 15:54:34.294928 INFO::Fitting model to feature number 125, formaldehyde assimilation II (assimilatory RuMP Cycle)
+2026-11-27 15:54:34.312503 INFO::Fitting model to feature number 126, superpathway of C1 compounds oxidation to CO2
+2026-11-27 15:54:34.358506 INFO::Fitting model to feature number 127, C4 photosynthetic carbon assimilation cycle, NADP-ME type
+2026-11-27 15:54:34.376242 INFO::Fitting model to feature number 128, L-lysine biosynthesis II
+2026-11-27 15:54:34.394286 INFO::Fitting model to feature number 129, L-lysine biosynthesis III
+2026-11-27 15:54:34.411037 INFO::Fitting model to feature number 130, superpathway of L-isoleucine biosynthesis I
+2026-11-27 15:54:34.428068 INFO::Fitting model to feature number 131, glycine betaine degradation I
+2026-11-27 15:54:34.445732 INFO::Fitting model to feature number 132, folate transformations II (plants)
+2026-11-27 15:54:34.462692 INFO::Fitting model to feature number 133, L-glutamate degradation IV
+2026-11-27 15:54:34.479935 INFO::Fitting model to feature number 134, phytate degradation I
+2026-11-27 15:54:34.497557 INFO::Fitting model to feature number 135, creatinine degradation II
+2026-11-27 15:54:34.517517 INFO::Fitting model to feature number 136, urea cycle
+2026-11-27 15:54:34.5354 INFO::Fitting model to feature number 137, biotin biosynthesis II
+2026-11-27 15:54:34.552504 INFO::Fitting model to feature number 138, 4-aminobutanoate degradation V
+2026-11-27 15:54:34.570437 INFO::Fitting model to feature number 139, L-histidine degradation II
+2026-11-27 15:54:34.587404 INFO::Fitting model to feature number 140, L-histidine degradation III
+2026-11-27 15:54:34.604805 INFO::Fitting model to feature number 141, L-lysine biosynthesis VI
+2026-11-27 15:54:34.669308 INFO::Fitting model to feature number 142, pyruvate fermentation to acetate and lactate II
+2026-11-27 15:54:34.691153 INFO::Fitting model to feature number 143, L-isoleucine biosynthesis II
+2026-11-27 15:54:34.699356 WARNING::Fitting problem for feature 143 returning NA
+2026-11-27 15:54:34.700574 INFO::Fitting model to feature number 144, L-isoleucine biosynthesis III
+2026-11-27 15:54:34.719822 INFO::Fitting model to feature number 145, L-isoleucine biosynthesis IV
+2026-11-27 15:54:34.771747 WARNING::Fitting problem for feature 145 a warning was issued
+2026-11-27 15:54:34.778971 INFO::Fitting model to feature number 146, superpathway of geranylgeranyl diphosphate biosynthesis II (via MEP)
+2026-11-27 15:54:34.796556 INFO::Fitting model to feature number 147, sphingolipid biosynthesis (plants)
+2026-11-27 15:54:34.798805 INFO::Fitting model to feature number 148, 2-oxobutanoate degradation I
+2026-11-27 15:54:34.817074 INFO::Fitting model to feature number 149, fatty acid &beta;-oxidation II (plant peroxisome)
+2026-11-27 15:54:34.834802 INFO::Fitting model to feature number 150, fatty acid &beta;-oxidation IV (unsaturated, even number)
+2026-11-27 15:54:34.853247 INFO::Fitting model to feature number 151, L-arginine biosynthesis III (via N-acetyl-L-citrulline)
+2026-11-27 15:54:34.899644 INFO::Fitting model to feature number 152, toluene degradation IV (aerobic) (via catechol)
+2026-11-27 15:54:34.917798 INFO::Fitting model to feature number 153, toluene degradation I (aerobic) (via o-cresol)
+2026-11-27 15:54:34.935403 INFO::Fitting model to feature number 154, toluene degradation III (aerobic) (via p-cresol)
+2026-11-27 15:54:34.953006 INFO::Fitting model to feature number 155, toluene degradation II (aerobic) (via 4-methylcatechol)
+2026-11-27 15:54:34.971678 INFO::Fitting model to feature number 156, tetrapyrrole biosynthesis I (from glutamate)
+2026-11-27 15:54:34.989459 INFO::Fitting model to feature number 157, tetrapyrrole biosynthesis II (from glycine)
+2026-11-27 15:54:35.006736 INFO::Fitting model to feature number 158, methyl-coenzyme M oxidation to CO2
+2026-11-27 15:54:35.024518 INFO::Fitting model to feature number 159, peptidoglycan biosynthesis II (staphylococci)
+2026-11-27 15:54:35.041733 INFO::Fitting model to feature number 160, superpathway of L-methionine salvage and degradation
+2026-11-27 15:54:35.058775 INFO::Fitting model to feature number 161, superpathway of L-methionine biosynthesis (by sulfhydrylation)
+2026-11-27 15:54:35.07507 INFO::Fitting model to feature number 162, superpathway of L-methionine biosynthesis (transsulfuration)
+2026-11-27 15:54:35.091502 INFO::Fitting model to feature number 163, petroselinate biosynthesis
+2026-11-27 15:54:35.108547 INFO::Fitting model to feature number 164, sucrose degradation IV (sucrose phosphorylase)
+2026-11-27 15:54:35.125641 INFO::Fitting model to feature number 165, reductive TCA cycle II
+2026-11-27 15:54:35.149716 INFO::Fitting model to feature number 166, catechol degradation I (meta-cleavage pathway)
+2026-11-27 15:54:35.204808 INFO::Fitting model to feature number 167, catechol degradation III (ortho-cleavage pathway)
+2026-11-27 15:54:35.223342 INFO::Fitting model to feature number 168, catechol degradation to 2-hydroxypentadienoate II
+2026-11-27 15:54:35.242045 INFO::Fitting model to feature number 169, catechol degradation II (meta-cleavage pathway)
+2026-11-27 15:54:35.261966 INFO::Fitting model to feature number 170, meta cleavage pathway of aromatic compounds
+2026-11-27 15:54:35.281645 INFO::Fitting model to feature number 171, aromatic compounds degradation via &beta;-ketoadipate
+2026-11-27 15:54:35.302111 INFO::Fitting model to feature number 172, glycolysis II (from fructose 6-phosphate)
+2026-11-27 15:54:35.319628 INFO::Fitting model to feature number 173, 4-nitrophenol degradation II
+2026-11-27 15:54:35.321792 INFO::Fitting model to feature number 174, pyruvate fermentation to propanoate II (acrylate pathway)
+2026-11-27 15:54:35.330073 WARNING::Fitting problem for feature 174 returning NA
+2026-11-27 15:54:35.331251 INFO::Fitting model to feature number 175, purine nucleobases degradation II (anaerobic)
+2026-11-27 15:54:35.349147 INFO::Fitting model to feature number 176, vitamin B6 degradation
+2026-11-27 15:54:35.366851 INFO::Fitting model to feature number 177, L-glutamate and L-glutamine biosynthesis
+2026-11-27 15:54:35.485491 INFO::Fitting model to feature number 178, adenosylcobalamin biosynthesis I (anaerobic)
+2026-11-27 15:54:35.488312 INFO::Fitting model to feature number 179, L-arabinose degradation III
+2026-11-27 15:54:35.512411 INFO::Fitting model to feature number 180, D-arabinose degradation III
+2026-11-27 15:54:35.531317 INFO::Fitting model to feature number 181, 3,8-divinyl-chlorophyllide a biosynthesis II (anaerobic)
+2026-11-27 15:54:35.548489 INFO::Fitting model to feature number 182, superpathway of glyoxylate cycle and fatty acid degradation
+2026-11-27 15:54:35.565548 INFO::Fitting model to feature number 183, 4-nitrotoluene degradation II
+2026-11-27 15:54:35.583841 INFO::Fitting model to feature number 184, 2-nitrobenzoate degradation I
+2026-11-27 15:54:35.60086 INFO::Fitting model to feature number 185, L-tryptophan degradation to 2-amino-3-carboxymuconate semialdehyde
+2026-11-27 15:54:35.618309 INFO::Fitting model to feature number 186, 2-amino-3-carboxymuconate semialdehyde degradation to glutaryl-CoA
+2026-11-27 15:54:35.636581 INFO::Fitting model to feature number 187, 2-amino-3-carboxymuconate semialdehyde degradation to 2-hydroxypentadienoate
+2026-11-27 15:54:35.654597 INFO::Fitting model to feature number 188, L-tryptophan degradation IX
+2026-11-27 15:54:35.672029 INFO::Fitting model to feature number 189, GDP-mannose biosynthesis
+2026-11-27 15:54:35.689327 INFO::Fitting model to feature number 190, CDP-diacylglycerol biosynthesis I
+2026-11-27 15:54:35.707278 INFO::Fitting model to feature number 191, UMP biosynthesis I
+2026-11-27 15:54:35.724189 INFO::Fitting model to feature number 192, allantoin degradation to glyoxylate II
+2026-11-27 15:54:35.769108 INFO::Fitting model to feature number 193, inosine 5'-phosphate degradation
+2026-11-27 15:54:35.801863 INFO::Fitting model to feature number 194, allantoin degradation to glyoxylate III
+2026-11-27 15:54:35.820106 INFO::Fitting model to feature number 195, Rubisco shunt
+2026-11-27 15:54:35.838173 INFO::Fitting model to feature number 196, germacrene biosynthesis
+2026-11-27 15:54:38.200086 WARNING::Fitting problem for feature 196 a warning was issued
+2026-11-27 15:54:38.201289 WARNING::Fitting problem for feature 196 a warning was issued
+2026-11-27 15:54:38.209397 WARNING::Fitting problem for feature 196 a warning was issued
+2026-11-27 15:54:38.214938 INFO::Fitting model to feature number 197, ethylmalonyl-CoA pathway
+2026-11-27 15:54:38.233083 INFO::Fitting model to feature number 198, L-arginine degradation IX (arginine:pyruvate transaminase pathway)
+2026-11-27 15:54:38.25125 INFO::Fitting model to feature number 199, 2-methylcitrate cycle II
+2026-11-27 15:54:38.270575 INFO::Fitting model to feature number 200, 2-carboxy-1,4-naphthoquinol biosynthesis
+2026-11-27 15:54:38.293902 INFO::Fitting model to feature number 201, superpathway of menaquinol-8 biosynthesis I
+2026-11-27 15:54:38.318793 INFO::Fitting model to feature number 202, superpathway of menaquinol-7 biosynthesis
+2026-11-27 15:54:38.336854 INFO::Fitting model to feature number 203, superpathway of menaquinol-9 biosynthesis
+2026-11-27 15:54:38.355763 INFO::Fitting model to feature number 204, superpathway of menaquinol-6 biosynthesis
+2026-11-27 15:54:38.37347 INFO::Fitting model to feature number 205, ubiquinol-7 biosynthesis (early decarboxylation)
+2026-11-27 15:54:38.392512 INFO::Fitting model to feature number 206, superpathway of demethylmenaquinol-6 biosynthesis I
+2026-11-27 15:54:38.410948 INFO::Fitting model to feature number 207, superpathway of demethylmenaquinol-8 biosynthesis I
+2026-11-27 15:54:38.429802 INFO::Fitting model to feature number 208, superpathway of demethylmenaquinol-9 biosynthesis
+2026-11-27 15:54:38.447752 INFO::Fitting model to feature number 209, ubiquinol-7 biosynthesis (late decarboxylation)
+2026-11-27 15:54:38.466285 INFO::Fitting model to feature number 210, superpathway of menaquinol-10 biosynthesis
+2026-11-27 15:54:38.48549 INFO::Fitting model to feature number 211, superpathway of menaquinol-11 biosynthesis
+2026-11-27 15:54:38.50229 INFO::Fitting model to feature number 212, superpathway of menaquinol-12 biosynthesis
+2026-11-27 15:54:38.519317 INFO::Fitting model to feature number 213, superpathway of menaquinol-13 biosynthesis
+2026-11-27 15:54:38.537425 INFO::Fitting model to feature number 214, superpathway of geranylgeranyldiphosphate biosynthesis I (via mevalonate)
+2026-11-27 15:54:38.587462 INFO::Fitting model to feature number 215, partial TCA cycle (obligate autotrophs)
+2026-11-27 15:54:38.607041 INFO::Fitting model to feature number 216, superpathway of heme b biosynthesis from glutamate
+2026-11-27 15:54:38.62568 INFO::Fitting model to feature number 217, superpathway of heme b biosynthesis from glycine
+2026-11-27 15:54:38.643925 INFO::Fitting model to feature number 218, cis-vaccenate biosynthesis
+2026-11-27 15:54:38.680427 INFO::Fitting model to feature number 219, stearate biosynthesis II (bacteria and plants)
+2026-11-27 15:54:38.728584 INFO::Fitting model to feature number 220, linoleate biosynthesis I (plants)
+2026-11-27 15:54:38.746247 INFO::Fitting model to feature number 221, superpathway of phenylethylamine degradation
+2026-11-27 15:54:38.765752 INFO::Fitting model to feature number 222, 3,5-dichlorocatechol degradation
+2026-11-27 15:54:38.790536 INFO::Fitting model to feature number 223, 4-chlorocatechol degradation
+2026-11-27 15:54:38.799165 WARNING::Fitting problem for feature 223 returning NA
+2026-11-27 15:54:38.800732 INFO::Fitting model to feature number 224, 3-chlorocatechol degradation I (ortho)
+2026-11-27 15:54:38.810951 WARNING::Fitting problem for feature 224 returning NA
+2026-11-27 15:54:38.812468 INFO::Fitting model to feature number 225, 4,5-dichlorocatechol degradation
+2026-11-27 15:54:38.821268 WARNING::Fitting problem for feature 225 returning NA
+2026-11-27 15:54:38.822576 INFO::Fitting model to feature number 226, chlorosalicylate degradation
+2026-11-27 15:54:38.830236 WARNING::Fitting problem for feature 226 returning NA
+2026-11-27 15:54:38.831418 INFO::Fitting model to feature number 227, 5-aminoimidazole ribonucleotide biosynthesis I
+2026-11-27 15:54:38.850511 INFO::Fitting model to feature number 228, 5-aminoimidazole ribonucleotide biosynthesis II
+2026-11-27 15:54:38.868291 INFO::Fitting model to feature number 229, inosine-5'-phosphate biosynthesis I
+2026-11-27 15:54:38.885372 INFO::Fitting model to feature number 230, inosine-5'-phosphate biosynthesis II
+2026-11-27 15:54:38.902584 INFO::Fitting model to feature number 231, superpathway of guanosine nucleotides de novo biosynthesis II
+2026-11-27 15:54:38.920458 INFO::Fitting model to feature number 232, superpathway of adenosine nucleotides de novo biosynthesis II
+2026-11-27 15:54:38.938039 INFO::Fitting model to feature number 233, CMP-N-acetylneuraminate biosynthesis I (eukaryotes)
+2026-11-27 15:54:38.954966 INFO::Fitting model to feature number 234, 6-hydroxymethyl-dihydropterin diphosphate biosynthesis I
+2026-11-27 15:54:38.972694 INFO::Fitting model to feature number 235, S-adenosyl-L-methionine salvage I
+2026-11-27 15:54:38.990073 INFO::Fitting model to feature number 236, 3-dehydroquinate biosynthesis II (archaea)
+2026-11-27 15:54:39.020223 WARNING::Fitting problem for feature 236 a warning was issued
+2026-11-27 15:54:39.021025 WARNING::Fitting problem for feature 236 returning NA
+2026-11-27 15:54:39.022146 INFO::Fitting model to feature number 237, chorismate biosynthesis from 3-dehydroquinate
+2026-11-27 15:54:39.040062 INFO::Fitting model to feature number 238, chorismate biosynthesis II (archaea)
+2026-11-27 15:54:39.071093 WARNING::Fitting problem for feature 238 a warning was issued
+2026-11-27 15:54:39.071897 WARNING::Fitting problem for feature 238 returning NA
+2026-11-27 15:54:39.072908 INFO::Fitting model to feature number 239, flavin biosynthesis III (fungi)
+2026-11-27 15:54:39.090836 INFO::Fitting model to feature number 240, superpathway of salicylate degradation
+2026-11-27 15:54:39.108334 INFO::Fitting model to feature number 241, 4-methylcatechol degradation (ortho cleavage)
+2026-11-27 15:54:39.156588 INFO::Fitting model to feature number 242, 3-chlorocatechol degradation II (ortho)
+2026-11-27 15:54:39.170018 WARNING::Fitting problem for feature 242 returning NA
+2026-11-27 15:54:39.171171 INFO::Fitting model to feature number 243, 2-aminophenol degradation
+2026-11-27 15:54:39.189145 INFO::Fitting model to feature number 244, starch biosynthesis
+2026-11-27 15:54:39.206971 INFO::Fitting model to feature number 245, superpathway of menaquinol-8 biosynthesis II
+2026-11-27 15:54:39.225625 INFO::Fitting model to feature number 246, superpathway of adenosylcobalamin salvage from cobinamide II
+2026-11-27 15:54:39.242899 INFO::Fitting model to feature number 247, isoprene biosynthesis I
+2026-11-27 15:54:39.260306 INFO::Fitting model to feature number 248, superpathway of 5-aminoimidazole ribonucleotide biosynthesis
+2026-11-27 15:54:39.28544 INFO::Fitting model to feature number 249, superpathway of L-cysteine biosynthesis (mammalian)
+2026-11-27 15:54:39.338547 INFO::Fitting model to feature number 250, superpathway of L-cysteine biosynthesis (fungi)
+2026-11-27 15:54:39.360702 INFO::Fitting model to feature number 251, superpathway of putrescine biosynthesis
+2026-11-27 15:54:39.381613 INFO::Fitting model to feature number 252, L-tryptophan degradation X (mammalian, via tryptamine)
+2026-11-27 15:54:39.401526 INFO::Fitting model to feature number 253, serotonin degradation
+2026-11-27 15:54:39.423077 INFO::Fitting model to feature number 254, D-galactose degradation I (Leloir pathway)
+2026-11-27 15:54:39.442089 INFO::Fitting model to feature number 255, L-lysine degradation X
+2026-11-27 15:54:39.460609 INFO::Fitting model to feature number 256, superpathway of vanillin and vanillate degradation
+2026-11-27 15:54:39.479948 INFO::Fitting model to feature number 257, syringate degradation
+2026-11-27 15:54:39.500563 INFO::Fitting model to feature number 258, noradrenaline and adrenaline degradation
+2026-11-27 15:54:39.517712 INFO::Fitting model to feature number 259, L-arginine degradation XIV (oxidative Stickland reaction)
+2026-11-27 15:54:39.535886 INFO::Fitting model to feature number 260, purine nucleotides degradation II (aerobic)
+2026-11-27 15:54:39.554703 INFO::Fitting model to feature number 261, mono-trans, poly-cis decaprenyl phosphate biosynthesis
+2026-11-27 15:54:39.572763 INFO::Fitting model to feature number 262, peptidoglycan biosynthesis III (mycobacteria)
+2026-11-27 15:54:39.589809 INFO::Fitting model to feature number 263, UDP-N-acetylmuramoyl-pentapeptide biosynthesis II (lysine-containing)
+2026-11-27 15:54:39.608899 INFO::Fitting model to feature number 264, UDP-N-acetylmuramoyl-pentapeptide biosynthesis I (meso-diaminopimelate containing)
+2026-11-27 15:54:39.625878 INFO::Fitting model to feature number 265, superpathway of 2,3-butanediol biosynthesis
+2026-11-27 15:54:39.643728 INFO::Fitting model to feature number 266, mycolyl-arabinogalactan-peptidoglycan complex biosynthesis
+2026-11-27 15:54:39.661759 INFO::Fitting model to feature number 267, superpathway of mycolyl-arabinogalactan-peptidoglycan complex biosynthesis
+2026-11-27 15:54:39.679683 INFO::Fitting model to feature number 268, arsenate detoxification IV (mycothiol)
+2026-11-27 15:54:39.698642 INFO::Fitting model to feature number 269, 4-hydroxybenzoate biosynthesis III (plants)
+2026-11-27 15:54:39.75124 INFO::Fitting model to feature number 270, Kdo transfer to lipid IVA III (Chlamydia)
+2026-11-27 15:54:39.785427 INFO::Fitting model to feature number 271, peptidoglycan biosynthesis V (&beta;-lactam resistance)
+2026-11-27 15:54:39.833277 INFO::Fitting model to feature number 272, peptidoglycan biosynthesis IV (Enterococcus faecium)
+2026-11-27 15:54:39.854201 INFO::Fitting model to feature number 273, GDP-D-glycero-&alpha;-D-manno-heptose biosynthesis
+2026-11-27 15:54:39.872221 INFO::Fitting model to feature number 274, D-galacturonate degradation II
+2026-11-27 15:54:39.89319 INFO::Fitting model to feature number 275, D-glucuronate degradation II
+2026-11-27 15:54:39.914799 INFO::Fitting model to feature number 276, L-tryptophan degradation XII (Geobacillus)
+2026-11-27 15:54:39.935645 INFO::Fitting model to feature number 277, stachyose degradation
+2026-11-27 15:54:39.958501 INFO::Fitting model to feature number 278, mannitol cycle
+2026-11-27 15:54:39.978878 INFO::Fitting model to feature number 279, norspermidine biosynthesis
+2026-11-27 15:54:39.997266 INFO::Fitting model to feature number 280, superpathway of polyamine biosynthesis III
+2026-11-27 15:54:40.015617 INFO::Fitting model to feature number 281, spirilloxanthin and 2,2'-diketo-spirilloxanthin biosynthesis
+2026-11-27 15:54:40.034556 INFO::Fitting model to feature number 282, pyruvate fermentation to acetone
+2026-11-27 15:54:40.053428 INFO::Fitting model to feature number 283, superpathway of guanosine nucleotides degradation (plants)
+2026-11-27 15:54:40.072224 INFO::Fitting model to feature number 284, guanosine nucleotides degradation II
+2026-11-27 15:54:40.089329 INFO::Fitting model to feature number 285, guanosine nucleotides degradation I
+2026-11-27 15:54:40.108919 INFO::Fitting model to feature number 286, guanosine nucleotides degradation III
+2026-11-27 15:54:40.127077 INFO::Fitting model to feature number 287, adenine and adenosine salvage III
+2026-11-27 15:54:40.145026 INFO::Fitting model to feature number 288, superpathway of tetrahydrofolate biosynthesis
+2026-11-27 15:54:40.163573 INFO::Fitting model to feature number 289, superpathway of L-phenylalanine biosynthesis
+2026-11-27 15:54:40.18264 INFO::Fitting model to feature number 290, superpathway of L-tyrosine biosynthesis
+2026-11-27 15:54:40.201402 INFO::Fitting model to feature number 291, superpathway of sulfolactate degradation
+2026-11-27 15:54:40.219198 INFO::Fitting model to feature number 292, phosphopantothenate biosynthesis III (archaebacteria)
+2026-11-27 15:54:40.226865 WARNING::Fitting problem for feature 292 returning NA
+2026-11-27 15:54:40.238001 INFO::Fitting model to feature number 293, cis-geranyl-CoA degradation
+2026-11-27 15:54:40.256803 INFO::Fitting model to feature number 294, superpathway of sulfide oxidation (phototrophic sulfur bacteria)
+2026-11-27 15:54:40.275446 INFO::Fitting model to feature number 295, cinnamate and 3-hydroxycinnamate degradation to 2-hydroxypentadienoate
+2026-11-27 15:54:40.294409 INFO::Fitting model to feature number 296, queuosine biosynthesis I (de novo)
+2026-11-27 15:54:40.31285 INFO::Fitting model to feature number 297, preQ0 biosynthesis
+2026-11-27 15:54:40.366646 INFO::Fitting model to feature number 298, starch degradation III
+2026-11-27 15:54:40.385247 INFO::Fitting model to feature number 299, nitrate reduction VII (denitrification)
+2026-11-27 15:54:40.418456 INFO::Fitting model to feature number 300, CMP-legionaminate biosynthesis I
+2026-11-27 15:54:40.469058 INFO::Fitting model to feature number 301, phosphatidylcholine acyl editing
+2026-11-27 15:54:40.486754 INFO::Fitting model to feature number 302, dTDP-&alpha;-D-forosamine biosynthesis
+2026-11-27 15:54:40.489182 INFO::Fitting model to feature number 303, molybdopterin biosynthesis
+2026-11-27 15:54:40.507449 INFO::Fitting model to feature number 304, fatty acid &beta;-oxidation V (unsaturated, odd number, di-isomerase-dependent)
+2026-11-27 15:54:40.527598 INFO::Fitting model to feature number 305, all-trans-farnesol biosynthesis
+2026-11-27 15:54:40.546921 INFO::Fitting model to feature number 306, long chain fatty acid ester synthesis (engineered)
+2026-11-27 15:54:40.55749 WARNING::Fitting problem for feature 306 returning NA
+2026-11-27 15:54:40.558968 INFO::Fitting model to feature number 307, thiazole component of thiamine diphosphate biosynthesis II
+2026-11-27 15:54:40.581447 INFO::Fitting model to feature number 308, superpathway of thiamine diphosphate biosynthesis II
+2026-11-27 15:54:40.600033 INFO::Fitting model to feature number 309, thiamine diphosphate salvage II
+2026-11-27 15:54:40.6191 INFO::Fitting model to feature number 310, superpathway of glucose and xylose degradation
+2026-11-27 15:54:40.637773 INFO::Fitting model to feature number 311, chitin degradation II (Vibrio)
+2026-11-27 15:54:40.656889 INFO::Fitting model to feature number 312, chitin derivatives degradation
+2026-11-27 15:54:40.674769 INFO::Fitting model to feature number 313, 6-gingerol analog biosynthesis (engineered)
+2026-11-27 15:54:40.693751 INFO::Fitting model to feature number 314, L-N&delta;-acetylornithine biosynthesis
+2026-11-27 15:54:40.711681 INFO::Fitting model to feature number 315, seleno-amino acid biosynthesis (plants)
+2026-11-27 15:54:40.7293 INFO::Fitting model to feature number 316, cholesterol degradation to androstenedione II (cholesterol dehydrogenase)
+2026-11-27 15:54:40.747384 INFO::Fitting model to feature number 317, sitosterol degradation to androstenedione
+2026-11-27 15:54:40.766152 INFO::Fitting model to feature number 318, mandelate degradation to acetyl-CoA
+2026-11-27 15:54:40.785064 INFO::Fitting model to feature number 319, L-ascorbate degradation II (bacterial, aerobic)
+2026-11-27 15:54:40.803536 INFO::Fitting model to feature number 320, superpathway of trimethylamine degradation
+2026-11-27 15:54:40.821959 INFO::Fitting model to feature number 321, TCA cycle V (2-oxoglutarate synthase)
+2026-11-27 15:54:40.840618 INFO::Fitting model to feature number 322, 1,5-anhydrofructose degradation
+2026-11-27 15:54:40.859188 INFO::Fitting model to feature number 323, 2,2'-dihydroxybiphenyl degradation
+2026-11-27 15:54:40.86196 INFO::Fitting model to feature number 324, (S)-propane-1,2-diol degradation
+2026-11-27 15:54:40.88004 INFO::Fitting model to feature number 325, L-methionine biosynthesis II
+2026-11-27 15:54:40.897677 INFO::Fitting model to feature number 326, phosphatidate metabolism, as a signaling molecule
+2026-11-27 15:54:40.947982 INFO::Fitting model to feature number 327, cyanophycin metabolism
+2026-11-27 15:54:40.970745 INFO::Fitting model to feature number 328, hopanoid biosynthesis (bacteria)
+2026-11-27 15:54:40.990783 INFO::Fitting model to feature number 329, nitrifier denitrification
+2026-11-27 15:54:41.009712 INFO::Fitting model to feature number 330, UDP-2,3-diacetamido-2,3-dideoxy-&alpha;-D-mannuronate biosynthesis
+2026-11-27 15:54:41.036988 INFO::Fitting model to feature number 331, fatty acid salvage
+2026-11-27 15:54:41.102335 INFO::Fitting model to feature number 332, vanillin and vanillate degradation I
+2026-11-27 15:54:41.121443 INFO::Fitting model to feature number 333, vanillin and vanillate degradation II
+2026-11-27 15:54:41.142128 INFO::Fitting model to feature number 334, pyruvate fermentation to isobutanol (engineered)
+2026-11-27 15:54:41.162984 INFO::Fitting model to feature number 335, C4 photosynthetic carbon assimilation cycle, NAD-ME type
+2026-11-27 15:54:41.18608 INFO::Fitting model to feature number 336, C4 photosynthetic carbon assimilation cycle, PEPCK type
+2026-11-27 15:54:41.209639 INFO::Fitting model to feature number 337, chitin deacetylation
+2026-11-27 15:54:41.230237 INFO::Fitting model to feature number 338, 3,8-divinyl-chlorophyllide a biosynthesis III (aerobic, light independent)
+2026-11-27 15:54:41.249154 INFO::Fitting model to feature number 339, pyrimidine deoxyribonucleosides salvage
+2026-11-27 15:54:41.268139 INFO::Fitting model to feature number 340, superpathway of pyrimidine nucleobases salvage
+2026-11-27 15:54:41.28659 INFO::Fitting model to feature number 341, nicotinate degradation I
+2026-11-27 15:54:41.304106 INFO::Fitting model to feature number 342, adenosine deoxyribonucleotides de novo biosynthesis II
+2026-11-27 15:54:41.32087 INFO::Fitting model to feature number 343, guanosine ribonucleotides de novo biosynthesis
+2026-11-27 15:54:41.339502 INFO::Fitting model to feature number 344, guanosine deoxyribonucleotides de novo biosynthesis II
+2026-11-27 15:54:41.359302 INFO::Fitting model to feature number 345, superpathway of guanosine nucleotides de novo biosynthesis I
+2026-11-27 15:54:41.377465 INFO::Fitting model to feature number 346, superpathway of adenosine nucleotides de novo biosynthesis I
+2026-11-27 15:54:41.396244 INFO::Fitting model to feature number 347, inosine-5'-phosphate biosynthesis III
+2026-11-27 15:54:41.415596 INFO::Fitting model to feature number 348, myo-, chiro- and scyllo-inositol degradation
+2026-11-27 15:54:41.433272 INFO::Fitting model to feature number 349, sucrose biosynthesis II
+2026-11-27 15:54:41.451645 INFO::Fitting model to feature number 350, superpathway of L-lysine, L-threonine and L-methionine biosynthesis II
+2026-11-27 15:54:41.469497 INFO::Fitting model to feature number 351, TCA cycle VII (acetate-producers)
+2026-11-27 15:54:41.488803 INFO::Fitting model to feature number 352, ergothioneine biosynthesis I (bacteria)
+2026-11-27 15:54:41.506496 INFO::Fitting model to feature number 353, cytosolic NADPH production (yeast)
+2026-11-27 15:54:41.553128 INFO::Fitting model to feature number 354, mitochondrial NADPH production (yeast)
+2026-11-27 15:54:41.576285 INFO::Fitting model to feature number 355, 4-amino-2-methyl-5-diphosphomethylpyrimidine biosynthesis II
+2026-11-27 15:54:41.594469 INFO::Fitting model to feature number 356, D-xylose degradation IV
+2026-11-27 15:54:41.612866 INFO::Fitting model to feature number 357, L-arabinose degradation IV
+2026-11-27 15:54:41.632042 INFO::Fitting model to feature number 358, dTDP-N-acetylthomosamine biosynthesis
+2026-11-27 15:54:41.650903 INFO::Fitting model to feature number 359, dTDP-N-acetylviosamine biosynthesis
+2026-11-27 15:54:41.716148 INFO::Fitting model to feature number 360, superpathway of GDP-mannose-derived O-antigen building blocks biosynthesis
+2026-11-27 15:54:41.739812 INFO::Fitting model to feature number 361, superpathway of UDP-glucose-derived O-antigen building blocks biosynthesis
+2026-11-27 15:54:41.760118 INFO::Fitting model to feature number 362, superpathway of UDP-N-acetylglucosamine-derived O-antigen building blocks biosynthesis
+2026-11-27 15:54:41.769769 WARNING::Fitting problem for feature 362 returning NA
+2026-11-27 15:54:41.77131 INFO::Fitting model to feature number 363, superpathway of anaerobic sucrose degradation
+2026-11-27 15:54:41.792585 INFO::Fitting model to feature number 364, sucrose biosynthesis III
+2026-11-27 15:54:41.809795 INFO::Fitting model to feature number 365, thiamine diphosphate salvage IV (yeast)
+2026-11-27 15:54:41.830336 INFO::Fitting model to feature number 366, thiamine phosphate formation from pyrithiamine and oxythiamine (yeast)
+2026-11-27 15:54:41.850221 INFO::Fitting model to feature number 367, 1,4-dihydroxy-6-naphthoate biosynthesis II
+2026-11-27 15:54:41.868577 INFO::Fitting model to feature number 368, superpathway of demethylmenaquinol-6 biosynthesis II
+2026-11-27 15:54:41.886266 INFO::Fitting model to feature number 369, 1,4-dihydroxy-6-naphthoate biosynthesis I
+2026-11-27 15:54:41.905348 INFO::Fitting model to feature number 370, cob(II)yrinate a,c-diamide biosynthesis II (late cobalt incorporation)
+2026-11-27 15:54:41.923068 INFO::Fitting model to feature number 371, cob(II)yrinate a,c-diamide biosynthesis I (early cobalt insertion)
+2026-11-27 15:54:41.941915 INFO::Fitting model to feature number 372, anaerobic energy metabolism (invertebrates, cytosol)
+2026-11-27 15:54:41.959422 INFO::Fitting model to feature number 373, taxadiene biosynthesis (engineered)
+2026-11-27 15:54:41.977545 INFO::Fitting model to feature number 374, methylphosphonate degradation II
+2026-11-27 15:54:41.99664 INFO::Fitting model to feature number 375, L-arginine biosynthesis IV (archaebacteria)
+2026-11-27 15:54:42.014404 INFO::Fitting model to feature number 376, phospholipid remodeling (phosphatidylethanolamine, yeast)
+2026-11-27 15:54:42.034236 INFO::Fitting model to feature number 377, aromatic biogenic amine degradation (bacteria)
+2026-11-27 15:54:42.05236 INFO::Fitting model to feature number 378, sulfoquinovose degradation I
+2026-11-27 15:54:42.072535 INFO::Fitting model to feature number 379, &beta;-(1,4)-mannan degradation
+2026-11-27 15:54:42.094147 INFO::Fitting model to feature number 380, 2,3-dihydroxybenzoate degradation
+2026-11-27 15:54:42.112421 INFO::Fitting model to feature number 381, methylerythritol phosphate pathway II
+2026-11-27 15:54:42.164526 INFO::Fitting model to feature number 382, (8E,10E)-dodeca-8,10-dienol biosynthesis
+2026-11-27 15:54:42.198361 WARNING::Fitting problem for feature 382 a warning was issued
+2026-11-27 15:54:42.199166 WARNING::Fitting problem for feature 382 returning NA
+2026-11-27 15:54:42.200336 INFO::Fitting model to feature number 383, gondoate biosynthesis (anaerobic)
+2026-11-27 15:54:42.236264 INFO::Fitting model to feature number 384, CMP-8-amino-3,8-dideoxy-D-manno-octulosonate biosynthesis
+2026-11-27 15:54:42.282169 INFO::Fitting model to feature number 385, NAD salvage pathway II (PNC IV cycle)
+2026-11-27 15:54:42.302842 INFO::Fitting model to feature number 386, plasmalogen degradation
+2026-11-27 15:54:42.323347 INFO::Fitting model to feature number 387, reductive acetyl coenzyme A pathway II (autotrophic methanogens)
+2026-11-27 15:54:42.342788 INFO::Fitting model to feature number 388, UMP biosynthesis II
+2026-11-27 15:54:42.362836 INFO::Fitting model to feature number 389, UMP biosynthesis III
+2026-11-27 15:54:42.382583 INFO::Fitting model to feature number 390, (aminomethyl)phosphonate degradation
+2026-11-27 15:54:42.402017 INFO::Fitting model to feature number 391, glyphosate degradation III
+2026-11-27 15:54:42.420864 INFO::Fitting model to feature number 392, teichuronic acid biosynthesis (B. subtilis 168)
+2026-11-27 15:54:42.439483 INFO::Fitting model to feature number 393, coenzyme A biosynthesis II (eukaryotic)
+2026-11-27 15:54:42.456973 INFO::Fitting model to feature number 394, crotonyl-CoA/ethylmalonyl-CoA/hydroxybutyryl-CoA cycle (engineered)
+2026-11-27 15:54:42.475727 INFO::Fitting model to feature number 395, ectoine degradation
+2026-11-27 15:54:42.492912 INFO::Fitting model to feature number 396, (5Z)-dodecenoate biosynthesis II
+2026-11-27 15:54:42.512334 INFO::Fitting model to feature number 397, D-erythronate degradation II
+2026-11-27 15:54:42.530688 INFO::Fitting model to feature number 398, L-threonate degradation
+2026-11-27 15:54:42.549014 INFO::Fitting model to feature number 399, anhydromuropeptides recycling II
+2026-11-27 15:54:42.567443 INFO::Fitting model to feature number 400, glycogen biosynthesis III (from &alpha;-maltose 1-phosphate)
+2026-11-27 15:54:42.585947 INFO::Fitting model to feature number 401, glucosylglycerol biosynthesis
+2026-11-27 15:54:42.605186 INFO::Fitting model to feature number 402, firefly bioluminescence
+2026-11-27 15:54:42.613536 WARNING::Fitting problem for feature 402 returning NA
+2026-11-27 15:54:42.614696 INFO::Fitting model to feature number 403, 5-oxo-L-proline metabolism
+2026-11-27 15:54:42.632879 INFO::Fitting model to feature number 404, flexixanthin biosynthesis
+2026-11-27 15:54:42.6512 INFO::Fitting model to feature number 405, 4-oxopentanoate degradation
+2026-11-27 15:54:42.659143 WARNING::Fitting problem for feature 405 returning NA
+2026-11-27 15:54:42.66018 INFO::Fitting model to feature number 406, UDP-N-acetylmuramoyl-pentapeptide biosynthesis III (meso-diaminopimelate containing)
+2026-11-27 15:54:42.678231 INFO::Fitting model to feature number 407, L-methionine biosynthesis IV
+2026-11-27 15:54:42.696948 INFO::Fitting model to feature number 408, superpathway of menaquinol-8 biosynthesis III
+2026-11-27 15:54:42.74986 INFO::Fitting model to feature number 409, Entner-Doudoroff pathway I
+2026-11-27 15:54:42.776643 INFO::Fitting model to feature number 410, homocysteine and cysteine interconversion
+2026-11-27 15:54:42.83541 INFO::Fitting model to feature number 411, L-serine biosynthesis II
+2026-11-27 15:54:42.856033 INFO::Fitting model to feature number 412, D-xylose degradation V
+2026-11-27 15:54:42.876831 INFO::Fitting model to feature number 413, palmitoyl ethanolamide biosynthesis
+2026-11-27 15:54:42.887478 WARNING::Fitting problem for feature 413 returning NA
+2026-11-27 15:54:42.88864 INFO::Fitting model to feature number 414, lipid IVA biosynthesis (P. putida)
+2026-11-27 15:54:42.90872 INFO::Fitting model to feature number 415, picolinate degradation
+2026-11-27 15:54:42.931696 INFO::Fitting model to feature number 416, 5'-deoxyadenosine degradation II
+2026-11-27 15:54:42.954836 INFO::Fitting model to feature number 417, pentose phosphate pathway (non-oxidative branch) II
+2026-11-27 15:54:42.976638 INFO::Fitting model to feature number 418, L-arginine degradation XIII (reductive Stickland reaction)
+2026-11-27 15:54:42.997054 INFO::Fitting model to feature number 419, L-glutamate degradation XI (reductive Stickland reaction)
+2026-11-27 15:54:43.017543 INFO::Fitting model to feature number 420, superpathway of sulfur amino acid biosynthesis (Saccharomyces cerevisiae)
+2026-11-27 15:54:43.037245 INFO::Fitting model to feature number 421, fructan biosynthesis
+2026-11-27 15:54:43.056494 INFO::Fitting model to feature number 422, superpathway of purine nucleotides de novo biosynthesis I
+2026-11-27 15:54:43.075306 INFO::Fitting model to feature number 423, mevalonate pathway I (eukaryotes and bacteria)
+2026-11-27 15:54:43.094324 INFO::Fitting model to feature number 424, L-cysteine biosynthesis VI (from L-methionine)
+2026-11-27 15:54:43.112828 INFO::Fitting model to feature number 425, superpathway of L-alanine biosynthesis
+2026-11-27 15:54:43.131312 INFO::Fitting model to feature number 426, ADP-L-glycero-&beta;-D-manno-heptose biosynthesis
+2026-11-27 15:54:43.150336 INFO::Fitting model to feature number 427, anhydromuropeptides recycling I
+2026-11-27 15:54:43.168072 INFO::Fitting model to feature number 428, 3-phenylpropanoate and 3-(3-hydroxyphenyl)propanoate degradation
+2026-11-27 15:54:43.18643 INFO::Fitting model to feature number 429, purine ribonucleosides degradation
+2026-11-27 15:54:43.204119 INFO::Fitting model to feature number 430, superpathway of purine deoxyribonucleosides degradation
+2026-11-27 15:54:43.221709 INFO::Fitting model to feature number 431, CDP-diacylglycerol biosynthesis II
+2026-11-27 15:54:43.240461 INFO::Fitting model to feature number 432, oleate &beta;-oxidation
+2026-11-27 15:54:43.259863 INFO::Fitting model to feature number 433, polymyxin resistance
+2026-11-27 15:54:43.277751 INFO::Fitting model to feature number 434, superpathway of heme b biosynthesis from uroporphyrinogen-III
+2026-11-27 15:54:43.299564 INFO::Fitting model to feature number 435, ethanolamine utilization
+2026-11-27 15:54:43.352946 INFO::Fitting model to feature number 436, tRNA processing
+2026-11-27 15:54:43.376273 INFO::Fitting model to feature number 437, methylphosphonate degradation I
+2026-11-27 15:54:43.408016 INFO::Fitting model to feature number 438, peptidoglycan maturation (meso-diaminopimelate containing)
+2026-11-27 15:54:43.463433 INFO::Fitting model to feature number 439, superpathway of pyrimidine ribonucleotides de novo biosynthesis
+2026-11-27 15:54:43.484326 INFO::Fitting model to feature number 440, L-ascorbate degradation I (bacterial, anaerobic)
+2026-11-27 15:54:43.506712 INFO::Fitting model to feature number 441, phenylacetate degradation I (aerobic)
+2026-11-27 15:54:43.524701 INFO::Fitting model to feature number 442, allantoin degradation IV (anaerobic)
+2026-11-27 15:54:43.543715 INFO::Fitting model to feature number 443, 2-methylcitrate cycle I
+2026-11-27 15:54:43.566609 INFO::Fitting model to feature number 444, aspartate superpathway
+2026-11-27 15:54:43.588517 INFO::Fitting model to feature number 445, superpathway of pyridoxal 5'-phosphate biosynthesis and salvage
+2026-11-27 15:54:43.608812 INFO::Fitting model to feature number 446, (5Z)-dodecenoate biosynthesis I
+2026-11-27 15:54:43.628351 INFO::Fitting model to feature number 447, mycothiol biosynthesis
+2026-11-27 15:54:43.647156 INFO::Fitting model to feature number 448, assimilatory sulfate reduction IV
+2026-11-27 15:54:43.664781 INFO::Fitting model to feature number 449, ceramide de novo biosynthesis
+2026-11-27 15:54:43.666987 INFO::Fitting model to feature number 450, NAD salvage pathway V (PNC V cycle)
+2026-11-27 15:54:43.686751 INFO::Fitting model to feature number 451, nitrate reduction VI (assimilatory)
+2026-11-27 15:54:43.705593 INFO::Fitting model to feature number 452, phosphatidylglycerol biosynthesis I (plastidic)
+2026-11-27 15:54:43.722445 INFO::Fitting model to feature number 453, phosphatidylglycerol biosynthesis II (non-plastidic)
+2026-11-27 15:54:43.740801 INFO::Fitting model to feature number 454, superpathway of fermentation (Chlamydomonas reinhardtii)
+2026-11-27 15:54:43.758595 INFO::Fitting model to feature number 455, ketogenesis
+2026-11-27 15:54:43.777469 INFO::Fitting model to feature number 456, sucrose degradation V (sucrose &alpha;-glucosidase)
+2026-11-27 15:54:43.796086 INFO::Fitting model to feature number 457, ceramide degradation by &alpha;-oxidation
+2026-11-27 15:54:43.815082 INFO::Fitting model to feature number 458, phytol degradation
+2026-11-27 15:54:43.832325 INFO::Fitting model to feature number 459, fatty acid &beta;-oxidation VI (mammalian peroxisome)
+2026-11-27 15:54:43.851673 INFO::Fitting model to feature number 460, gluconeogenesis III
+2026-11-27 15:54:43.873171 INFO::Fitting model to feature number 461, superpathway of purine nucleotide salvage
+2026-11-27 15:54:43.892751 INFO::Fitting model to feature number 462, dopamine degradation
+2026-11-27 15:54:43.911325 INFO::Fitting model to feature number 463, NAD salvage pathway I (PNC VI cycle)
+2026-11-27 15:54:44.001846 INFO::Fitting model to feature number 464, NAD de novo biosynthesis I (from aspartate)
+2026-11-27 15:54:44.029503 INFO::Fitting model to feature number 465, pyridoxal 5'-phosphate biosynthesis I
+2026-11-27 15:54:44.050908 INFO::Fitting model to feature number 466, TCA cycle VI (Helicobacter)
+2026-11-27 15:54:44.070111 INFO::Fitting model to feature number 467, L-rhamnose degradation I
+2026-11-27 15:54:44.092933 INFO::Fitting model to feature number 468, flavin biosynthesis I (bacteria and plants)
+2026-11-27 15:54:44.111726 INFO::Fitting model to feature number 469, formaldehyde oxidation I
+2026-11-27 15:54:44.130831 INFO::Fitting model to feature number 470, adenosine nucleotides degradation II
+2026-11-27 15:54:44.149764 INFO::Fitting model to feature number 471, superpathway of L-serine and glycine biosynthesis I
+2026-11-27 15:54:44.168994 INFO::Fitting model to feature number 472, assimilatory sulfate reduction I
+2026-11-27 15:54:44.188201 INFO::Fitting model to feature number 473, sucrose biosynthesis I (from photosynthesis)
+2026-11-27 15:54:44.20746 INFO::Fitting model to feature number 474, superpathway of sulfate assimilation and cysteine biosynthesis
+2026-11-27 15:54:44.22604 INFO::Fitting model to feature number 475, superpathway of thiamine diphosphate biosynthesis III (eukaryotes)
+2026-11-27 15:54:44.244362 INFO::Fitting model to feature number 476, superpathway of L-threonine biosynthesis
+2026-11-27 15:54:44.262554 INFO::Fitting model to feature number 477, toluene degradation to 2-hydroxypentadienoate (via 4-methylcatechol)
+2026-11-27 15:54:44.282636 INFO::Fitting model to feature number 478, tRNA charging
+2026-11-27 15:54:44.301403 INFO::Fitting model to feature number 479, L-tyrosine degradation I
+2026-11-27 15:54:44.319484 INFO::Fitting model to feature number 480, UDP-N-acetyl-D-glucosamine biosynthesis I
+2026-11-27 15:54:44.337823 INFO::Fitting model to feature number 481, superpathway of allantoin degradation in plants
+2026-11-27 15:54:44.354773 INFO::Fitting model to feature number 482, ureide biosynthesis
+2026-11-27 15:54:44.371778 INFO::Fitting model to feature number 483, L-valine biosynthesis
+2026-11-27 15:54:44.405647 INFO::Performing tests against medians
+2026-11-27 15:54:49.798521 INFO::Counting total values for each feature
+2026-11-27 15:54:49.823528 INFO::Running the logistic model component
+2026-11-27 15:54:49.826062 DEBUG::Object: augment, Size: 56
+2026-11-27 15:54:49.826287 DEBUG::Object: cluster, Size: 0
+2026-11-27 15:54:49.82643 DEBUG::Object: cores, Size: 56
+2026-11-27 15:54:49.826564 DEBUG::Object: correction, Size: 112
+2026-11-27 15:54:49.826694 DEBUG::Object: extract_out, Size: 2704
+2026-11-27 15:54:49.826825 DEBUG::Object: feature_specific_covariate, Size: 0
+2026-11-27 15:54:49.82702 DEBUG::Object: feature_specific_covariate_name, Size: 0
+2026-11-27 15:54:49.827364 DEBUG::Object: feature_specific_covariate_record, Size: 0
+2026-11-27 15:54:49.827548 DEBUG::Object: features, Size: 276296
+2026-11-27 15:54:49.827675 DEBUG::Object: fixed_part, Size: 1568
+2026-11-27 15:54:49.827794 DEBUG::Object: formula, Size: 1848
+2026-11-27 15:54:49.827916 DEBUG::Object: fun_list, Size: 70920
+2026-11-27 15:54:49.828055 DEBUG::Object: func_to_run, Size: 435336
+2026-11-27 15:54:49.82816 DEBUG::Object: grouping, Size: 120
+2026-11-27 15:54:49.828268 DEBUG::Object: groups, Size: 48
+2026-11-27 15:54:49.828378 DEBUG::Object: median_comparison, Size: 56
+2026-11-27 15:54:49.828474 DEBUG::Object: median_comparison_threshold, Size: 56
+2026-11-27 15:54:49.828584 DEBUG::Object: metadata, Size: 17416
+2026-11-27 15:54:49.828684 DEBUG::Object: model, Size: 120
+2026-11-27 15:54:49.828798 DEBUG::Object: model_function, Size: 21016
+2026-11-27 15:54:49.828905 DEBUG::Object: new_formula, Size: 1848
+2026-11-27 15:54:49.829012 DEBUG::Object: ordereds, Size: 48
+2026-11-27 15:54:49.82911 DEBUG::Object: random_effects_formula, Size: 0
+2026-11-27 15:54:49.829217 DEBUG::Object: random_terms, Size: 392
+2026-11-27 15:54:49.829319 DEBUG::Object: ranef_function, Size: 0
+2026-11-27 15:54:49.829422 DEBUG::Object: save_models, Size: 56
+2026-11-27 15:54:49.829521 DEBUG::Object: small_random_effects, Size: 56
+2026-11-27 15:54:49.829631 DEBUG::Object: strata, Size: 48
+2026-11-27 15:54:49.829735 DEBUG::Object: subtract_median, Size: 56
+2026-11-27 15:54:49.829839 DEBUG::Object: summary_function, Size: 49424
+2026-11-27 15:54:49.829969 DEBUG::Object: func_to_run, Size: 435336
+2026-11-27 15:54:49.830223 INFO::Fitting model to feature number 1, 1,2-dichloroethane degradation
+2026-11-27 15:54:49.833732 INFO::Fitting model to feature number 2, 1,4-dichlorobenzene degradation
+2026-11-27 15:54:49.834511 INFO::Fitting model to feature number 3, folate transformations III (E. coli)
+2026-11-27 15:54:49.835165 INFO::Fitting model to feature number 4, 4-hydroxyphenylacetate degradation
+2026-11-27 15:54:49.838336 INFO::Fitting model to feature number 5, aerobactin biosynthesis
+2026-11-27 15:54:49.841265 INFO::Fitting model to feature number 6, superpathway of allantoin degradation in yeast
+2026-11-27 15:54:49.841949 INFO::Fitting model to feature number 7, homolactic fermentation
+2026-11-27 15:54:49.842559 INFO::Fitting model to feature number 8, glycolysis III (from glucose)
+2026-11-27 15:54:49.843146 INFO::Fitting model to feature number 9, superpathway of arginine and polyamine biosynthesis
+2026-11-27 15:54:49.843739 INFO::Fitting model to feature number 10, L-arginine degradation VIII (arginine oxidase pathway)
+2026-11-27 15:54:49.846665 INFO::Fitting model to feature number 11, superpathway of L-arginine, putrescine, and 4-aminobutanoate degradation
+2026-11-27 15:54:49.849383 INFO::Fitting model to feature number 12, L-ornithine biosynthesis II
+2026-11-27 15:54:49.849993 INFO::Fitting model to feature number 13, L-arginine biosynthesis I (via L-ornithine)
+2026-11-27 15:54:49.850585 INFO::Fitting model to feature number 14, L-arginine biosynthesis II (acetyl cycle)
+2026-11-27 15:54:49.851168 INFO::Fitting model to feature number 15, chorismate biosynthesis I
+2026-11-27 15:54:49.851808 INFO::Fitting model to feature number 16, superpathway of L-aspartate and L-asparagine biosynthesis
+2026-11-27 15:54:49.852436 INFO::Fitting model to feature number 17, L-arginine degradation II (AST pathway)
+2026-11-27 15:54:49.855353 INFO::Fitting model to feature number 18, superpathway of branched chain amino acid biosynthesis
+2026-11-27 15:54:49.856028 INFO::Fitting model to feature number 19, Calvin-Benson-Bassham cycle
+2026-11-27 15:54:49.856624 INFO::Fitting model to feature number 20, L-carnitine degradation I
+2026-11-27 15:54:49.859474 INFO::Fitting model to feature number 21, catechol degradation to &beta;-ketoadipate
+2026-11-27 15:54:49.860105 INFO::Fitting model to feature number 22, 3,8-divinyl-chlorophyllide a biosynthesis I (aerobic, light-dependent)
+2026-11-27 15:54:49.863284 INFO::Fitting model to feature number 23, L-citrulline biosynthesis
+2026-11-27 15:54:49.864053 INFO::Fitting model to feature number 24, coenzyme A biosynthesis I (prokaryotic)
+2026-11-27 15:54:49.864686 INFO::Fitting model to feature number 25, superpathway of coenzyme A biosynthesis III (mammals)
+2026-11-27 15:54:49.865374 INFO::Fitting model to feature number 26, superpathway of adenosylcobalamin salvage from cobinamide I
+2026-11-27 15:54:49.865984 INFO::Fitting model to feature number 27, reductive acetyl coenzyme A pathway I (homoacetogenic bacteria)
+2026-11-27 15:54:49.868901 INFO::Fitting model to feature number 28, colanic acid building blocks biosynthesis
+2026-11-27 15:54:49.869567 INFO::Fitting model to feature number 29, superpathway of aromatic amino acid biosynthesis
+2026-11-27 15:54:49.870205 INFO::Fitting model to feature number 30, creatinine degradation I
+2026-11-27 15:54:49.873215 INFO::Fitting model to feature number 31, L-lysine biosynthesis I
+2026-11-27 15:54:49.873873 INFO::Fitting model to feature number 32, D-arabinose degradation I
+2026-11-27 15:54:49.87678 INFO::Fitting model to feature number 33, nitrate reduction I (denitrification)
+2026-11-27 15:54:49.879789 INFO::Fitting model to feature number 34, superpathway of purine nucleotides de novo biosynthesis II
+2026-11-27 15:54:49.880463 INFO::Fitting model to feature number 35, glucose degradation (oxidative)
+2026-11-27 15:54:49.883422 INFO::Fitting model to feature number 36, dTDP-&beta;-L-rhamnose biosynthesis
+2026-11-27 15:54:49.884083 INFO::Fitting model to feature number 37, enterobacterial common antigen biosynthesis
+2026-11-27 15:54:49.886868 INFO::Fitting model to feature number 38, fatty acid &beta;-oxidation I (generic)
+2026-11-27 15:54:49.887512 INFO::Fitting model to feature number 39, mixed acid fermentation
+2026-11-27 15:54:49.888128 INFO::Fitting model to feature number 40, superpathway of tetrahydrofolate biosynthesis and salvage
+2026-11-27 15:54:49.888814 INFO::Fitting model to feature number 41, superpathway of fucose and rhamnose degradation
+2026-11-27 15:54:49.893992 INFO::Fitting model to feature number 42, fucose degradation
+2026-11-27 15:54:49.89779 INFO::Fitting model to feature number 43, D-galactarate degradation I
+2026-11-27 15:54:49.89868 INFO::Fitting model to feature number 44, galactitol degradation
+2026-11-27 15:54:49.903825 INFO::Fitting model to feature number 45, gallate degradation II
+2026-11-27 15:54:49.908967 INFO::Fitting model to feature number 46, gallate degradation I
+2026-11-27 15:54:49.914812 INFO::Fitting model to feature number 47, superpathway of N-acetylglucosamine, N-acetylmannosamine and N-acetylneuraminate degradation
+2026-11-27 15:54:49.915915 INFO::Fitting model to feature number 48, D-glucarate degradation I
+2026-11-27 15:54:49.916626 INFO::Fitting model to feature number 49, superpathway of D-glucarate and D-galactarate degradation
+2026-11-27 15:54:49.917255 INFO::Fitting model to feature number 50, gluconeogenesis I
+2026-11-27 15:54:49.917951 INFO::Fitting model to feature number 51, glucose and glucose-1-phosphate degradation
+2026-11-27 15:54:49.918557 INFO::Fitting model to feature number 52, GABA shunt
+2026-11-27 15:54:49.919177 INFO::Fitting model to feature number 53, L-ornithine biosynthesis I
+2026-11-27 15:54:49.919767 INFO::Fitting model to feature number 54, glycogen degradation I
+2026-11-27 15:54:49.920362 INFO::Fitting model to feature number 55, glycogen biosynthesis I (from ADP-D-Glucose)
+2026-11-27 15:54:49.921046 INFO::Fitting model to feature number 56, superpathway of glycol metabolism and degradation
+2026-11-27 15:54:49.924812 INFO::Fitting model to feature number 57, glycolysis I (from glucose 6-phosphate)
+2026-11-27 15:54:49.925518 INFO::Fitting model to feature number 58, superpathway of glycolysis and the Entner-Doudoroff pathway
+2026-11-27 15:54:49.92612 INFO::Fitting model to feature number 59, glyoxylate cycle
+2026-11-27 15:54:49.92669 INFO::Fitting model to feature number 60, superpathway of glycerol degradation to 1,3-propanediol
+2026-11-27 15:54:49.927337 INFO::Fitting model to feature number 61, 3-phenylpropanoate and 3-(3-hydroxyphenyl)propanoate degradation to 2-hydroxypentadienoate
+2026-11-27 15:54:49.927916 INFO::Fitting model to feature number 62, heme b biosynthesis I (aerobic)
+2026-11-27 15:54:49.928479 INFO::Fitting model to feature number 63, heme b biosynthesis V (aerobic)
+2026-11-27 15:54:49.929041 INFO::Fitting model to feature number 64, heme b biosynthesis II (oxygen-independent)
+2026-11-27 15:54:49.929631 INFO::Fitting model to feature number 65, superpathway of hexitol degradation (bacteria)
+2026-11-27 15:54:49.932441 INFO::Fitting model to feature number 66, L-histidine degradation I
+2026-11-27 15:54:49.933056 INFO::Fitting model to feature number 67, L-histidine biosynthesis
+2026-11-27 15:54:49.934033 INFO::Fitting model to feature number 68, L-methionine biosynthesis I
+2026-11-27 15:54:49.934976 INFO::Fitting model to feature number 69, L-methionine biosynthesis III
+2026-11-27 15:54:49.935678 INFO::Fitting model to feature number 70, L-isoleucine biosynthesis I (from threonine)
+2026-11-27 15:54:49.936424 INFO::Fitting model to feature number 71, superpathway of (Kdo)2-lipid A biosynthesis
+2026-11-27 15:54:49.939848 INFO::Fitting model to feature number 72, ketogluconate metabolism
+2026-11-27 15:54:49.943116 INFO::Fitting model to feature number 73, lactose and galactose degradation I
+2026-11-27 15:54:49.946193 INFO::Fitting model to feature number 74, phospholipases
+2026-11-27 15:54:49.946899 INFO::Fitting model to feature number 75, m-cresol degradation
+2026-11-27 15:54:49.949884 INFO::Fitting model to feature number 76, superpathway of S-adenosyl-L-methionine biosynthesis
+2026-11-27 15:54:49.950548 INFO::Fitting model to feature number 77, methanogenesis from acetate
+2026-11-27 15:54:49.953447 INFO::Fitting model to feature number 78, superpathway of methylglyoxal degradation
+2026-11-27 15:54:49.956507 INFO::Fitting model to feature number 79, methylgallate degradation
+2026-11-27 15:54:49.959346 INFO::Fitting model to feature number 80, superpathway of L-homoserine and L-methionine biosynthesis
+2026-11-27 15:54:49.960107 INFO::Fitting model to feature number 81, NAD salvage pathway III (to nicotinamide riboside)
+2026-11-27 15:54:49.963402 INFO::Fitting model to feature number 82, NAD de novo biosynthesis II (from tryptophan)
+2026-11-27 15:54:49.966372 INFO::Fitting model to feature number 83, lipid IVA biosynthesis (E. coli)
+2026-11-27 15:54:49.967093 INFO::Fitting model to feature number 84, methylerythritol phosphate pathway I
+2026-11-27 15:54:49.967725 INFO::Fitting model to feature number 85, pentose phosphate pathway (non-oxidative branch) I
+2026-11-27 15:54:49.968451 INFO::Fitting model to feature number 86, O-antigen building blocks biosynthesis (E. coli)
+2026-11-27 15:54:49.969097 INFO::Fitting model to feature number 87, superpathway of L-arginine and L-ornithine degradation
+2026-11-27 15:54:49.972164 INFO::Fitting model to feature number 88, superpathway of ornithine degradation
+2026-11-27 15:54:49.975242 INFO::Fitting model to feature number 89, ectoine biosynthesis
+2026-11-27 15:54:49.975917 INFO::Fitting model to feature number 90, TCA cycle IV (2-oxoglutarate decarboxylase)
+2026-11-27 15:54:49.976615 INFO::Fitting model to feature number 91, pyruvate fermentation to propanoate I
+2026-11-27 15:54:49.979406 INFO::Fitting model to feature number 92, superpathway of (R,R)-butanediol biosynthesis
+2026-11-27 15:54:49.980093 INFO::Fitting model to feature number 93, L-lysine fermentation to acetate and butanoate
+2026-11-27 15:54:49.980733 INFO::Fitting model to feature number 94, purine nucleobases degradation I (anaerobic)
+2026-11-27 15:54:49.983596 INFO::Fitting model to feature number 95, protocatechuate degradation I (meta-cleavage pathway)
+2026-11-27 15:54:49.986964 INFO::Fitting model to feature number 96, formaldehyde assimilation III (dihydroxyacetone cycle)
+2026-11-27 15:54:49.987667 INFO::Fitting model to feature number 97, octane oxidation
+2026-11-27 15:54:49.988279 INFO::Fitting model to feature number 98, reductive TCA cycle I
+2026-11-27 15:54:49.98897 INFO::Fitting model to feature number 99, coenzyme M biosynthesis I
+2026-11-27 15:54:49.99182 INFO::Fitting model to feature number 100, glycolysis V (Pyrococcus)
+2026-11-27 15:54:49.994841 INFO::Fitting model to feature number 101, adenosylcobalamin biosynthesis II (aerobic)
+2026-11-27 15:54:49.995496 INFO::Fitting model to feature number 102, superpathway of L-lysine, L-threonine and L-methionine biosynthesis I
+2026-11-27 15:54:49.996108 INFO::Fitting model to feature number 103, incomplete reductive TCA cycle
+2026-11-27 15:54:49.996696 INFO::Fitting model to feature number 104, superpathway of N-acetylneuraminate degradation
+2026-11-27 15:54:49.999582 INFO::Fitting model to feature number 105, hexitol fermentation to lactate, formate, ethanol and acetate
+2026-11-27 15:54:50.002541 INFO::Fitting model to feature number 106, myo-inositol degradation I
+2026-11-27 15:54:50.003215 INFO::Fitting model to feature number 107, phosphopantothenate biosynthesis I
+2026-11-27 15:54:50.003872 INFO::Fitting model to feature number 108, superpathway of coenzyme A biosynthesis I (bacteria)
+2026-11-27 15:54:50.004497 INFO::Fitting model to feature number 109, pentachlorophenol degradation
+2026-11-27 15:54:50.005133 INFO::Fitting model to feature number 110, pentose phosphate pathway
+2026-11-27 15:54:50.005858 INFO::Fitting model to feature number 111, peptidoglycan biosynthesis I (meso-diaminopimelate containing)
+2026-11-27 15:54:50.006549 INFO::Fitting model to feature number 112, superpathway of phospholipid biosynthesis I (bacteria)
+2026-11-27 15:54:50.00716 INFO::Fitting model to feature number 113, superpathway of polyamine biosynthesis II
+2026-11-27 15:54:50.007819 INFO::Fitting model to feature number 114, superpathway of polyamine biosynthesis I
+2026-11-27 15:54:50.00843 INFO::Fitting model to feature number 115, polyisoprenoid biosynthesis (E. coli)
+2026-11-27 15:54:50.009085 INFO::Fitting model to feature number 116, ppGpp metabolism
+2026-11-27 15:54:50.009698 INFO::Fitting model to feature number 117, protocatechuate degradation II (ortho-cleavage pathway)
+2026-11-27 15:54:50.010305 INFO::Fitting model to feature number 118, glycolysis IV
+2026-11-27 15:54:50.010936 INFO::Fitting model to feature number 119, CMP-3-deoxy-D-manno-octulosonate biosynthesis
+2026-11-27 15:54:50.011601 INFO::Fitting model to feature number 120, benzoyl-CoA degradation I (aerobic)
+2026-11-27 15:54:50.014525 INFO::Fitting model to feature number 121, mandelate degradation I
+2026-11-27 15:54:50.017408 INFO::Fitting model to feature number 122, superpathway of taurine degradation
+2026-11-27 15:54:50.020327 INFO::Fitting model to feature number 123, formaldehyde assimilation I (serine pathway)
+2026-11-27 15:54:50.020967 INFO::Fitting model to feature number 124, photorespiration
+2026-11-27 15:54:50.024332 INFO::Fitting model to feature number 125, formaldehyde assimilation II (assimilatory RuMP Cycle)
+2026-11-27 15:54:50.027669 INFO::Fitting model to feature number 126, superpathway of C1 compounds oxidation to CO2
+2026-11-27 15:54:50.031016 INFO::Fitting model to feature number 127, C4 photosynthetic carbon assimilation cycle, NADP-ME type
+2026-11-27 15:54:50.03187 INFO::Fitting model to feature number 128, L-lysine biosynthesis II
+2026-11-27 15:54:50.032625 INFO::Fitting model to feature number 129, L-lysine biosynthesis III
+2026-11-27 15:54:50.03341 INFO::Fitting model to feature number 130, superpathway of L-isoleucine biosynthesis I
+2026-11-27 15:54:50.034289 INFO::Fitting model to feature number 131, glycine betaine degradation I
+2026-11-27 15:54:50.034945 INFO::Fitting model to feature number 132, folate transformations II (plants)
+2026-11-27 15:54:50.035544 INFO::Fitting model to feature number 133, L-glutamate degradation IV
+2026-11-27 15:54:50.038772 INFO::Fitting model to feature number 134, phytate degradation I
+2026-11-27 15:54:50.042623 INFO::Fitting model to feature number 135, creatinine degradation II
+2026-11-27 15:54:50.046688 INFO::Fitting model to feature number 136, urea cycle
+2026-11-27 15:54:50.047595 INFO::Fitting model to feature number 137, biotin biosynthesis II
+2026-11-27 15:54:50.048599 INFO::Fitting model to feature number 138, 4-aminobutanoate degradation V
+2026-11-27 15:54:50.049693 INFO::Fitting model to feature number 139, L-histidine degradation II
+2026-11-27 15:54:50.050429 INFO::Fitting model to feature number 140, L-histidine degradation III
+2026-11-27 15:54:50.051183 INFO::Fitting model to feature number 141, L-lysine biosynthesis VI
+2026-11-27 15:54:50.051845 INFO::Fitting model to feature number 142, pyruvate fermentation to acetate and lactate II
+2026-11-27 15:54:50.05248 INFO::Fitting model to feature number 143, L-isoleucine biosynthesis II
+2026-11-27 15:54:50.055843 INFO::Fitting model to feature number 144, L-isoleucine biosynthesis III
+2026-11-27 15:54:50.056664 INFO::Fitting model to feature number 145, L-isoleucine biosynthesis IV
+2026-11-27 15:54:50.059605 INFO::Fitting model to feature number 146, superpathway of geranylgeranyl diphosphate biosynthesis II (via MEP)
+2026-11-27 15:54:50.060262 INFO::Fitting model to feature number 147, sphingolipid biosynthesis (plants)
+2026-11-27 15:54:50.062971 INFO::Fitting model to feature number 148, 2-oxobutanoate degradation I
+2026-11-27 15:54:50.063598 INFO::Fitting model to feature number 149, fatty acid &beta;-oxidation II (plant peroxisome)
+2026-11-27 15:54:50.0642 INFO::Fitting model to feature number 150, fatty acid &beta;-oxidation IV (unsaturated, even number)
+2026-11-27 15:54:50.064946 INFO::Fitting model to feature number 151, L-arginine biosynthesis III (via N-acetyl-L-citrulline)
+2026-11-27 15:54:50.065842 INFO::Fitting model to feature number 152, toluene degradation IV (aerobic) (via catechol)
+2026-11-27 15:54:50.12441 INFO::Fitting model to feature number 153, toluene degradation I (aerobic) (via o-cresol)
+2026-11-27 15:54:50.126858 INFO::Fitting model to feature number 154, toluene degradation III (aerobic) (via p-cresol)
+2026-11-27 15:54:50.130246 INFO::Fitting model to feature number 155, toluene degradation II (aerobic) (via 4-methylcatechol)
+2026-11-27 15:54:50.133419 INFO::Fitting model to feature number 156, tetrapyrrole biosynthesis I (from glutamate)
+2026-11-27 15:54:50.134046 INFO::Fitting model to feature number 157, tetrapyrrole biosynthesis II (from glycine)
+2026-11-27 15:54:50.134597 INFO::Fitting model to feature number 158, methyl-coenzyme M oxidation to CO2
+2026-11-27 15:54:50.137142 INFO::Fitting model to feature number 159, peptidoglycan biosynthesis II (staphylococci)
+2026-11-27 15:54:50.139731 INFO::Fitting model to feature number 160, superpathway of L-methionine salvage and degradation
+2026-11-27 15:54:50.143435 INFO::Fitting model to feature number 161, superpathway of L-methionine biosynthesis (by sulfhydrylation)
+2026-11-27 15:54:50.144097 INFO::Fitting model to feature number 162, superpathway of L-methionine biosynthesis (transsulfuration)
+2026-11-27 15:54:50.144711 INFO::Fitting model to feature number 163, petroselinate biosynthesis
+2026-11-27 15:54:50.145275 INFO::Fitting model to feature number 164, sucrose degradation IV (sucrose phosphorylase)
+2026-11-27 15:54:50.145829 INFO::Fitting model to feature number 165, reductive TCA cycle II
+2026-11-27 15:54:50.148779 INFO::Fitting model to feature number 166, catechol degradation I (meta-cleavage pathway)
+2026-11-27 15:54:50.149396 INFO::Fitting model to feature number 167, catechol degradation III (ortho-cleavage pathway)
+2026-11-27 15:54:50.14999 INFO::Fitting model to feature number 168, catechol degradation to 2-hydroxypentadienoate II
+2026-11-27 15:54:50.150848 INFO::Fitting model to feature number 169, catechol degradation II (meta-cleavage pathway)
+2026-11-27 15:54:50.151725 INFO::Fitting model to feature number 170, meta cleavage pathway of aromatic compounds
+2026-11-27 15:54:50.152662 INFO::Fitting model to feature number 171, aromatic compounds degradation via &beta;-ketoadipate
+2026-11-27 15:54:50.153422 INFO::Fitting model to feature number 172, glycolysis II (from fructose 6-phosphate)
+2026-11-27 15:54:50.15409 INFO::Fitting model to feature number 173, 4-nitrophenol degradation II
+2026-11-27 15:54:50.157208 INFO::Fitting model to feature number 174, pyruvate fermentation to propanoate II (acrylate pathway)
+2026-11-27 15:54:50.160393 INFO::Fitting model to feature number 175, purine nucleobases degradation II (anaerobic)
+2026-11-27 15:54:50.161359 INFO::Fitting model to feature number 176, vitamin B6 degradation
+2026-11-27 15:54:50.16439 INFO::Fitting model to feature number 177, L-glutamate and L-glutamine biosynthesis
+2026-11-27 15:54:50.165109 INFO::Fitting model to feature number 178, adenosylcobalamin biosynthesis I (anaerobic)
+2026-11-27 15:54:50.167739 INFO::Fitting model to feature number 179, L-arabinose degradation III
+2026-11-27 15:54:50.170356 INFO::Fitting model to feature number 180, D-arabinose degradation III
+2026-11-27 15:54:50.174189 INFO::Fitting model to feature number 181, 3,8-divinyl-chlorophyllide a biosynthesis II (anaerobic)
+2026-11-27 15:54:50.177421 INFO::Fitting model to feature number 182, superpathway of glyoxylate cycle and fatty acid degradation
+2026-11-27 15:54:50.17817 INFO::Fitting model to feature number 183, 4-nitrotoluene degradation II
+2026-11-27 15:54:50.181148 INFO::Fitting model to feature number 184, 2-nitrobenzoate degradation I
+2026-11-27 15:54:50.18443 INFO::Fitting model to feature number 185, L-tryptophan degradation to 2-amino-3-carboxymuconate semialdehyde
+2026-11-27 15:54:50.187645 INFO::Fitting model to feature number 186, 2-amino-3-carboxymuconate semialdehyde degradation to glutaryl-CoA
+2026-11-27 15:54:50.190625 INFO::Fitting model to feature number 187, 2-amino-3-carboxymuconate semialdehyde degradation to 2-hydroxypentadienoate
+2026-11-27 15:54:50.193697 INFO::Fitting model to feature number 188, L-tryptophan degradation IX
+2026-11-27 15:54:50.196774 INFO::Fitting model to feature number 189, GDP-mannose biosynthesis
+2026-11-27 15:54:50.197468 INFO::Fitting model to feature number 190, CDP-diacylglycerol biosynthesis I
+2026-11-27 15:54:50.19817 INFO::Fitting model to feature number 191, UMP biosynthesis I
+2026-11-27 15:54:50.198794 INFO::Fitting model to feature number 192, allantoin degradation to glyoxylate II
+2026-11-27 15:54:50.199432 INFO::Fitting model to feature number 193, inosine 5'-phosphate degradation
+2026-11-27 15:54:50.200045 INFO::Fitting model to feature number 194, allantoin degradation to glyoxylate III
+2026-11-27 15:54:50.200641 INFO::Fitting model to feature number 195, Rubisco shunt
+2026-11-27 15:54:50.201299 INFO::Fitting model to feature number 196, germacrene biosynthesis
+2026-11-27 15:54:50.204517 INFO::Fitting model to feature number 197, ethylmalonyl-CoA pathway
+2026-11-27 15:54:50.205255 INFO::Fitting model to feature number 198, L-arginine degradation IX (arginine:pyruvate transaminase pathway)
+2026-11-27 15:54:50.208127 INFO::Fitting model to feature number 199, 2-methylcitrate cycle II
+2026-11-27 15:54:50.208825 INFO::Fitting model to feature number 200, 2-carboxy-1,4-naphthoquinol biosynthesis
+2026-11-27 15:54:50.209546 INFO::Fitting model to feature number 201, superpathway of menaquinol-8 biosynthesis I
+2026-11-27 15:54:50.210177 INFO::Fitting model to feature number 202, superpathway of menaquinol-7 biosynthesis
+2026-11-27 15:54:50.210791 INFO::Fitting model to feature number 203, superpathway of menaquinol-9 biosynthesis
+2026-11-27 15:54:50.21384 INFO::Fitting model to feature number 204, superpathway of menaquinol-6 biosynthesis
+2026-11-27 15:54:50.214547 INFO::Fitting model to feature number 205, ubiquinol-7 biosynthesis (early decarboxylation)
+2026-11-27 15:54:50.215251 INFO::Fitting model to feature number 206, superpathway of demethylmenaquinol-6 biosynthesis I
+2026-11-27 15:54:50.215879 INFO::Fitting model to feature number 207, superpathway of demethylmenaquinol-8 biosynthesis I
+2026-11-27 15:54:50.216487 INFO::Fitting model to feature number 208, superpathway of demethylmenaquinol-9 biosynthesis
+2026-11-27 15:54:50.219307 INFO::Fitting model to feature number 209, ubiquinol-7 biosynthesis (late decarboxylation)
+2026-11-27 15:54:50.222348 INFO::Fitting model to feature number 210, superpathway of menaquinol-10 biosynthesis
+2026-11-27 15:54:50.225321 INFO::Fitting model to feature number 211, superpathway of menaquinol-11 biosynthesis
+2026-11-27 15:54:50.226022 INFO::Fitting model to feature number 212, superpathway of menaquinol-12 biosynthesis
+2026-11-27 15:54:50.226638 INFO::Fitting model to feature number 213, superpathway of menaquinol-13 biosynthesis
+2026-11-27 15:54:50.227255 INFO::Fitting model to feature number 214, superpathway of geranylgeranyldiphosphate biosynthesis I (via mevalonate)
+2026-11-27 15:54:50.227874 INFO::Fitting model to feature number 215, partial TCA cycle (obligate autotrophs)
+2026-11-27 15:54:50.228528 INFO::Fitting model to feature number 216, superpathway of heme b biosynthesis from glutamate
+2026-11-27 15:54:50.22913 INFO::Fitting model to feature number 217, superpathway of heme b biosynthesis from glycine
+2026-11-27 15:54:50.229729 INFO::Fitting model to feature number 218, cis-vaccenate biosynthesis
+2026-11-27 15:54:50.230329 INFO::Fitting model to feature number 219, stearate biosynthesis II (bacteria and plants)
+2026-11-27 15:54:50.230946 INFO::Fitting model to feature number 220, linoleate biosynthesis I (plants)
+2026-11-27 15:54:50.233805 INFO::Fitting model to feature number 221, superpathway of phenylethylamine degradation
+2026-11-27 15:54:50.234437 INFO::Fitting model to feature number 222, 3,5-dichlorocatechol degradation
+2026-11-27 15:54:50.234992 INFO::Fitting model to feature number 223, 4-chlorocatechol degradation
+2026-11-27 15:54:50.237408 INFO::Fitting model to feature number 224, 3-chlorocatechol degradation I (ortho)
+2026-11-27 15:54:50.239959 INFO::Fitting model to feature number 225, 4,5-dichlorocatechol degradation
+2026-11-27 15:54:50.243078 INFO::Fitting model to feature number 226, chlorosalicylate degradation
+2026-11-27 15:54:50.246024 INFO::Fitting model to feature number 227, 5-aminoimidazole ribonucleotide biosynthesis I
+2026-11-27 15:54:50.246667 INFO::Fitting model to feature number 228, 5-aminoimidazole ribonucleotide biosynthesis II
+2026-11-27 15:54:50.247216 INFO::Fitting model to feature number 229, inosine-5'-phosphate biosynthesis I
+2026-11-27 15:54:50.247747 INFO::Fitting model to feature number 230, inosine-5'-phosphate biosynthesis II
+2026-11-27 15:54:50.248348 INFO::Fitting model to feature number 231, superpathway of guanosine nucleotides de novo biosynthesis II
+2026-11-27 15:54:50.248894 INFO::Fitting model to feature number 232, superpathway of adenosine nucleotides de novo biosynthesis II
+2026-11-27 15:54:50.249436 INFO::Fitting model to feature number 233, CMP-N-acetylneuraminate biosynthesis I (eukaryotes)
+2026-11-27 15:54:50.252693 INFO::Fitting model to feature number 234, 6-hydroxymethyl-dihydropterin diphosphate biosynthesis I
+2026-11-27 15:54:50.253634 INFO::Fitting model to feature number 235, S-adenosyl-L-methionine salvage I
+2026-11-27 15:54:50.254385 INFO::Fitting model to feature number 236, 3-dehydroquinate biosynthesis II (archaea)
+2026-11-27 15:54:50.257467 INFO::Fitting model to feature number 237, chorismate biosynthesis from 3-dehydroquinate
+2026-11-27 15:54:50.258155 INFO::Fitting model to feature number 238, chorismate biosynthesis II (archaea)
+2026-11-27 15:54:50.261069 INFO::Fitting model to feature number 239, flavin biosynthesis III (fungi)
+2026-11-27 15:54:50.261731 INFO::Fitting model to feature number 240, superpathway of salicylate degradation
+2026-11-27 15:54:50.262577 INFO::Fitting model to feature number 241, 4-methylcatechol degradation (ortho cleavage)
+2026-11-27 15:54:50.265318 INFO::Fitting model to feature number 242, 3-chlorocatechol degradation II (ortho)
+2026-11-27 15:54:50.267885 INFO::Fitting model to feature number 243, 2-aminophenol degradation
+2026-11-27 15:54:50.270804 INFO::Fitting model to feature number 244, starch biosynthesis
+2026-11-27 15:54:50.271486 INFO::Fitting model to feature number 245, superpathway of menaquinol-8 biosynthesis II
+2026-11-27 15:54:50.274911 INFO::Fitting model to feature number 246, superpathway of adenosylcobalamin salvage from cobinamide II
+2026-11-27 15:54:50.275812 INFO::Fitting model to feature number 247, isoprene biosynthesis I
+2026-11-27 15:54:50.276506 INFO::Fitting model to feature number 248, superpathway of 5-aminoimidazole ribonucleotide biosynthesis
+2026-11-27 15:54:50.277149 INFO::Fitting model to feature number 249, superpathway of L-cysteine biosynthesis (mammalian)
+2026-11-27 15:54:50.277762 INFO::Fitting model to feature number 250, superpathway of L-cysteine biosynthesis (fungi)
+2026-11-27 15:54:50.278439 INFO::Fitting model to feature number 251, superpathway of putrescine biosynthesis
+2026-11-27 15:54:50.27906 INFO::Fitting model to feature number 252, L-tryptophan degradation X (mammalian, via tryptamine)
+2026-11-27 15:54:50.282033 INFO::Fitting model to feature number 253, serotonin degradation
+2026-11-27 15:54:50.282681 INFO::Fitting model to feature number 254, D-galactose degradation I (Leloir pathway)
+2026-11-27 15:54:50.283277 INFO::Fitting model to feature number 255, L-lysine degradation X
+2026-11-27 15:54:50.286192 INFO::Fitting model to feature number 256, superpathway of vanillin and vanillate degradation
+2026-11-27 15:54:50.289039 INFO::Fitting model to feature number 257, syringate degradation
+2026-11-27 15:54:50.291979 INFO::Fitting model to feature number 258, noradrenaline and adrenaline degradation
+2026-11-27 15:54:50.294662 INFO::Fitting model to feature number 259, L-arginine degradation XIV (oxidative Stickland reaction)
+2026-11-27 15:54:50.297182 INFO::Fitting model to feature number 260, purine nucleotides degradation II (aerobic)
+2026-11-27 15:54:50.29785 INFO::Fitting model to feature number 261, mono-trans, poly-cis decaprenyl phosphate biosynthesis
+2026-11-27 15:54:50.298397 INFO::Fitting model to feature number 262, peptidoglycan biosynthesis III (mycobacteria)
+2026-11-27 15:54:50.298977 INFO::Fitting model to feature number 263, UDP-N-acetylmuramoyl-pentapeptide biosynthesis II (lysine-containing)
+2026-11-27 15:54:50.299515 INFO::Fitting model to feature number 264, UDP-N-acetylmuramoyl-pentapeptide biosynthesis I (meso-diaminopimelate containing)
+2026-11-27 15:54:50.30006 INFO::Fitting model to feature number 265, superpathway of 2,3-butanediol biosynthesis
+2026-11-27 15:54:50.30066 INFO::Fitting model to feature number 266, mycolyl-arabinogalactan-peptidoglycan complex biosynthesis
+2026-11-27 15:54:50.301556 INFO::Fitting model to feature number 267, superpathway of mycolyl-arabinogalactan-peptidoglycan complex biosynthesis
+2026-11-27 15:54:50.302584 INFO::Fitting model to feature number 268, arsenate detoxification IV (mycothiol)
+2026-11-27 15:54:50.303323 INFO::Fitting model to feature number 269, 4-hydroxybenzoate biosynthesis III (plants)
+2026-11-27 15:54:50.303968 INFO::Fitting model to feature number 270, Kdo transfer to lipid IVA III (Chlamydia)
+2026-11-27 15:54:50.30467 INFO::Fitting model to feature number 271, peptidoglycan biosynthesis V (&beta;-lactam resistance)
+2026-11-27 15:54:50.305272 INFO::Fitting model to feature number 272, peptidoglycan biosynthesis IV (Enterococcus faecium)
+2026-11-27 15:54:50.308523 INFO::Fitting model to feature number 273, GDP-D-glycero-&alpha;-D-manno-heptose biosynthesis
+2026-11-27 15:54:50.311477 INFO::Fitting model to feature number 274, D-galacturonate degradation II
+2026-11-27 15:54:50.314356 INFO::Fitting model to feature number 275, D-glucuronate degradation II
+2026-11-27 15:54:50.317054 INFO::Fitting model to feature number 276, L-tryptophan degradation XII (Geobacillus)
+2026-11-27 15:54:50.319844 INFO::Fitting model to feature number 277, stachyose degradation
+2026-11-27 15:54:50.320486 INFO::Fitting model to feature number 278, mannitol cycle
+2026-11-27 15:54:50.321233 INFO::Fitting model to feature number 279, norspermidine biosynthesis
+2026-11-27 15:54:50.321893 INFO::Fitting model to feature number 280, superpathway of polyamine biosynthesis III
+2026-11-27 15:54:50.327054 INFO::Fitting model to feature number 281, spirilloxanthin and 2,2'-diketo-spirilloxanthin biosynthesis
+2026-11-27 15:54:50.329622 INFO::Fitting model to feature number 282, pyruvate fermentation to acetone
+2026-11-27 15:54:50.332246 INFO::Fitting model to feature number 283, superpathway of guanosine nucleotides degradation (plants)
+2026-11-27 15:54:50.332901 INFO::Fitting model to feature number 284, guanosine nucleotides degradation II
+2026-11-27 15:54:50.333478 INFO::Fitting model to feature number 285, guanosine nucleotides degradation I
+2026-11-27 15:54:50.334127 INFO::Fitting model to feature number 286, guanosine nucleotides degradation III
+2026-11-27 15:54:50.334701 INFO::Fitting model to feature number 287, adenine and adenosine salvage III
+2026-11-27 15:54:50.335266 INFO::Fitting model to feature number 288, superpathway of tetrahydrofolate biosynthesis
+2026-11-27 15:54:50.336294 INFO::Fitting model to feature number 289, superpathway of L-phenylalanine biosynthesis
+2026-11-27 15:54:50.33721 INFO::Fitting model to feature number 290, superpathway of L-tyrosine biosynthesis
+2026-11-27 15:54:50.3379 INFO::Fitting model to feature number 291, superpathway of sulfolactate degradation
+2026-11-27 15:54:50.340759 INFO::Fitting model to feature number 292, phosphopantothenate biosynthesis III (archaebacteria)
+2026-11-27 15:54:50.343471 INFO::Fitting model to feature number 293, cis-geranyl-CoA degradation
+2026-11-27 15:54:50.346596 INFO::Fitting model to feature number 294, superpathway of sulfide oxidation (phototrophic sulfur bacteria)
+2026-11-27 15:54:50.349972 INFO::Fitting model to feature number 295, cinnamate and 3-hydroxycinnamate degradation to 2-hydroxypentadienoate
+2026-11-27 15:54:50.350731 INFO::Fitting model to feature number 296, queuosine biosynthesis I (de novo)
+2026-11-27 15:54:50.35128 INFO::Fitting model to feature number 297, preQ0 biosynthesis
+2026-11-27 15:54:50.35183 INFO::Fitting model to feature number 298, starch degradation III
+2026-11-27 15:54:50.352398 INFO::Fitting model to feature number 299, nitrate reduction VII (denitrification)
+2026-11-27 15:54:50.355044 INFO::Fitting model to feature number 300, CMP-legionaminate biosynthesis I
+2026-11-27 15:54:50.358797 INFO::Fitting model to feature number 301, phosphatidylcholine acyl editing
+2026-11-27 15:54:50.363068 INFO::Fitting model to feature number 302, dTDP-&alpha;-D-forosamine biosynthesis
+2026-11-27 15:54:50.371305 INFO::Fitting model to feature number 303, molybdopterin biosynthesis
+2026-11-27 15:54:50.373413 INFO::Fitting model to feature number 304, fatty acid &beta;-oxidation V (unsaturated, odd number, di-isomerase-dependent)
+2026-11-27 15:54:50.376008 INFO::Fitting model to feature number 305, all-trans-farnesol biosynthesis
+2026-11-27 15:54:50.379062 INFO::Fitting model to feature number 306, long chain fatty acid ester synthesis (engineered)
+2026-11-27 15:54:50.390191 INFO::Fitting model to feature number 307, thiazole component of thiamine diphosphate biosynthesis II
+2026-11-27 15:54:50.4068 INFO::Fitting model to feature number 308, superpathway of thiamine diphosphate biosynthesis II
+2026-11-27 15:54:50.408338 INFO::Fitting model to feature number 309, thiamine diphosphate salvage II
+2026-11-27 15:54:50.410369 INFO::Fitting model to feature number 310, superpathway of glucose and xylose degradation
+2026-11-27 15:54:50.411734 INFO::Fitting model to feature number 311, chitin degradation II (Vibrio)
+2026-11-27 15:54:50.412986 INFO::Fitting model to feature number 312, chitin derivatives degradation
+2026-11-27 15:54:50.413685 INFO::Fitting model to feature number 313, 6-gingerol analog biosynthesis (engineered)
+2026-11-27 15:54:50.435042 INFO::Fitting model to feature number 314, L-N&delta;-acetylornithine biosynthesis
+2026-11-27 15:54:50.436764 INFO::Fitting model to feature number 315, seleno-amino acid biosynthesis (plants)
+2026-11-27 15:54:50.439131 INFO::Fitting model to feature number 316, cholesterol degradation to androstenedione II (cholesterol dehydrogenase)
+2026-11-27 15:54:50.659905 INFO::Fitting model to feature number 317, sitosterol degradation to androstenedione
+2026-11-27 15:54:50.687456 INFO::Fitting model to feature number 318, mandelate degradation to acetyl-CoA
+2026-11-27 15:54:50.694746 INFO::Fitting model to feature number 319, L-ascorbate degradation II (bacterial, aerobic)
+2026-11-27 15:54:50.701183 INFO::Fitting model to feature number 320, superpathway of trimethylamine degradation
+2026-11-27 15:54:50.709225 INFO::Fitting model to feature number 321, TCA cycle V (2-oxoglutarate synthase)
+2026-11-27 15:54:50.710696 INFO::Fitting model to feature number 322, 1,5-anhydrofructose degradation
+2026-11-27 15:54:50.717438 INFO::Fitting model to feature number 323, 2,2'-dihydroxybiphenyl degradation
+2026-11-27 15:54:50.724135 INFO::Fitting model to feature number 324, (S)-propane-1,2-diol degradation
+2026-11-27 15:54:50.725386 INFO::Fitting model to feature number 325, L-methionine biosynthesis II
+2026-11-27 15:54:50.726655 INFO::Fitting model to feature number 326, phosphatidate metabolism, as a signaling molecule
+2026-11-27 15:54:50.734313 INFO::Fitting model to feature number 327, cyanophycin metabolism
+2026-11-27 15:54:50.742156 INFO::Fitting model to feature number 328, hopanoid biosynthesis (bacteria)
+2026-11-27 15:54:50.749479 INFO::Fitting model to feature number 329, nitrifier denitrification
+2026-11-27 15:54:50.756881 INFO::Fitting model to feature number 330, UDP-2,3-diacetamido-2,3-dideoxy-&alpha;-D-mannuronate biosynthesis
+2026-11-27 15:54:50.767204 INFO::Fitting model to feature number 331, fatty acid salvage
+2026-11-27 15:54:50.768765 INFO::Fitting model to feature number 332, vanillin and vanillate degradation I
+2026-11-27 15:54:50.778899 INFO::Fitting model to feature number 333, vanillin and vanillate degradation II
+2026-11-27 15:54:50.785219 INFO::Fitting model to feature number 334, pyruvate fermentation to isobutanol (engineered)
+2026-11-27 15:54:50.786651 INFO::Fitting model to feature number 335, C4 photosynthetic carbon assimilation cycle, NAD-ME type
+2026-11-27 15:54:50.788014 INFO::Fitting model to feature number 336, C4 photosynthetic carbon assimilation cycle, PEPCK type
+2026-11-27 15:54:50.790234 INFO::Fitting model to feature number 337, chitin deacetylation
+2026-11-27 15:54:50.79132 INFO::Fitting model to feature number 338, 3,8-divinyl-chlorophyllide a biosynthesis III (aerobic, light independent)
+2026-11-27 15:54:50.79669 INFO::Fitting model to feature number 339, pyrimidine deoxyribonucleosides salvage
+2026-11-27 15:54:50.803754 INFO::Fitting model to feature number 340, superpathway of pyrimidine nucleobases salvage
+2026-11-27 15:54:50.805132 INFO::Fitting model to feature number 341, nicotinate degradation I
+2026-11-27 15:54:50.810122 INFO::Fitting model to feature number 342, adenosine deoxyribonucleotides de novo biosynthesis II
+2026-11-27 15:54:50.811226 INFO::Fitting model to feature number 343, guanosine ribonucleotides de novo biosynthesis
+2026-11-27 15:54:50.81254 INFO::Fitting model to feature number 344, guanosine deoxyribonucleotides de novo biosynthesis II
+2026-11-27 15:54:50.813668 INFO::Fitting model to feature number 345, superpathway of guanosine nucleotides de novo biosynthesis I
+2026-11-27 15:54:50.815836 INFO::Fitting model to feature number 346, superpathway of adenosine nucleotides de novo biosynthesis I
+2026-11-27 15:54:50.817773 INFO::Fitting model to feature number 347, inosine-5'-phosphate biosynthesis III
+2026-11-27 15:54:50.818959 INFO::Fitting model to feature number 348, myo-, chiro- and scyllo-inositol degradation
+2026-11-27 15:54:50.820104 INFO::Fitting model to feature number 349, sucrose biosynthesis II
+2026-11-27 15:54:50.822765 INFO::Fitting model to feature number 350, superpathway of L-lysine, L-threonine and L-methionine biosynthesis II
+2026-11-27 15:54:50.824218 INFO::Fitting model to feature number 351, TCA cycle VII (acetate-producers)
+2026-11-27 15:54:50.825214 INFO::Fitting model to feature number 352, ergothioneine biosynthesis I (bacteria)
+2026-11-27 15:54:50.826497 INFO::Fitting model to feature number 353, cytosolic NADPH production (yeast)
+2026-11-27 15:54:50.83374 INFO::Fitting model to feature number 354, mitochondrial NADPH production (yeast)
+2026-11-27 15:54:50.840907 INFO::Fitting model to feature number 355, 4-amino-2-methyl-5-diphosphomethylpyrimidine biosynthesis II
+2026-11-27 15:54:50.842304 INFO::Fitting model to feature number 356, D-xylose degradation IV
+2026-11-27 15:54:50.847286 INFO::Fitting model to feature number 357, L-arabinose degradation IV
+2026-11-27 15:54:50.85609 INFO::Fitting model to feature number 358, dTDP-N-acetylthomosamine biosynthesis
+2026-11-27 15:54:50.857544 INFO::Fitting model to feature number 359, dTDP-N-acetylviosamine biosynthesis
+2026-11-27 15:54:50.864408 INFO::Fitting model to feature number 360, superpathway of GDP-mannose-derived O-antigen building blocks biosynthesis
+2026-11-27 15:54:50.866727 INFO::Fitting model to feature number 361, superpathway of UDP-glucose-derived O-antigen building blocks biosynthesis
+2026-11-27 15:54:50.868757 INFO::Fitting model to feature number 362, superpathway of UDP-N-acetylglucosamine-derived O-antigen building blocks biosynthesis
+2026-11-27 15:54:50.874846 INFO::Fitting model to feature number 363, superpathway of anaerobic sucrose degradation
+2026-11-27 15:54:50.876058 INFO::Fitting model to feature number 364, sucrose biosynthesis III
+2026-11-27 15:54:50.881891 INFO::Fitting model to feature number 365, thiamine diphosphate salvage IV (yeast)
+2026-11-27 15:54:50.883989 INFO::Fitting model to feature number 366, thiamine phosphate formation from pyrithiamine and oxythiamine (yeast)
+2026-11-27 15:54:50.884973 INFO::Fitting model to feature number 367, 1,4-dihydroxy-6-naphthoate biosynthesis II
+2026-11-27 15:54:50.889775 INFO::Fitting model to feature number 368, superpathway of demethylmenaquinol-6 biosynthesis II
+2026-11-27 15:54:50.896939 INFO::Fitting model to feature number 369, 1,4-dihydroxy-6-naphthoate biosynthesis I
+2026-11-27 15:54:50.902127 INFO::Fitting model to feature number 370, cob(II)yrinate a,c-diamide biosynthesis II (late cobalt incorporation)
+2026-11-27 15:54:50.903386 INFO::Fitting model to feature number 371, cob(II)yrinate a,c-diamide biosynthesis I (early cobalt insertion)
+2026-11-27 15:54:50.904467 INFO::Fitting model to feature number 372, anaerobic energy metabolism (invertebrates, cytosol)
+2026-11-27 15:54:50.90539 INFO::Fitting model to feature number 373, taxadiene biosynthesis (engineered)
+2026-11-27 15:54:50.906362 INFO::Fitting model to feature number 374, methylphosphonate degradation II
+2026-11-27 15:54:50.907364 INFO::Fitting model to feature number 375, L-arginine biosynthesis IV (archaebacteria)
+2026-11-27 15:54:50.908408 INFO::Fitting model to feature number 376, phospholipid remodeling (phosphatidylethanolamine, yeast)
+2026-11-27 15:54:50.91327 INFO::Fitting model to feature number 377, aromatic biogenic amine degradation (bacteria)
+2026-11-27 15:54:50.914476 INFO::Fitting model to feature number 378, sulfoquinovose degradation I
+2026-11-27 15:54:50.920949 INFO::Fitting model to feature number 379, &beta;-(1,4)-mannan degradation
+2026-11-27 15:54:50.926291 INFO::Fitting model to feature number 380, 2,3-dihydroxybenzoate degradation
+2026-11-27 15:54:50.927601 INFO::Fitting model to feature number 381, methylerythritol phosphate pathway II
+2026-11-27 15:54:50.929818 INFO::Fitting model to feature number 382, (8E,10E)-dodeca-8,10-dienol biosynthesis
+2026-11-27 15:54:50.935239 INFO::Fitting model to feature number 383, gondoate biosynthesis (anaerobic)
+2026-11-27 15:54:50.936256 INFO::Fitting model to feature number 384, CMP-8-amino-3,8-dideoxy-D-manno-octulosonate biosynthesis
+2026-11-27 15:54:50.941868 INFO::Fitting model to feature number 385, NAD salvage pathway II (PNC IV cycle)
+2026-11-27 15:54:50.944821 INFO::Fitting model to feature number 386, plasmalogen degradation
+2026-11-27 15:54:50.950225 INFO::Fitting model to feature number 387, reductive acetyl coenzyme A pathway II (autotrophic methanogens)
+2026-11-27 15:54:50.958941 INFO::Fitting model to feature number 388, UMP biosynthesis II
+2026-11-27 15:54:50.963791 INFO::Fitting model to feature number 389, UMP biosynthesis III
+2026-11-27 15:54:50.966859 INFO::Fitting model to feature number 390, (aminomethyl)phosphonate degradation
+2026-11-27 15:54:50.96808 INFO::Fitting model to feature number 391, glyphosate degradation III
+2026-11-27 15:54:50.969018 INFO::Fitting model to feature number 392, teichuronic acid biosynthesis (B. subtilis 168)
+2026-11-27 15:54:50.974117 INFO::Fitting model to feature number 393, coenzyme A biosynthesis II (eukaryotic)
+2026-11-27 15:54:50.975294 INFO::Fitting model to feature number 394, crotonyl-CoA/ethylmalonyl-CoA/hydroxybutyryl-CoA cycle (engineered)
+2026-11-27 15:54:50.976429 INFO::Fitting model to feature number 395, ectoine degradation
+2026-11-27 15:54:50.982058 INFO::Fitting model to feature number 396, (5Z)-dodecenoate biosynthesis II
+2026-11-27 15:54:50.98309 INFO::Fitting model to feature number 397, D-erythronate degradation II
+2026-11-27 15:54:50.984001 INFO::Fitting model to feature number 398, L-threonate degradation
+2026-11-27 15:54:50.985 INFO::Fitting model to feature number 399, anhydromuropeptides recycling II
+2026-11-27 15:54:50.986012 INFO::Fitting model to feature number 400, glycogen biosynthesis III (from &alpha;-maltose 1-phosphate)
+2026-11-27 15:54:50.987133 INFO::Fitting model to feature number 401, glucosylglycerol biosynthesis
+2026-11-27 15:54:50.993253 INFO::Fitting model to feature number 402, firefly bioluminescence
+2026-11-27 15:54:51.002644 INFO::Fitting model to feature number 403, 5-oxo-L-proline metabolism
+2026-11-27 15:54:51.007489 INFO::Fitting model to feature number 404, flexixanthin biosynthesis
+2026-11-27 15:54:51.016004 INFO::Fitting model to feature number 405, 4-oxopentanoate degradation
+2026-11-27 15:54:51.021793 INFO::Fitting model to feature number 406, UDP-N-acetylmuramoyl-pentapeptide biosynthesis III (meso-diaminopimelate containing)
+2026-11-27 15:54:51.024936 INFO::Fitting model to feature number 407, L-methionine biosynthesis IV
+2026-11-27 15:54:51.026516 INFO::Fitting model to feature number 408, superpathway of menaquinol-8 biosynthesis III
+2026-11-27 15:54:51.03324 INFO::Fitting model to feature number 409, Entner-Doudoroff pathway I
+2026-11-27 15:54:51.034224 INFO::Fitting model to feature number 410, homocysteine and cysteine interconversion
+2026-11-27 15:54:51.035382 INFO::Fitting model to feature number 411, L-serine biosynthesis II
+2026-11-27 15:54:51.036511 INFO::Fitting model to feature number 412, D-xylose degradation V
+2026-11-27 15:54:51.0447 INFO::Fitting model to feature number 413, palmitoyl ethanolamide biosynthesis
+2026-11-27 15:54:51.05998 INFO::Fitting model to feature number 414, lipid IVA biosynthesis (P. putida)
+2026-11-27 15:54:51.061333 INFO::Fitting model to feature number 415, picolinate degradation
+2026-11-27 15:54:51.066491 INFO::Fitting model to feature number 416, 5'-deoxyadenosine degradation II
+2026-11-27 15:54:51.071709 INFO::Fitting model to feature number 417, pentose phosphate pathway (non-oxidative branch) II
+2026-11-27 15:54:51.073109 INFO::Fitting model to feature number 418, L-arginine degradation XIII (reductive Stickland reaction)
+2026-11-27 15:54:51.074141 INFO::Fitting model to feature number 419, L-glutamate degradation XI (reductive Stickland reaction)
+2026-11-27 15:54:51.080937 INFO::Fitting model to feature number 420, superpathway of sulfur amino acid biosynthesis (Saccharomyces cerevisiae)
+2026-11-27 15:54:51.082621 INFO::Fitting model to feature number 421, fructan biosynthesis
+2026-11-27 15:54:51.099053 INFO::Fitting model to feature number 422, superpathway of purine nucleotides de novo biosynthesis I
+2026-11-27 15:54:51.10266 INFO::Fitting model to feature number 423, mevalonate pathway I (eukaryotes and bacteria)
+2026-11-27 15:54:51.104673 INFO::Fitting model to feature number 424, L-cysteine biosynthesis VI (from L-methionine)
+2026-11-27 15:54:51.105546 INFO::Fitting model to feature number 425, superpathway of L-alanine biosynthesis
+2026-11-27 15:54:51.106532 INFO::Fitting model to feature number 426, ADP-L-glycero-&beta;-D-manno-heptose biosynthesis
+2026-11-27 15:54:51.107548 INFO::Fitting model to feature number 427, anhydromuropeptides recycling I
+2026-11-27 15:54:51.10838 INFO::Fitting model to feature number 428, 3-phenylpropanoate and 3-(3-hydroxyphenyl)propanoate degradation
+2026-11-27 15:54:51.109205 INFO::Fitting model to feature number 429, purine ribonucleosides degradation
+2026-11-27 15:54:51.110053 INFO::Fitting model to feature number 430, superpathway of purine deoxyribonucleosides degradation
+2026-11-27 15:54:51.110996 INFO::Fitting model to feature number 431, CDP-diacylglycerol biosynthesis II
+2026-11-27 15:54:51.112024 INFO::Fitting model to feature number 432, oleate &beta;-oxidation
+2026-11-27 15:54:51.112918 INFO::Fitting model to feature number 433, polymyxin resistance
+2026-11-27 15:54:51.119459 INFO::Fitting model to feature number 434, superpathway of heme b biosynthesis from uroporphyrinogen-III
+2026-11-27 15:54:51.120748 INFO::Fitting model to feature number 435, ethanolamine utilization
+2026-11-27 15:54:51.122132 INFO::Fitting model to feature number 436, tRNA processing
+2026-11-27 15:54:51.123547 INFO::Fitting model to feature number 437, methylphosphonate degradation I
+2026-11-27 15:54:51.124686 INFO::Fitting model to feature number 438, peptidoglycan maturation (meso-diaminopimelate containing)
+2026-11-27 15:54:51.126743 INFO::Fitting model to feature number 439, superpathway of pyrimidine ribonucleotides de novo biosynthesis
+2026-11-27 15:54:51.128806 INFO::Fitting model to feature number 440, L-ascorbate degradation I (bacterial, anaerobic)
+2026-11-27 15:54:51.1352 INFO::Fitting model to feature number 441, phenylacetate degradation I (aerobic)
+2026-11-27 15:54:51.136576 INFO::Fitting model to feature number 442, allantoin degradation IV (anaerobic)
+2026-11-27 15:54:51.142507 INFO::Fitting model to feature number 443, 2-methylcitrate cycle I
+2026-11-27 15:54:51.143872 INFO::Fitting model to feature number 444, aspartate superpathway
+2026-11-27 15:54:51.144956 INFO::Fitting model to feature number 445, superpathway of pyridoxal 5'-phosphate biosynthesis and salvage
+2026-11-27 15:54:51.146062 INFO::Fitting model to feature number 446, (5Z)-dodecenoate biosynthesis I
+2026-11-27 15:54:51.147093 INFO::Fitting model to feature number 447, mycothiol biosynthesis
+2026-11-27 15:54:51.148058 INFO::Fitting model to feature number 448, assimilatory sulfate reduction IV
+2026-11-27 15:54:51.150877 INFO::Fitting model to feature number 449, ceramide de novo biosynthesis
+2026-11-27 15:54:51.164434 INFO::Fitting model to feature number 450, NAD salvage pathway V (PNC V cycle)
+2026-11-27 15:54:51.165986 INFO::Fitting model to feature number 451, nitrate reduction VI (assimilatory)
+2026-11-27 15:54:51.167009 INFO::Fitting model to feature number 452, phosphatidylglycerol biosynthesis I (plastidic)
+2026-11-27 15:54:51.167932 INFO::Fitting model to feature number 453, phosphatidylglycerol biosynthesis II (non-plastidic)
+2026-11-27 15:54:51.169084 INFO::Fitting model to feature number 454, superpathway of fermentation (Chlamydomonas reinhardtii)
+2026-11-27 15:54:51.174864 INFO::Fitting model to feature number 455, ketogenesis
+2026-11-27 15:54:51.179375 INFO::Fitting model to feature number 456, sucrose degradation V (sucrose &alpha;-glucosidase)
+2026-11-27 15:54:51.184649 INFO::Fitting model to feature number 457, ceramide degradation by &alpha;-oxidation
+2026-11-27 15:54:51.18582 INFO::Fitting model to feature number 458, phytol degradation
+2026-11-27 15:54:51.186753 INFO::Fitting model to feature number 459, fatty acid &beta;-oxidation VI (mammalian peroxisome)
+2026-11-27 15:54:51.187971 INFO::Fitting model to feature number 460, gluconeogenesis III
+2026-11-27 15:54:51.189017 INFO::Fitting model to feature number 461, superpathway of purine nucleotide salvage
+2026-11-27 15:54:51.189919 INFO::Fitting model to feature number 462, dopamine degradation
+2026-11-27 15:54:51.194706 INFO::Fitting model to feature number 463, NAD salvage pathway I (PNC VI cycle)
+2026-11-27 15:54:51.196677 INFO::Fitting model to feature number 464, NAD de novo biosynthesis I (from aspartate)
+2026-11-27 15:54:51.200455 INFO::Fitting model to feature number 465, pyridoxal 5'-phosphate biosynthesis I
+2026-11-27 15:54:51.204048 INFO::Fitting model to feature number 466, TCA cycle VI (Helicobacter)
+2026-11-27 15:54:51.206867 INFO::Fitting model to feature number 467, L-rhamnose degradation I
+2026-11-27 15:54:51.209797 INFO::Fitting model to feature number 468, flavin biosynthesis I (bacteria and plants)
+2026-11-27 15:54:51.210807 INFO::Fitting model to feature number 469, formaldehyde oxidation I
+2026-11-27 15:54:51.216269 INFO::Fitting model to feature number 470, adenosine nucleotides degradation II
+2026-11-27 15:54:51.217472 INFO::Fitting model to feature number 471, superpathway of L-serine and glycine biosynthesis I
+2026-11-27 15:54:51.218459 INFO::Fitting model to feature number 472, assimilatory sulfate reduction I
+2026-11-27 15:54:51.219339 INFO::Fitting model to feature number 473, sucrose biosynthesis I (from photosynthesis)
+2026-11-27 15:54:51.227191 INFO::Fitting model to feature number 474, superpathway of sulfate assimilation and cysteine biosynthesis
+2026-11-27 15:54:51.22841 INFO::Fitting model to feature number 475, superpathway of thiamine diphosphate biosynthesis III (eukaryotes)
+2026-11-27 15:54:51.229735 INFO::Fitting model to feature number 476, superpathway of L-threonine biosynthesis
+2026-11-27 15:54:51.230804 INFO::Fitting model to feature number 477, toluene degradation to 2-hydroxypentadienoate (via 4-methylcatechol)
+2026-11-27 15:54:51.240417 INFO::Fitting model to feature number 478, tRNA charging
+2026-11-27 15:54:51.243594 INFO::Fitting model to feature number 479, L-tyrosine degradation I
+2026-11-27 15:54:51.246651 INFO::Fitting model to feature number 480, UDP-N-acetyl-D-glucosamine biosynthesis I
+2026-11-27 15:54:51.248222 INFO::Fitting model to feature number 481, superpathway of allantoin degradation in plants
+2026-11-27 15:54:51.249269 INFO::Fitting model to feature number 482, ureide biosynthesis
+2026-11-27 15:54:51.250276 INFO::Fitting model to feature number 483, L-valine biosynthesis
+2026-11-27 15:54:51.798508 INFO::Counting total values for each feature
+2026-11-27 15:54:51.82302 INFO::Re-running abundances for warn_prevalence
+2026-11-27 15:54:51.823636 INFO::Running selected normalization method: TSS
+2026-11-27 15:54:51.830241 INFO::Running selected transform method: LOG
+2026-11-27 15:54:51.834117 DEBUG::Object: augment, Size: 56
+2026-11-27 15:54:51.834324 DEBUG::Object: cluster, Size: 0
+2026-11-27 15:54:51.834482 DEBUG::Object: cores, Size: 56
+2026-11-27 15:54:51.834602 DEBUG::Object: correction, Size: 112
+2026-11-27 15:54:51.834727 DEBUG::Object: extract_out, Size: 2704
+2026-11-27 15:54:51.834855 DEBUG::Object: feature_specific_covariate, Size: 0
+2026-11-27 15:54:51.835002 DEBUG::Object: feature_specific_covariate_name, Size: 0
+2026-11-27 15:54:51.835122 DEBUG::Object: feature_specific_covariate_record, Size: 0
+2026-11-27 15:54:51.835256 DEBUG::Object: features, Size: 303456
+2026-11-27 15:54:51.835366 DEBUG::Object: formula, Size: 2296
+2026-11-27 15:54:51.835509 DEBUG::Object: fun_list, Size: 124640
+2026-11-27 15:54:51.835679 DEBUG::Object: func_to_run, Size: 435336
+2026-11-27 15:54:51.835792 DEBUG::Object: groups, Size: 48
+2026-11-27 15:54:51.835914 DEBUG::Object: median_comparison, Size: 56
+2026-11-27 15:54:51.836058 DEBUG::Object: median_comparison_threshold, Size: 56
+2026-11-27 15:54:51.836202 DEBUG::Object: metadata, Size: 17416
+2026-11-27 15:54:51.836348 DEBUG::Object: model, Size: 112
+2026-11-27 15:54:51.836467 DEBUG::Object: model_function, Size: 71464
+2026-11-27 15:54:51.836578 DEBUG::Object: ordereds, Size: 48
+2026-11-27 15:54:51.836748 DEBUG::Object: random_effects_formula, Size: 2296
+2026-11-27 15:54:51.836879 DEBUG::Object: ranef_function, Size: 1240
+2026-11-27 15:54:51.837008 DEBUG::Object: save_models, Size: 56
+2026-11-27 15:54:51.837129 DEBUG::Object: small_random_effects, Size: 56
+2026-11-27 15:54:51.837249 DEBUG::Object: strata, Size: 48
+2026-11-27 15:54:51.837362 DEBUG::Object: subtract_median, Size: 56
+2026-11-27 15:54:51.837481 DEBUG::Object: summary_function, Size: 51456
+2026-11-27 15:54:51.837621 DEBUG::Object: func_to_run, Size: 435336
+2026-11-27 15:54:51.837926 INFO::Fitting model to feature number 1, 1,2-dichloroethane degradation
+2026-11-27 15:54:51.861235 INFO::Fitting model to feature number 2, 1,4-dichlorobenzene degradation
+2026-11-27 15:54:51.878738 INFO::Fitting model to feature number 3, folate transformations III (E. coli)
+2026-11-27 15:54:51.896975 INFO::Fitting model to feature number 4, 4-hydroxyphenylacetate degradation
+2026-11-27 15:54:51.913803 INFO::Fitting model to feature number 5, aerobactin biosynthesis
+2026-11-27 15:54:51.930643 INFO::Fitting model to feature number 6, superpathway of allantoin degradation in yeast
+2026-11-27 15:54:51.949709 INFO::Fitting model to feature number 7, homolactic fermentation
+2026-11-27 15:54:51.968889 INFO::Fitting model to feature number 8, glycolysis III (from glucose)
+2026-11-27 15:54:51.987454 INFO::Fitting model to feature number 9, superpathway of arginine and polyamine biosynthesis
+2026-11-27 15:54:52.00581 INFO::Fitting model to feature number 10, L-arginine degradation VIII (arginine oxidase pathway)
+2026-11-27 15:54:52.026323 INFO::Fitting model to feature number 11, superpathway of L-arginine, putrescine, and 4-aminobutanoate degradation
+2026-11-27 15:54:52.04606 INFO::Fitting model to feature number 12, L-ornithine biosynthesis II
+2026-11-27 15:54:52.064846 INFO::Fitting model to feature number 13, L-arginine biosynthesis I (via L-ornithine)
+2026-11-27 15:54:52.083502 INFO::Fitting model to feature number 14, L-arginine biosynthesis II (acetyl cycle)
+2026-11-27 15:54:52.101983 INFO::Fitting model to feature number 15, chorismate biosynthesis I
+2026-11-27 15:54:52.120814 INFO::Fitting model to feature number 16, superpathway of L-aspartate and L-asparagine biosynthesis
+2026-11-27 15:54:52.138096 INFO::Fitting model to feature number 17, L-arginine degradation II (AST pathway)
+2026-11-27 15:54:52.157258 INFO::Fitting model to feature number 18, superpathway of branched chain amino acid biosynthesis
+2026-11-27 15:54:52.176929 INFO::Fitting model to feature number 19, Calvin-Benson-Bassham cycle
+2026-11-27 15:54:52.23752 INFO::Fitting model to feature number 20, L-carnitine degradation I
+2026-11-27 15:54:52.292941 INFO::Fitting model to feature number 21, catechol degradation to &beta;-ketoadipate
+2026-11-27 15:54:52.311611 INFO::Fitting model to feature number 22, 3,8-divinyl-chlorophyllide a biosynthesis I (aerobic, light-dependent)
+2026-11-27 15:54:52.330341 INFO::Fitting model to feature number 23, L-citrulline biosynthesis
+2026-11-27 15:54:52.351976 INFO::Fitting model to feature number 24, coenzyme A biosynthesis I (prokaryotic)
+2026-11-27 15:54:52.371268 INFO::Fitting model to feature number 25, superpathway of coenzyme A biosynthesis III (mammals)
+2026-11-27 15:54:52.388352 INFO::Fitting model to feature number 26, superpathway of adenosylcobalamin salvage from cobinamide I
+2026-11-27 15:54:52.40648 INFO::Fitting model to feature number 27, reductive acetyl coenzyme A pathway I (homoacetogenic bacteria)
+2026-11-27 15:54:52.42476 INFO::Fitting model to feature number 28, colanic acid building blocks biosynthesis
+2026-11-27 15:54:52.44455 INFO::Fitting model to feature number 29, superpathway of aromatic amino acid biosynthesis
+2026-11-27 15:54:52.462586 INFO::Fitting model to feature number 30, creatinine degradation I
+2026-11-27 15:54:52.481547 INFO::Fitting model to feature number 31, L-lysine biosynthesis I
+2026-11-27 15:54:52.499471 INFO::Fitting model to feature number 32, D-arabinose degradation I
+2026-11-27 15:54:52.516353 INFO::Fitting model to feature number 33, nitrate reduction I (denitrification)
+2026-11-27 15:54:52.535173 INFO::Fitting model to feature number 34, superpathway of purine nucleotides de novo biosynthesis II
+2026-11-27 15:54:52.553908 INFO::Fitting model to feature number 35, glucose degradation (oxidative)
+2026-11-27 15:54:52.57254 INFO::Fitting model to feature number 36, dTDP-&beta;-L-rhamnose biosynthesis
+2026-11-27 15:54:52.590869 INFO::Fitting model to feature number 37, enterobacterial common antigen biosynthesis
+2026-11-27 15:54:52.608577 INFO::Fitting model to feature number 38, fatty acid &beta;-oxidation I (generic)
+2026-11-27 15:54:52.627288 INFO::Fitting model to feature number 39, mixed acid fermentation
+2026-11-27 15:54:52.645755 INFO::Fitting model to feature number 40, superpathway of tetrahydrofolate biosynthesis and salvage
+2026-11-27 15:54:52.663151 INFO::Fitting model to feature number 41, superpathway of fucose and rhamnose degradation
+2026-11-27 15:54:52.680645 INFO::Fitting model to feature number 42, fucose degradation
+2026-11-27 15:54:52.698145 INFO::Fitting model to feature number 43, D-galactarate degradation I
+2026-11-27 15:54:52.715412 INFO::Fitting model to feature number 44, galactitol degradation
+2026-11-27 15:54:52.733044 INFO::Fitting model to feature number 45, gallate degradation II
+2026-11-27 15:54:52.750071 INFO::Fitting model to feature number 46, gallate degradation I
+2026-11-27 15:54:52.767606 INFO::Fitting model to feature number 47, superpathway of N-acetylglucosamine, N-acetylmannosamine and N-acetylneuraminate degradation
+2026-11-27 15:54:52.785792 INFO::Fitting model to feature number 48, D-glucarate degradation I
+2026-11-27 15:54:52.803683 INFO::Fitting model to feature number 49, superpathway of D-glucarate and D-galactarate degradation
+2026-11-27 15:54:52.830671 INFO::Fitting model to feature number 50, gluconeogenesis I
+2026-11-27 15:54:52.91299 INFO::Fitting model to feature number 51, glucose and glucose-1-phosphate degradation
+2026-11-27 15:54:52.931929 INFO::Fitting model to feature number 52, GABA shunt
+2026-11-27 15:54:52.952378 INFO::Fitting model to feature number 53, L-ornithine biosynthesis I
+2026-11-27 15:54:52.97179 INFO::Fitting model to feature number 54, glycogen degradation I
+2026-11-27 15:54:52.99206 INFO::Fitting model to feature number 55, glycogen biosynthesis I (from ADP-D-Glucose)
+2026-11-27 15:54:53.011714 INFO::Fitting model to feature number 56, superpathway of glycol metabolism and degradation
+2026-11-27 15:54:53.030021 INFO::Fitting model to feature number 57, glycolysis I (from glucose 6-phosphate)
+2026-11-27 15:54:53.047716 INFO::Fitting model to feature number 58, superpathway of glycolysis and the Entner-Doudoroff pathway
+2026-11-27 15:54:53.065428 INFO::Fitting model to feature number 59, glyoxylate cycle
+2026-11-27 15:54:53.082976 INFO::Fitting model to feature number 60, superpathway of glycerol degradation to 1,3-propanediol
+2026-11-27 15:54:53.100377 INFO::Fitting model to feature number 61, 3-phenylpropanoate and 3-(3-hydroxyphenyl)propanoate degradation to 2-hydroxypentadienoate
+2026-11-27 15:54:53.11757 INFO::Fitting model to feature number 62, heme b biosynthesis I (aerobic)
+2026-11-27 15:54:53.134956 INFO::Fitting model to feature number 63, heme b biosynthesis V (aerobic)
+2026-11-27 15:54:53.152246 INFO::Fitting model to feature number 64, heme b biosynthesis II (oxygen-independent)
+2026-11-27 15:54:53.169755 INFO::Fitting model to feature number 65, superpathway of hexitol degradation (bacteria)
+2026-11-27 15:54:53.187143 INFO::Fitting model to feature number 66, L-histidine degradation I
+2026-11-27 15:54:53.205098 INFO::Fitting model to feature number 67, L-histidine biosynthesis
+2026-11-27 15:54:53.222224 INFO::Fitting model to feature number 68, L-methionine biosynthesis I
+2026-11-27 15:54:53.239443 INFO::Fitting model to feature number 69, L-methionine biosynthesis III
+2026-11-27 15:54:53.256899 INFO::Fitting model to feature number 70, L-isoleucine biosynthesis I (from threonine)
+2026-11-27 15:54:53.27431 INFO::Fitting model to feature number 71, superpathway of (Kdo)2-lipid A biosynthesis
+2026-11-27 15:54:53.291905 INFO::Fitting model to feature number 72, ketogluconate metabolism
+2026-11-27 15:54:53.30968 INFO::Fitting model to feature number 73, lactose and galactose degradation I
+2026-11-27 15:54:53.32699 INFO::Fitting model to feature number 74, phospholipases
+2026-11-27 15:54:53.343651 INFO::Fitting model to feature number 75, m-cresol degradation
+2026-11-27 15:54:53.351034 WARNING::Fitting problem for feature 75 returning NA
+2026-11-27 15:54:53.352312 INFO::Fitting model to feature number 76, superpathway of S-adenosyl-L-methionine biosynthesis
+2026-11-27 15:54:53.370112 INFO::Fitting model to feature number 77, methanogenesis from acetate
+2026-11-27 15:54:53.388679 INFO::Fitting model to feature number 78, superpathway of methylglyoxal degradation
+2026-11-27 15:54:53.407511 INFO::Fitting model to feature number 79, methylgallate degradation
+2026-11-27 15:54:53.441042 INFO::Fitting model to feature number 80, superpathway of L-homoserine and L-methionine biosynthesis
+2026-11-27 15:54:53.477357 INFO::Fitting model to feature number 81, NAD salvage pathway III (to nicotinamide riboside)
+2026-11-27 15:54:53.527877 INFO::Fitting model to feature number 82, NAD de novo biosynthesis II (from tryptophan)
+2026-11-27 15:54:53.548465 INFO::Fitting model to feature number 83, lipid IVA biosynthesis (E. coli)
+2026-11-27 15:54:53.567596 INFO::Fitting model to feature number 84, methylerythritol phosphate pathway I
+2026-11-27 15:54:53.587295 INFO::Fitting model to feature number 85, pentose phosphate pathway (non-oxidative branch) I
+2026-11-27 15:54:53.605417 INFO::Fitting model to feature number 86, O-antigen building blocks biosynthesis (E. coli)
+2026-11-27 15:54:53.623339 INFO::Fitting model to feature number 87, superpathway of L-arginine and L-ornithine degradation
+2026-11-27 15:54:53.640756 INFO::Fitting model to feature number 88, superpathway of ornithine degradation
+2026-11-27 15:54:53.658097 INFO::Fitting model to feature number 89, ectoine biosynthesis
+2026-11-27 15:54:53.675695 INFO::Fitting model to feature number 90, TCA cycle IV (2-oxoglutarate decarboxylase)
+2026-11-27 15:54:53.693595 INFO::Fitting model to feature number 91, pyruvate fermentation to propanoate I
+2026-11-27 15:54:53.710831 INFO::Fitting model to feature number 92, superpathway of (R,R)-butanediol biosynthesis
+2026-11-27 15:54:53.728318 INFO::Fitting model to feature number 93, L-lysine fermentation to acetate and butanoate
+2026-11-27 15:54:53.745419 INFO::Fitting model to feature number 94, purine nucleobases degradation I (anaerobic)
+2026-11-27 15:54:53.762581 INFO::Fitting model to feature number 95, protocatechuate degradation I (meta-cleavage pathway)
+2026-11-27 15:54:53.779723 INFO::Fitting model to feature number 96, formaldehyde assimilation III (dihydroxyacetone cycle)
+2026-11-27 15:54:53.798089 INFO::Fitting model to feature number 97, octane oxidation
+2026-11-27 15:54:53.815751 INFO::Fitting model to feature number 98, reductive TCA cycle I
+2026-11-27 15:54:53.832903 INFO::Fitting model to feature number 99, coenzyme M biosynthesis I
+2026-11-27 15:54:53.851013 INFO::Fitting model to feature number 100, glycolysis V (Pyrococcus)
+2026-11-27 15:54:53.868828 INFO::Fitting model to feature number 101, adenosylcobalamin biosynthesis II (aerobic)
+2026-11-27 15:54:53.885962 INFO::Fitting model to feature number 102, superpathway of L-lysine, L-threonine and L-methionine biosynthesis I
+2026-11-27 15:54:53.903353 INFO::Fitting model to feature number 103, incomplete reductive TCA cycle
+2026-11-27 15:54:53.921301 INFO::Fitting model to feature number 104, superpathway of N-acetylneuraminate degradation
+2026-11-27 15:54:53.93903 INFO::Fitting model to feature number 105, hexitol fermentation to lactate, formate, ethanol and acetate
+2026-11-27 15:54:53.956746 INFO::Fitting model to feature number 106, myo-inositol degradation I
+2026-11-27 15:54:53.973845 INFO::Fitting model to feature number 107, phosphopantothenate biosynthesis I
+2026-11-27 15:54:53.990778 INFO::Fitting model to feature number 108, superpathway of coenzyme A biosynthesis I (bacteria)
+2026-11-27 15:54:54.009537 INFO::Fitting model to feature number 109, pentachlorophenol degradation
+2026-11-27 15:54:54.027581 INFO::Fitting model to feature number 110, pentose phosphate pathway
+2026-11-27 15:54:54.04472 INFO::Fitting model to feature number 111, peptidoglycan biosynthesis I (meso-diaminopimelate containing)
+2026-11-27 15:54:54.131486 INFO::Fitting model to feature number 112, superpathway of phospholipid biosynthesis I (bacteria)
+2026-11-27 15:54:54.149344 INFO::Fitting model to feature number 113, superpathway of polyamine biosynthesis II
+2026-11-27 15:54:54.168341 INFO::Fitting model to feature number 114, superpathway of polyamine biosynthesis I
+2026-11-27 15:54:54.18846 INFO::Fitting model to feature number 115, polyisoprenoid biosynthesis (E. coli)
+2026-11-27 15:54:54.2084 INFO::Fitting model to feature number 116, ppGpp metabolism
+2026-11-27 15:54:54.228432 INFO::Fitting model to feature number 117, protocatechuate degradation II (ortho-cleavage pathway)
+2026-11-27 15:54:54.24811 INFO::Fitting model to feature number 118, glycolysis IV
+2026-11-27 15:54:54.265992 INFO::Fitting model to feature number 119, CMP-3-deoxy-D-manno-octulosonate biosynthesis
+2026-11-27 15:54:54.283912 INFO::Fitting model to feature number 120, benzoyl-CoA degradation I (aerobic)
+2026-11-27 15:54:54.301618 INFO::Fitting model to feature number 121, mandelate degradation I
+2026-11-27 15:54:54.319305 INFO::Fitting model to feature number 122, superpathway of taurine degradation
+2026-11-27 15:54:54.337355 INFO::Fitting model to feature number 123, formaldehyde assimilation I (serine pathway)
+2026-11-27 15:54:54.355398 INFO::Fitting model to feature number 124, photorespiration
+2026-11-27 15:54:54.373452 INFO::Fitting model to feature number 125, formaldehyde assimilation II (assimilatory RuMP Cycle)
+2026-11-27 15:54:54.391654 INFO::Fitting model to feature number 126, superpathway of C1 compounds oxidation to CO2
+2026-11-27 15:54:54.409107 INFO::Fitting model to feature number 127, C4 photosynthetic carbon assimilation cycle, NADP-ME type
+2026-11-27 15:54:54.426138 INFO::Fitting model to feature number 128, L-lysine biosynthesis II
+2026-11-27 15:54:54.443609 INFO::Fitting model to feature number 129, L-lysine biosynthesis III
+2026-11-27 15:54:54.461135 INFO::Fitting model to feature number 130, superpathway of L-isoleucine biosynthesis I
+2026-11-27 15:54:54.478682 INFO::Fitting model to feature number 131, glycine betaine degradation I
+2026-11-27 15:54:54.495329 INFO::Fitting model to feature number 132, folate transformations II (plants)
+2026-11-27 15:54:54.512354 INFO::Fitting model to feature number 133, L-glutamate degradation IV
+2026-11-27 15:54:54.530689 INFO::Fitting model to feature number 134, phytate degradation I
+2026-11-27 15:54:54.549472 INFO::Fitting model to feature number 135, creatinine degradation II
+2026-11-27 15:54:54.5671 INFO::Fitting model to feature number 136, urea cycle
+2026-11-27 15:54:54.584336 INFO::Fitting model to feature number 137, biotin biosynthesis II
+2026-11-27 15:54:54.602091 INFO::Fitting model to feature number 138, 4-aminobutanoate degradation V
+2026-11-27 15:54:54.619002 INFO::Fitting model to feature number 139, L-histidine degradation II
+2026-11-27 15:54:54.645225 INFO::Fitting model to feature number 140, L-histidine degradation III
+2026-11-27 15:54:54.694005 INFO::Fitting model to feature number 141, L-lysine biosynthesis VI
+2026-11-27 15:54:54.748819 INFO::Fitting model to feature number 142, pyruvate fermentation to acetate and lactate II
+2026-11-27 15:54:54.768247 INFO::Fitting model to feature number 143, L-isoleucine biosynthesis II
+2026-11-27 15:54:54.776852 WARNING::Fitting problem for feature 143 returning NA
+2026-11-27 15:54:54.778141 INFO::Fitting model to feature number 144, L-isoleucine biosynthesis III
+2026-11-27 15:54:54.798572 INFO::Fitting model to feature number 145, L-isoleucine biosynthesis IV
+2026-11-27 15:54:54.852118 WARNING::Fitting problem for feature 145 a warning was issued
+2026-11-27 15:54:54.857677 INFO::Fitting model to feature number 146, superpathway of geranylgeranyl diphosphate biosynthesis II (via MEP)
+2026-11-27 15:54:54.875555 INFO::Fitting model to feature number 147, sphingolipid biosynthesis (plants)
+2026-11-27 15:54:54.877723 INFO::Fitting model to feature number 148, 2-oxobutanoate degradation I
+2026-11-27 15:54:54.895919 INFO::Fitting model to feature number 149, fatty acid &beta;-oxidation II (plant peroxisome)
+2026-11-27 15:54:54.91379 INFO::Fitting model to feature number 150, fatty acid &beta;-oxidation IV (unsaturated, even number)
+2026-11-27 15:54:54.931982 INFO::Fitting model to feature number 151, L-arginine biosynthesis III (via N-acetyl-L-citrulline)
+2026-11-27 15:54:54.949054 INFO::Fitting model to feature number 152, toluene degradation IV (aerobic) (via catechol)
+2026-11-27 15:54:54.96745 INFO::Fitting model to feature number 153, toluene degradation I (aerobic) (via o-cresol)
+2026-11-27 15:54:54.985194 INFO::Fitting model to feature number 154, toluene degradation III (aerobic) (via p-cresol)
+2026-11-27 15:54:55.003354 INFO::Fitting model to feature number 155, toluene degradation II (aerobic) (via 4-methylcatechol)
+2026-11-27 15:54:55.021728 INFO::Fitting model to feature number 156, tetrapyrrole biosynthesis I (from glutamate)
+2026-11-27 15:54:55.039905 INFO::Fitting model to feature number 157, tetrapyrrole biosynthesis II (from glycine)
+2026-11-27 15:54:55.057106 INFO::Fitting model to feature number 158, methyl-coenzyme M oxidation to CO2
+2026-11-27 15:54:55.073755 INFO::Fitting model to feature number 159, peptidoglycan biosynthesis II (staphylococci)
+2026-11-27 15:54:55.09094 INFO::Fitting model to feature number 160, superpathway of L-methionine salvage and degradation
+2026-11-27 15:54:55.108719 INFO::Fitting model to feature number 161, superpathway of L-methionine biosynthesis (by sulfhydrylation)
+2026-11-27 15:54:55.126056 INFO::Fitting model to feature number 162, superpathway of L-methionine biosynthesis (transsulfuration)
+2026-11-27 15:54:55.143406 INFO::Fitting model to feature number 163, petroselinate biosynthesis
+2026-11-27 15:54:55.160525 INFO::Fitting model to feature number 164, sucrose degradation IV (sucrose phosphorylase)
+2026-11-27 15:54:55.177862 INFO::Fitting model to feature number 165, reductive TCA cycle II
+2026-11-27 15:54:55.194809 INFO::Fitting model to feature number 166, catechol degradation I (meta-cleavage pathway)
+2026-11-27 15:54:55.211854 INFO::Fitting model to feature number 167, catechol degradation III (ortho-cleavage pathway)
+2026-11-27 15:54:55.229535 INFO::Fitting model to feature number 168, catechol degradation to 2-hydroxypentadienoate II
+2026-11-27 15:54:55.247365 INFO::Fitting model to feature number 169, catechol degradation II (meta-cleavage pathway)
+2026-11-27 15:54:55.265089 INFO::Fitting model to feature number 170, meta cleavage pathway of aromatic compounds
+2026-11-27 15:54:55.293648 INFO::Fitting model to feature number 171, aromatic compounds degradation via &beta;-ketoadipate
+2026-11-27 15:54:55.370062 INFO::Fitting model to feature number 172, glycolysis II (from fructose 6-phosphate)
+2026-11-27 15:54:55.388194 INFO::Fitting model to feature number 173, 4-nitrophenol degradation II
+2026-11-27 15:54:55.390469 INFO::Fitting model to feature number 174, pyruvate fermentation to propanoate II (acrylate pathway)
+2026-11-27 15:54:55.398004 WARNING::Fitting problem for feature 174 returning NA
+2026-11-27 15:54:55.39916 INFO::Fitting model to feature number 175, purine nucleobases degradation II (anaerobic)
+2026-11-27 15:54:55.4195 INFO::Fitting model to feature number 176, vitamin B6 degradation
+2026-11-27 15:54:55.438934 INFO::Fitting model to feature number 177, L-glutamate and L-glutamine biosynthesis
+2026-11-27 15:54:55.459507 INFO::Fitting model to feature number 178, adenosylcobalamin biosynthesis I (anaerobic)
+2026-11-27 15:54:55.461849 INFO::Fitting model to feature number 179, L-arabinose degradation III
+2026-11-27 15:54:55.480603 INFO::Fitting model to feature number 180, D-arabinose degradation III
+2026-11-27 15:54:55.499282 INFO::Fitting model to feature number 181, 3,8-divinyl-chlorophyllide a biosynthesis II (anaerobic)
+2026-11-27 15:54:55.517373 INFO::Fitting model to feature number 182, superpathway of glyoxylate cycle and fatty acid degradation
+2026-11-27 15:54:55.535347 INFO::Fitting model to feature number 183, 4-nitrotoluene degradation II
+2026-11-27 15:54:55.554217 INFO::Fitting model to feature number 184, 2-nitrobenzoate degradation I
+2026-11-27 15:54:55.571935 INFO::Fitting model to feature number 185, L-tryptophan degradation to 2-amino-3-carboxymuconate semialdehyde
+2026-11-27 15:54:55.589001 INFO::Fitting model to feature number 186, 2-amino-3-carboxymuconate semialdehyde degradation to glutaryl-CoA
+2026-11-27 15:54:55.605767 INFO::Fitting model to feature number 187, 2-amino-3-carboxymuconate semialdehyde degradation to 2-hydroxypentadienoate
+2026-11-27 15:54:55.623865 INFO::Fitting model to feature number 188, L-tryptophan degradation IX
+2026-11-27 15:54:55.640962 INFO::Fitting model to feature number 189, GDP-mannose biosynthesis
+2026-11-27 15:54:55.657754 INFO::Fitting model to feature number 190, CDP-diacylglycerol biosynthesis I
+2026-11-27 15:54:55.676003 INFO::Fitting model to feature number 191, UMP biosynthesis I
+2026-11-27 15:54:55.694133 INFO::Fitting model to feature number 192, allantoin degradation to glyoxylate II
+2026-11-27 15:54:55.711527 INFO::Fitting model to feature number 193, inosine 5'-phosphate degradation
+2026-11-27 15:54:55.729083 INFO::Fitting model to feature number 194, allantoin degradation to glyoxylate III
+2026-11-27 15:54:55.747198 INFO::Fitting model to feature number 195, Rubisco shunt
+2026-11-27 15:54:55.765152 INFO::Fitting model to feature number 196, germacrene biosynthesis
+2026-11-27 15:54:58.180036 WARNING::Fitting problem for feature 196 a warning was issued
+2026-11-27 15:54:58.18118 WARNING::Fitting problem for feature 196 a warning was issued
+2026-11-27 15:54:58.190943 WARNING::Fitting problem for feature 196 a warning was issued
+2026-11-27 15:54:58.197069 INFO::Fitting model to feature number 197, ethylmalonyl-CoA pathway
+2026-11-27 15:54:58.216785 INFO::Fitting model to feature number 198, L-arginine degradation IX (arginine:pyruvate transaminase pathway)
+2026-11-27 15:54:58.234414 INFO::Fitting model to feature number 199, 2-methylcitrate cycle II
+2026-11-27 15:54:58.252074 INFO::Fitting model to feature number 200, 2-carboxy-1,4-naphthoquinol biosynthesis
+2026-11-27 15:54:58.275295 INFO::Fitting model to feature number 201, superpathway of menaquinol-8 biosynthesis I
+2026-11-27 15:54:58.295493 INFO::Fitting model to feature number 202, superpathway of menaquinol-7 biosynthesis
+2026-11-27 15:54:58.314047 INFO::Fitting model to feature number 203, superpathway of menaquinol-9 biosynthesis
+2026-11-27 15:54:58.332575 INFO::Fitting model to feature number 204, superpathway of menaquinol-6 biosynthesis
+2026-11-27 15:54:58.351415 INFO::Fitting model to feature number 205, ubiquinol-7 biosynthesis (early decarboxylation)
+2026-11-27 15:54:58.369679 INFO::Fitting model to feature number 206, superpathway of demethylmenaquinol-6 biosynthesis I
+2026-11-27 15:54:58.387517 INFO::Fitting model to feature number 207, superpathway of demethylmenaquinol-8 biosynthesis I
+2026-11-27 15:54:58.408366 INFO::Fitting model to feature number 208, superpathway of demethylmenaquinol-9 biosynthesis
+2026-11-27 15:54:58.4293 INFO::Fitting model to feature number 209, ubiquinol-7 biosynthesis (late decarboxylation)
+2026-11-27 15:54:58.449884 INFO::Fitting model to feature number 210, superpathway of menaquinol-10 biosynthesis
+2026-11-27 15:54:58.469621 INFO::Fitting model to feature number 211, superpathway of menaquinol-11 biosynthesis
+2026-11-27 15:54:58.488697 INFO::Fitting model to feature number 212, superpathway of menaquinol-12 biosynthesis
+2026-11-27 15:54:58.506242 INFO::Fitting model to feature number 213, superpathway of menaquinol-13 biosynthesis
+2026-11-27 15:54:58.523112 INFO::Fitting model to feature number 214, superpathway of geranylgeranyldiphosphate biosynthesis I (via mevalonate)
+2026-11-27 15:54:58.541179 INFO::Fitting model to feature number 215, partial TCA cycle (obligate autotrophs)
+2026-11-27 15:54:58.559026 INFO::Fitting model to feature number 216, superpathway of heme b biosynthesis from glutamate
+2026-11-27 15:54:58.576271 INFO::Fitting model to feature number 217, superpathway of heme b biosynthesis from glycine
+2026-11-27 15:54:58.593456 INFO::Fitting model to feature number 218, cis-vaccenate biosynthesis
+2026-11-27 15:54:58.612234 INFO::Fitting model to feature number 219, stearate biosynthesis II (bacteria and plants)
+2026-11-27 15:54:58.629667 INFO::Fitting model to feature number 220, linoleate biosynthesis I (plants)
+2026-11-27 15:54:58.64771 INFO::Fitting model to feature number 221, superpathway of phenylethylamine degradation
+2026-11-27 15:54:58.666647 INFO::Fitting model to feature number 222, 3,5-dichlorocatechol degradation
+2026-11-27 15:54:58.692678 INFO::Fitting model to feature number 223, 4-chlorocatechol degradation
+2026-11-27 15:54:58.775226 WARNING::Fitting problem for feature 223 returning NA
+2026-11-27 15:54:58.794501 INFO::Fitting model to feature number 224, 3-chlorocatechol degradation I (ortho)
+2026-11-27 15:54:58.855664 WARNING::Fitting problem for feature 224 returning NA
+2026-11-27 15:54:58.857346 INFO::Fitting model to feature number 225, 4,5-dichlorocatechol degradation
+2026-11-27 15:54:58.869014 WARNING::Fitting problem for feature 225 returning NA
+2026-11-27 15:54:58.87135 INFO::Fitting model to feature number 226, chlorosalicylate degradation
+2026-11-27 15:54:58.882038 WARNING::Fitting problem for feature 226 returning NA
+2026-11-27 15:54:58.883595 INFO::Fitting model to feature number 227, 5-aminoimidazole ribonucleotide biosynthesis I
+2026-11-27 15:54:59.009354 INFO::Fitting model to feature number 228, 5-aminoimidazole ribonucleotide biosynthesis II
+2026-11-27 15:54:59.031504 INFO::Fitting model to feature number 229, inosine-5'-phosphate biosynthesis I
+2026-11-27 15:54:59.059125 INFO::Fitting model to feature number 230, inosine-5'-phosphate biosynthesis II
+2026-11-27 15:54:59.083398 INFO::Fitting model to feature number 231, superpathway of guanosine nucleotides de novo biosynthesis II
+2026-11-27 15:54:59.104629 INFO::Fitting model to feature number 232, superpathway of adenosine nucleotides de novo biosynthesis II
+2026-11-27 15:54:59.127743 INFO::Fitting model to feature number 233, CMP-N-acetylneuraminate biosynthesis I (eukaryotes)
+2026-11-27 15:54:59.152416 INFO::Fitting model to feature number 234, 6-hydroxymethyl-dihydropterin diphosphate biosynthesis I
+2026-11-27 15:54:59.173833 INFO::Fitting model to feature number 235, S-adenosyl-L-methionine salvage I
+2026-11-27 15:54:59.20212 INFO::Fitting model to feature number 236, 3-dehydroquinate biosynthesis II (archaea)
+2026-11-27 15:54:59.247233 WARNING::Fitting problem for feature 236 a warning was issued
+2026-11-27 15:54:59.248601 WARNING::Fitting problem for feature 236 returning NA
+2026-11-27 15:54:59.249956 INFO::Fitting model to feature number 237, chorismate biosynthesis from 3-dehydroquinate
+2026-11-27 15:54:59.270124 INFO::Fitting model to feature number 238, chorismate biosynthesis II (archaea)
+2026-11-27 15:54:59.309221 WARNING::Fitting problem for feature 238 a warning was issued
+2026-11-27 15:54:59.311979 WARNING::Fitting problem for feature 238 returning NA
+2026-11-27 15:54:59.314819 INFO::Fitting model to feature number 239, flavin biosynthesis III (fungi)
+2026-11-27 15:54:59.368126 INFO::Fitting model to feature number 240, superpathway of salicylate degradation
+2026-11-27 15:54:59.387224 INFO::Fitting model to feature number 241, 4-methylcatechol degradation (ortho cleavage)
+2026-11-27 15:54:59.412849 INFO::Fitting model to feature number 242, 3-chlorocatechol degradation II (ortho)
+2026-11-27 15:54:59.423898 WARNING::Fitting problem for feature 242 returning NA
+2026-11-27 15:54:59.425726 INFO::Fitting model to feature number 243, 2-aminophenol degradation
+2026-11-27 15:54:59.46576 INFO::Fitting model to feature number 244, starch biosynthesis
+2026-11-27 15:54:59.520157 INFO::Fitting model to feature number 245, superpathway of menaquinol-8 biosynthesis II
+2026-11-27 15:54:59.546082 INFO::Fitting model to feature number 246, superpathway of adenosylcobalamin salvage from cobinamide II
+2026-11-27 15:54:59.570175 INFO::Fitting model to feature number 247, isoprene biosynthesis I
+2026-11-27 15:54:59.603111 INFO::Fitting model to feature number 248, superpathway of 5-aminoimidazole ribonucleotide biosynthesis
+2026-11-27 15:54:59.627574 INFO::Fitting model to feature number 249, superpathway of L-cysteine biosynthesis (mammalian)
+2026-11-27 15:54:59.66312 INFO::Fitting model to feature number 250, superpathway of L-cysteine biosynthesis (fungi)
+2026-11-27 15:54:59.722768 INFO::Fitting model to feature number 251, superpathway of putrescine biosynthesis
+2026-11-27 15:54:59.74951 INFO::Fitting model to feature number 252, L-tryptophan degradation X (mammalian, via tryptamine)
+2026-11-27 15:54:59.771301 INFO::Fitting model to feature number 253, serotonin degradation
+2026-11-27 15:54:59.790721 INFO::Fitting model to feature number 254, D-galactose degradation I (Leloir pathway)
+2026-11-27 15:54:59.809904 INFO::Fitting model to feature number 255, L-lysine degradation X
+2026-11-27 15:54:59.886321 INFO::Fitting model to feature number 256, superpathway of vanillin and vanillate degradation
+2026-11-27 15:54:59.905961 INFO::Fitting model to feature number 257, syringate degradation
+2026-11-27 15:54:59.928298 INFO::Fitting model to feature number 258, noradrenaline and adrenaline degradation
+2026-11-27 15:54:59.952264 INFO::Fitting model to feature number 259, L-arginine degradation XIV (oxidative Stickland reaction)
+2026-11-27 15:54:59.985885 INFO::Fitting model to feature number 260, purine nucleotides degradation II (aerobic)
+2026-11-27 15:55:00.005501 INFO::Fitting model to feature number 261, mono-trans, poly-cis decaprenyl phosphate biosynthesis
+2026-11-27 15:55:00.024729 INFO::Fitting model to feature number 262, peptidoglycan biosynthesis III (mycobacteria)
+2026-11-27 15:55:00.04379 INFO::Fitting model to feature number 263, UDP-N-acetylmuramoyl-pentapeptide biosynthesis II (lysine-containing)
+2026-11-27 15:55:00.061879 INFO::Fitting model to feature number 264, UDP-N-acetylmuramoyl-pentapeptide biosynthesis I (meso-diaminopimelate containing)
+2026-11-27 15:55:00.080432 INFO::Fitting model to feature number 265, superpathway of 2,3-butanediol biosynthesis
+2026-11-27 15:55:00.098405 INFO::Fitting model to feature number 266, mycolyl-arabinogalactan-peptidoglycan complex biosynthesis
+2026-11-27 15:55:00.115477 INFO::Fitting model to feature number 267, superpathway of mycolyl-arabinogalactan-peptidoglycan complex biosynthesis
+2026-11-27 15:55:00.150506 INFO::Fitting model to feature number 268, arsenate detoxification IV (mycothiol)
+2026-11-27 15:55:00.196592 INFO::Fitting model to feature number 269, 4-hydroxybenzoate biosynthesis III (plants)
+2026-11-27 15:55:00.215319 INFO::Fitting model to feature number 270, Kdo transfer to lipid IVA III (Chlamydia)
+2026-11-27 15:55:00.234471 INFO::Fitting model to feature number 271, peptidoglycan biosynthesis V (&beta;-lactam resistance)
+2026-11-27 15:55:00.255447 INFO::Fitting model to feature number 272, peptidoglycan biosynthesis IV (Enterococcus faecium)
+2026-11-27 15:55:00.274406 INFO::Fitting model to feature number 273, GDP-D-glycero-&alpha;-D-manno-heptose biosynthesis
+2026-11-27 15:55:00.294373 INFO::Fitting model to feature number 274, D-galacturonate degradation II
+2026-11-27 15:55:00.31326 INFO::Fitting model to feature number 275, D-glucuronate degradation II
+2026-11-27 15:55:00.332226 INFO::Fitting model to feature number 276, L-tryptophan degradation XII (Geobacillus)
+2026-11-27 15:55:00.351975 INFO::Fitting model to feature number 277, stachyose degradation
+2026-11-27 15:55:00.369572 INFO::Fitting model to feature number 278, mannitol cycle
+2026-11-27 15:55:00.388189 INFO::Fitting model to feature number 279, norspermidine biosynthesis
+2026-11-27 15:55:00.405868 INFO::Fitting model to feature number 280, superpathway of polyamine biosynthesis III
+2026-11-27 15:55:00.424584 INFO::Fitting model to feature number 281, spirilloxanthin and 2,2'-diketo-spirilloxanthin biosynthesis
+2026-11-27 15:55:00.443137 INFO::Fitting model to feature number 282, pyruvate fermentation to acetone
+2026-11-27 15:55:00.463333 INFO::Fitting model to feature number 283, superpathway of guanosine nucleotides degradation (plants)
+2026-11-27 15:55:00.48169 INFO::Fitting model to feature number 284, guanosine nucleotides degradation II
+2026-11-27 15:55:00.49964 INFO::Fitting model to feature number 285, guanosine nucleotides degradation I
+2026-11-27 15:55:00.544812 INFO::Fitting model to feature number 286, guanosine nucleotides degradation III
+2026-11-27 15:55:00.563253 INFO::Fitting model to feature number 287, adenine and adenosine salvage III
+2026-11-27 15:55:00.580821 INFO::Fitting model to feature number 288, superpathway of tetrahydrofolate biosynthesis
+2026-11-27 15:55:00.598852 INFO::Fitting model to feature number 289, superpathway of L-phenylalanine biosynthesis
+2026-11-27 15:55:00.616016 INFO::Fitting model to feature number 290, superpathway of L-tyrosine biosynthesis
+2026-11-27 15:55:00.63281 INFO::Fitting model to feature number 291, superpathway of sulfolactate degradation
+2026-11-27 15:55:00.650891 INFO::Fitting model to feature number 292, phosphopantothenate biosynthesis III (archaebacteria)
+2026-11-27 15:55:00.65967 WARNING::Fitting problem for feature 292 returning NA
+2026-11-27 15:55:00.661173 INFO::Fitting model to feature number 293, cis-geranyl-CoA degradation
+2026-11-27 15:55:00.678753 INFO::Fitting model to feature number 294, superpathway of sulfide oxidation (phototrophic sulfur bacteria)
+2026-11-27 15:55:00.698409 INFO::Fitting model to feature number 295, cinnamate and 3-hydroxycinnamate degradation to 2-hydroxypentadienoate
+2026-11-27 15:55:00.71656 INFO::Fitting model to feature number 296, queuosine biosynthesis I (de novo)
+2026-11-27 15:55:00.735172 INFO::Fitting model to feature number 297, preQ0 biosynthesis
+2026-11-27 15:55:00.75395 INFO::Fitting model to feature number 298, starch degradation III
+2026-11-27 15:55:00.78418 INFO::Fitting model to feature number 299, nitrate reduction VII (denitrification)
+2026-11-27 15:55:00.840145 INFO::Fitting model to feature number 300, CMP-legionaminate biosynthesis I
+2026-11-27 15:55:00.858889 INFO::Fitting model to feature number 301, phosphatidylcholine acyl editing
+2026-11-27 15:55:00.878108 INFO::Fitting model to feature number 302, dTDP-&alpha;-D-forosamine biosynthesis
+2026-11-27 15:55:00.880411 INFO::Fitting model to feature number 303, molybdopterin biosynthesis
+2026-11-27 15:55:00.90024 INFO::Fitting model to feature number 304, fatty acid &beta;-oxidation V (unsaturated, odd number, di-isomerase-dependent)
+2026-11-27 15:55:00.919012 INFO::Fitting model to feature number 305, all-trans-farnesol biosynthesis
+2026-11-27 15:55:00.938792 INFO::Fitting model to feature number 306, long chain fatty acid ester synthesis (engineered)
+2026-11-27 15:55:00.946512 WARNING::Fitting problem for feature 306 returning NA
+2026-11-27 15:55:00.947594 INFO::Fitting model to feature number 307, thiazole component of thiamine diphosphate biosynthesis II
+2026-11-27 15:55:00.965897 INFO::Fitting model to feature number 308, superpathway of thiamine diphosphate biosynthesis II
+2026-11-27 15:55:00.98455 INFO::Fitting model to feature number 309, thiamine diphosphate salvage II
+2026-11-27 15:55:01.001811 INFO::Fitting model to feature number 310, superpathway of glucose and xylose degradation
+2026-11-27 15:55:01.018915 INFO::Fitting model to feature number 311, chitin degradation II (Vibrio)
+2026-11-27 15:55:01.036349 INFO::Fitting model to feature number 312, chitin derivatives degradation
+2026-11-27 15:55:01.054311 INFO::Fitting model to feature number 313, 6-gingerol analog biosynthesis (engineered)
+2026-11-27 15:55:01.072402 INFO::Fitting model to feature number 314, L-N&delta;-acetylornithine biosynthesis
+2026-11-27 15:55:01.09105 INFO::Fitting model to feature number 315, seleno-amino acid biosynthesis (plants)
+2026-11-27 15:55:01.111228 INFO::Fitting model to feature number 316, cholesterol degradation to androstenedione II (cholesterol dehydrogenase)
+2026-11-27 15:55:01.129498 INFO::Fitting model to feature number 317, sitosterol degradation to androstenedione
+2026-11-27 15:55:01.174681 INFO::Fitting model to feature number 318, mandelate degradation to acetyl-CoA
+2026-11-27 15:55:01.191981 INFO::Fitting model to feature number 319, L-ascorbate degradation II (bacterial, aerobic)
+2026-11-27 15:55:01.209015 INFO::Fitting model to feature number 320, superpathway of trimethylamine degradation
+2026-11-27 15:55:01.226754 INFO::Fitting model to feature number 321, TCA cycle V (2-oxoglutarate synthase)
+2026-11-27 15:55:01.245168 INFO::Fitting model to feature number 322, 1,5-anhydrofructose degradation
+2026-11-27 15:55:01.262772 INFO::Fitting model to feature number 323, 2,2'-dihydroxybiphenyl degradation
+2026-11-27 15:55:01.265397 INFO::Fitting model to feature number 324, (S)-propane-1,2-diol degradation
+2026-11-27 15:55:01.282531 INFO::Fitting model to feature number 325, L-methionine biosynthesis II
+2026-11-27 15:55:01.300648 INFO::Fitting model to feature number 326, phosphatidate metabolism, as a signaling molecule
+2026-11-27 15:55:01.318567 INFO::Fitting model to feature number 327, cyanophycin metabolism
+2026-11-27 15:55:01.33658 INFO::Fitting model to feature number 328, hopanoid biosynthesis (bacteria)
+2026-11-27 15:55:01.354411 INFO::Fitting model to feature number 329, nitrifier denitrification
+2026-11-27 15:55:01.373024 INFO::Fitting model to feature number 330, UDP-2,3-diacetamido-2,3-dideoxy-&alpha;-D-mannuronate biosynthesis
+2026-11-27 15:55:01.390423 INFO::Fitting model to feature number 331, fatty acid salvage
+2026-11-27 15:55:01.415264 INFO::Fitting model to feature number 332, vanillin and vanillate degradation I
+2026-11-27 15:55:01.476223 INFO::Fitting model to feature number 333, vanillin and vanillate degradation II
+2026-11-27 15:55:01.49501 INFO::Fitting model to feature number 334, pyruvate fermentation to isobutanol (engineered)
+2026-11-27 15:55:01.513609 INFO::Fitting model to feature number 335, C4 photosynthetic carbon assimilation cycle, NAD-ME type
+2026-11-27 15:55:01.53317 INFO::Fitting model to feature number 336, C4 photosynthetic carbon assimilation cycle, PEPCK type
+2026-11-27 15:55:01.554098 INFO::Fitting model to feature number 337, chitin deacetylation
+2026-11-27 15:55:01.574285 INFO::Fitting model to feature number 338, 3,8-divinyl-chlorophyllide a biosynthesis III (aerobic, light independent)
+2026-11-27 15:55:01.593156 INFO::Fitting model to feature number 339, pyrimidine deoxyribonucleosides salvage
+2026-11-27 15:55:01.610655 INFO::Fitting model to feature number 340, superpathway of pyrimidine nucleobases salvage
+2026-11-27 15:55:01.629099 INFO::Fitting model to feature number 341, nicotinate degradation I
+2026-11-27 15:55:01.647162 INFO::Fitting model to feature number 342, adenosine deoxyribonucleotides de novo biosynthesis II
+2026-11-27 15:55:01.665554 INFO::Fitting model to feature number 343, guanosine ribonucleotides de novo biosynthesis
+2026-11-27 15:55:01.682842 INFO::Fitting model to feature number 344, guanosine deoxyribonucleotides de novo biosynthesis II
+2026-11-27 15:55:01.701265 INFO::Fitting model to feature number 345, superpathway of guanosine nucleotides de novo biosynthesis I
+2026-11-27 15:55:01.718786 INFO::Fitting model to feature number 346, superpathway of adenosine nucleotides de novo biosynthesis I
+2026-11-27 15:55:01.737292 INFO::Fitting model to feature number 347, inosine-5'-phosphate biosynthesis III
+2026-11-27 15:55:01.75525 INFO::Fitting model to feature number 348, myo-, chiro- and scyllo-inositol degradation
+2026-11-27 15:55:01.799946 INFO::Fitting model to feature number 349, sucrose biosynthesis II
+2026-11-27 15:55:01.818256 INFO::Fitting model to feature number 350, superpathway of L-lysine, L-threonine and L-methionine biosynthesis II
+2026-11-27 15:55:01.837669 INFO::Fitting model to feature number 351, TCA cycle VII (acetate-producers)
+2026-11-27 15:55:01.855841 INFO::Fitting model to feature number 352, ergothioneine biosynthesis I (bacteria)
+2026-11-27 15:55:01.874756 INFO::Fitting model to feature number 353, cytosolic NADPH production (yeast)
+2026-11-27 15:55:01.893086 INFO::Fitting model to feature number 354, mitochondrial NADPH production (yeast)
+2026-11-27 15:55:01.910843 INFO::Fitting model to feature number 355, 4-amino-2-methyl-5-diphosphomethylpyrimidine biosynthesis II
+2026-11-27 15:55:01.929885 INFO::Fitting model to feature number 356, D-xylose degradation IV
+2026-11-27 15:55:01.951564 INFO::Fitting model to feature number 357, L-arabinose degradation IV
+2026-11-27 15:55:01.97141 INFO::Fitting model to feature number 358, dTDP-N-acetylthomosamine biosynthesis
+2026-11-27 15:55:01.990258 INFO::Fitting model to feature number 359, dTDP-N-acetylviosamine biosynthesis
+2026-11-27 15:55:02.009122 INFO::Fitting model to feature number 360, superpathway of GDP-mannose-derived O-antigen building blocks biosynthesis
+2026-11-27 15:55:02.028425 INFO::Fitting model to feature number 361, superpathway of UDP-glucose-derived O-antigen building blocks biosynthesis
+2026-11-27 15:55:02.048258 INFO::Fitting model to feature number 362, superpathway of UDP-N-acetylglucosamine-derived O-antigen building blocks biosynthesis
+2026-11-27 15:55:02.073256 WARNING::Fitting problem for feature 362 returning NA
+2026-11-27 15:55:02.089269 INFO::Fitting model to feature number 363, superpathway of anaerobic sucrose degradation
+2026-11-27 15:55:02.130072 INFO::Fitting model to feature number 364, sucrose biosynthesis III
+2026-11-27 15:55:02.147969 INFO::Fitting model to feature number 365, thiamine diphosphate salvage IV (yeast)
+2026-11-27 15:55:02.168071 INFO::Fitting model to feature number 366, thiamine phosphate formation from pyrithiamine and oxythiamine (yeast)
+2026-11-27 15:55:02.188103 INFO::Fitting model to feature number 367, 1,4-dihydroxy-6-naphthoate biosynthesis II
+2026-11-27 15:55:02.20653 INFO::Fitting model to feature number 368, superpathway of demethylmenaquinol-6 biosynthesis II
+2026-11-27 15:55:02.227846 INFO::Fitting model to feature number 369, 1,4-dihydroxy-6-naphthoate biosynthesis I
+2026-11-27 15:55:02.248714 INFO::Fitting model to feature number 370, cob(II)yrinate a,c-diamide biosynthesis II (late cobalt incorporation)
+2026-11-27 15:55:02.267877 INFO::Fitting model to feature number 371, cob(II)yrinate a,c-diamide biosynthesis I (early cobalt insertion)
+2026-11-27 15:55:02.286019 INFO::Fitting model to feature number 372, anaerobic energy metabolism (invertebrates, cytosol)
+2026-11-27 15:55:02.304433 INFO::Fitting model to feature number 373, taxadiene biosynthesis (engineered)
+2026-11-27 15:55:02.323477 INFO::Fitting model to feature number 374, methylphosphonate degradation II
+2026-11-27 15:55:02.341396 INFO::Fitting model to feature number 375, L-arginine biosynthesis IV (archaebacteria)
+2026-11-27 15:55:02.359192 INFO::Fitting model to feature number 376, phospholipid remodeling (phosphatidylethanolamine, yeast)
+2026-11-27 15:55:02.378782 INFO::Fitting model to feature number 377, aromatic biogenic amine degradation (bacteria)
+2026-11-27 15:55:02.398571 INFO::Fitting model to feature number 378, sulfoquinovose degradation I
+2026-11-27 15:55:02.44992 INFO::Fitting model to feature number 379, &beta;-(1,4)-mannan degradation
+2026-11-27 15:55:02.468317 INFO::Fitting model to feature number 380, 2,3-dihydroxybenzoate degradation
+2026-11-27 15:55:02.486258 INFO::Fitting model to feature number 381, methylerythritol phosphate pathway II
+2026-11-27 15:55:02.505469 INFO::Fitting model to feature number 382, (8E,10E)-dodeca-8,10-dienol biosynthesis
+2026-11-27 15:55:02.537715 WARNING::Fitting problem for feature 382 a warning was issued
+2026-11-27 15:55:02.538486 WARNING::Fitting problem for feature 382 returning NA
+2026-11-27 15:55:02.539479 INFO::Fitting model to feature number 383, gondoate biosynthesis (anaerobic)
+2026-11-27 15:55:02.557979 INFO::Fitting model to feature number 384, CMP-8-amino-3,8-dideoxy-D-manno-octulosonate biosynthesis
+2026-11-27 15:55:02.575982 INFO::Fitting model to feature number 385, NAD salvage pathway II (PNC IV cycle)
+2026-11-27 15:55:02.594784 INFO::Fitting model to feature number 386, plasmalogen degradation
+2026-11-27 15:55:02.613736 INFO::Fitting model to feature number 387, reductive acetyl coenzyme A pathway II (autotrophic methanogens)
+2026-11-27 15:55:02.633312 INFO::Fitting model to feature number 388, UMP biosynthesis II
+2026-11-27 15:55:02.651134 INFO::Fitting model to feature number 389, UMP biosynthesis III
+2026-11-27 15:55:02.668397 INFO::Fitting model to feature number 390, (aminomethyl)phosphonate degradation
+2026-11-27 15:55:02.705004 INFO::Fitting model to feature number 391, glyphosate degradation III
+2026-11-27 15:55:02.749906 INFO::Fitting model to feature number 392, teichuronic acid biosynthesis (B. subtilis 168)
+2026-11-27 15:55:02.769827 INFO::Fitting model to feature number 393, coenzyme A biosynthesis II (eukaryotic)
+2026-11-27 15:55:02.788529 INFO::Fitting model to feature number 394, crotonyl-CoA/ethylmalonyl-CoA/hydroxybutyryl-CoA cycle (engineered)
+2026-11-27 15:55:02.8101 INFO::Fitting model to feature number 395, ectoine degradation
+2026-11-27 15:55:02.829115 INFO::Fitting model to feature number 396, (5Z)-dodecenoate biosynthesis II
+2026-11-27 15:55:02.847493 INFO::Fitting model to feature number 397, D-erythronate degradation II
+2026-11-27 15:55:02.866085 INFO::Fitting model to feature number 398, L-threonate degradation
+2026-11-27 15:55:02.885282 INFO::Fitting model to feature number 399, anhydromuropeptides recycling II
+2026-11-27 15:55:02.904106 INFO::Fitting model to feature number 400, glycogen biosynthesis III (from &alpha;-maltose 1-phosphate)
+2026-11-27 15:55:02.923034 INFO::Fitting model to feature number 401, glucosylglycerol biosynthesis
+2026-11-27 15:55:02.9428 INFO::Fitting model to feature number 402, firefly bioluminescence
+2026-11-27 15:55:02.950955 WARNING::Fitting problem for feature 402 returning NA
+2026-11-27 15:55:02.952362 INFO::Fitting model to feature number 403, 5-oxo-L-proline metabolism
+2026-11-27 15:55:02.97058 INFO::Fitting model to feature number 404, flexixanthin biosynthesis
+2026-11-27 15:55:02.990778 INFO::Fitting model to feature number 405, 4-oxopentanoate degradation
+2026-11-27 15:55:02.999443 WARNING::Fitting problem for feature 405 returning NA
+2026-11-27 15:55:03.000919 INFO::Fitting model to feature number 406, UDP-N-acetylmuramoyl-pentapeptide biosynthesis III (meso-diaminopimelate containing)
+2026-11-27 15:55:03.041627 INFO::Fitting model to feature number 407, L-methionine biosynthesis IV
+2026-11-27 15:55:03.066126 INFO::Fitting model to feature number 408, superpathway of menaquinol-8 biosynthesis III
+2026-11-27 15:55:03.158087 INFO::Fitting model to feature number 409, Entner-Doudoroff pathway I
+2026-11-27 15:55:03.180183 INFO::Fitting model to feature number 410, homocysteine and cysteine interconversion
+2026-11-27 15:55:03.202821 INFO::Fitting model to feature number 411, L-serine biosynthesis II
+2026-11-27 15:55:03.223297 INFO::Fitting model to feature number 412, D-xylose degradation V
+2026-11-27 15:55:03.243927 INFO::Fitting model to feature number 413, palmitoyl ethanolamide biosynthesis
+2026-11-27 15:55:03.253081 WARNING::Fitting problem for feature 413 returning NA
+2026-11-27 15:55:03.254611 INFO::Fitting model to feature number 414, lipid IVA biosynthesis (P. putida)
+2026-11-27 15:55:03.288888 INFO::Fitting model to feature number 415, picolinate degradation
+2026-11-27 15:55:03.394937 INFO::Fitting model to feature number 416, 5'-deoxyadenosine degradation II
+2026-11-27 15:55:03.425566 INFO::Fitting model to feature number 417, pentose phosphate pathway (non-oxidative branch) II
+2026-11-27 15:55:03.455123 INFO::Fitting model to feature number 418, L-arginine degradation XIII (reductive Stickland reaction)
+2026-11-27 15:55:03.484038 INFO::Fitting model to feature number 419, L-glutamate degradation XI (reductive Stickland reaction)
+2026-11-27 15:55:03.509152 INFO::Fitting model to feature number 420, superpathway of sulfur amino acid biosynthesis (Saccharomyces cerevisiae)
+2026-11-27 15:55:03.533716 INFO::Fitting model to feature number 421, fructan biosynthesis
+2026-11-27 15:55:03.561091 INFO::Fitting model to feature number 422, superpathway of purine nucleotides de novo biosynthesis I
+2026-11-27 15:55:03.585167 INFO::Fitting model to feature number 423, mevalonate pathway I (eukaryotes and bacteria)
+2026-11-27 15:55:03.613543 INFO::Fitting model to feature number 424, L-cysteine biosynthesis VI (from L-methionine)
+2026-11-27 15:55:03.638405 INFO::Fitting model to feature number 425, superpathway of L-alanine biosynthesis
+2026-11-27 15:55:03.666629 INFO::Fitting model to feature number 426, ADP-L-glycero-&beta;-D-manno-heptose biosynthesis
+2026-11-27 15:55:03.691664 INFO::Fitting model to feature number 427, anhydromuropeptides recycling I
+2026-11-27 15:55:03.714133 INFO::Fitting model to feature number 428, 3-phenylpropanoate and 3-(3-hydroxyphenyl)propanoate degradation
+2026-11-27 15:55:03.743881 INFO::Fitting model to feature number 429, purine ribonucleosides degradation
+2026-11-27 15:55:03.772103 INFO::Fitting model to feature number 430, superpathway of purine deoxyribonucleosides degradation
+2026-11-27 15:55:03.805203 INFO::Fitting model to feature number 431, CDP-diacylglycerol biosynthesis II
+2026-11-27 15:55:03.838787 INFO::Fitting model to feature number 432, oleate &beta;-oxidation
+2026-11-27 15:55:03.904682 INFO::Fitting model to feature number 433, polymyxin resistance
+2026-11-27 15:55:03.955873 INFO::Fitting model to feature number 434, superpathway of heme b biosynthesis from uroporphyrinogen-III
+2026-11-27 15:55:03.98789 INFO::Fitting model to feature number 435, ethanolamine utilization
+2026-11-27 15:55:04.018695 INFO::Fitting model to feature number 436, tRNA processing
+2026-11-27 15:55:04.042446 INFO::Fitting model to feature number 437, methylphosphonate degradation I
+2026-11-27 15:55:04.068401 INFO::Fitting model to feature number 438, peptidoglycan maturation (meso-diaminopimelate containing)
+2026-11-27 15:55:04.590936 INFO::Fitting model to feature number 439, superpathway of pyrimidine ribonucleotides de novo biosynthesis
+2026-11-27 15:55:04.617865 INFO::Fitting model to feature number 440, L-ascorbate degradation I (bacterial, anaerobic)
+2026-11-27 15:55:04.639392 INFO::Fitting model to feature number 441, phenylacetate degradation I (aerobic)
+2026-11-27 15:55:04.664297 INFO::Fitting model to feature number 442, allantoin degradation IV (anaerobic)
+2026-11-27 15:55:04.685355 INFO::Fitting model to feature number 443, 2-methylcitrate cycle I
+2026-11-27 15:55:04.707329 INFO::Fitting model to feature number 444, aspartate superpathway
+2026-11-27 15:55:04.727178 INFO::Fitting model to feature number 445, superpathway of pyridoxal 5'-phosphate biosynthesis and salvage
+2026-11-27 15:55:04.74636 INFO::Fitting model to feature number 446, (5Z)-dodecenoate biosynthesis I
+2026-11-27 15:55:04.765898 INFO::Fitting model to feature number 447, mycothiol biosynthesis
+2026-11-27 15:55:04.7904 INFO::Fitting model to feature number 448, assimilatory sulfate reduction IV
+2026-11-27 15:55:04.811313 INFO::Fitting model to feature number 449, ceramide de novo biosynthesis
+2026-11-27 15:55:04.813973 INFO::Fitting model to feature number 450, NAD salvage pathway V (PNC V cycle)
+2026-11-27 15:55:04.836002 INFO::Fitting model to feature number 451, nitrate reduction VI (assimilatory)
+2026-11-27 15:55:04.85664 INFO::Fitting model to feature number 452, phosphatidylglycerol biosynthesis I (plastidic)
+2026-11-27 15:55:04.877594 INFO::Fitting model to feature number 453, phosphatidylglycerol biosynthesis II (non-plastidic)
+2026-11-27 15:55:04.897564 INFO::Fitting model to feature number 454, superpathway of fermentation (Chlamydomonas reinhardtii)
+2026-11-27 15:55:04.916207 INFO::Fitting model to feature number 455, ketogenesis
+2026-11-27 15:55:04.987912 INFO::Fitting model to feature number 456, sucrose degradation V (sucrose &alpha;-glucosidase)
+2026-11-27 15:55:05.149459 INFO::Fitting model to feature number 457, ceramide degradation by &alpha;-oxidation
+2026-11-27 15:55:05.19024 INFO::Fitting model to feature number 458, phytol degradation
+2026-11-27 15:55:05.238235 INFO::Fitting model to feature number 459, fatty acid &beta;-oxidation VI (mammalian peroxisome)
+2026-11-27 15:55:05.355989 INFO::Fitting model to feature number 460, gluconeogenesis III
+2026-11-27 15:55:05.394435 INFO::Fitting model to feature number 461, superpathway of purine nucleotide salvage
+2026-11-27 15:55:05.426353 INFO::Fitting model to feature number 462, dopamine degradation
+2026-11-27 15:55:05.457999 INFO::Fitting model to feature number 463, NAD salvage pathway I (PNC VI cycle)
+2026-11-27 15:55:05.487088 INFO::Fitting model to feature number 464, NAD de novo biosynthesis I (from aspartate)
+2026-11-27 15:55:05.526179 INFO::Fitting model to feature number 465, pyridoxal 5'-phosphate biosynthesis I
+2026-11-27 15:55:05.553945 INFO::Fitting model to feature number 466, TCA cycle VI (Helicobacter)
+2026-11-27 15:55:05.577811 INFO::Fitting model to feature number 467, L-rhamnose degradation I
+2026-11-27 15:55:05.617518 INFO::Fitting model to feature number 468, flavin biosynthesis I (bacteria and plants)
+2026-11-27 15:55:05.664193 INFO::Fitting model to feature number 469, formaldehyde oxidation I
+2026-11-27 15:55:05.978836 INFO::Fitting model to feature number 470, adenosine nucleotides degradation II
+2026-11-27 15:55:06.13256 INFO::Fitting model to feature number 471, superpathway of L-serine and glycine biosynthesis I
+2026-11-27 15:55:06.172598 INFO::Fitting model to feature number 472, assimilatory sulfate reduction I
+2026-11-27 15:55:06.200627 INFO::Fitting model to feature number 473, sucrose biosynthesis I (from photosynthesis)
+2026-11-27 15:55:06.229967 INFO::Fitting model to feature number 474, superpathway of sulfate assimilation and cysteine biosynthesis
+2026-11-27 15:55:06.264141 INFO::Fitting model to feature number 475, superpathway of thiamine diphosphate biosynthesis III (eukaryotes)
+2026-11-27 15:55:06.300646 INFO::Fitting model to feature number 476, superpathway of L-threonine biosynthesis
+2026-11-27 15:55:06.326473 INFO::Fitting model to feature number 477, toluene degradation to 2-hydroxypentadienoate (via 4-methylcatechol)
+2026-11-27 15:55:06.355422 INFO::Fitting model to feature number 478, tRNA charging
+2026-11-27 15:55:06.384242 INFO::Fitting model to feature number 479, L-tyrosine degradation I
+2026-11-27 15:55:06.407523 INFO::Fitting model to feature number 480, UDP-N-acetyl-D-glucosamine biosynthesis I
+2026-11-27 15:55:06.438653 INFO::Fitting model to feature number 481, superpathway of allantoin degradation in plants
+2026-11-27 15:55:06.462342 INFO::Fitting model to feature number 482, ureide biosynthesis
+2026-11-27 15:55:06.48535 INFO::Fitting model to feature number 483, L-valine biosynthesis
+2026-11-27 15:55:06.69353 INFO::Creating fits folder
+2026-11-27 15:55:06.694109 INFO::Writing residuals to file PFOA*Temp_Lab_picrust_Maaslin3_output/fits/residuals_linear.rds
+2026-11-27 15:55:06.702837 INFO::Writing fitted values to file PFOA*Temp_Lab_picrust_Maaslin3_output/fits/fitted_linear.rds
+2026-11-27 15:55:06.708967 INFO::Writing extracted random effects to file PFOA*Temp_Lab_picrust_Maaslin3_output/fits/ranef_linear.rds
+2026-11-27 15:55:06.711369 INFO::Writing residuals to file PFOA*Temp_Lab_picrust_Maaslin3_output/fits/residuals_logistic.rds
+2026-11-27 15:55:06.721666 INFO::Writing fitted values to file PFOA*Temp_Lab_picrust_Maaslin3_output/fits/fitted_logistic.rds
+2026-11-27 15:55:06.732077 INFO::Writing extracted random effects to file PFOA*Temp_Lab_picrust_Maaslin3_output/fits/ranef_logistic.rds
+2026-11-27 15:55:06.736729 INFO::Writing all the results to file (ordered 
+            by increasing individual q-values): PFOA*Temp_Lab_picrust_Maaslin3_output/all_results.tsv
+2026-11-27 15:55:06.757819 INFO::Writing the significant results without errors (those which have joint q-values less than or equal to the threshold of 0.100000 ) to file (ordered by increasing individual q-values): PFOA*Temp_Lab_picrust_Maaslin3_output/significant_results.tsv
+2026-11-27 15:55:06.758556 INFO::Creating output figures folder
+2026-11-27 15:55:06.761175 INFO::Writing summary plot of significant
+                        results to file: PFOA*Temp_Lab_picrust_Maaslin3_output/figures/summary_plot.pdf
+2026-11-27 15:55:07.797499 INFO::Writing association plots (one for each significant association) to output folder: PFOA*Temp_Lab_picrust_Maaslin3_output/figures
+2026-11-27 15:55:07.799321 INFO::All associations had errors 
+                                or were insignificant.
